@@ -1,5 +1,5 @@
 In this step, you import three material packs from Fab. Each pack is one import step.
 
-The packs give the level surfaces that look like metal, stone and wood.
+The packs give the level surfaces that look like metal, stone and wood. You set a physical material on the master material of each pack. The physical material tells the game which surface it is.
 
 In the next steps, each surface gets its own footstep sound.
