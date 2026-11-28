@@ -1,5 +1,5 @@
 In this step, the attack hits through a hitbox.
 
-You make a Hero Blueprint as a child of the player Blueprint. A notify on the attack montage spawns the hitbox at the weapon. The enemy takes damage from the hitbox.
+You make a hitbox Blueprint. It removes itself after a short time. A notify on the attack montage spawns the hitbox at the weapon. The enemy takes damage from the hitbox.
 
 The hit now happens at the correct moment of the animation.

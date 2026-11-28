@@ -1,0 +1,5 @@
+In this step, you add the hero.
+
+You make a Hero Blueprint as a child of the player Blueprint. You also make a game mode that uses the hero. The weapon pickup moves from the player Blueprint to the hero. The hero stores the weapon in use. A pure function returns the place of the weapon.
+
+The attack in the next step uses this hero.
