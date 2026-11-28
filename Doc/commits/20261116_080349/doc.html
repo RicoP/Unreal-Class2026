@@ -22,7 +22,7 @@
         <li><a href="#all-content-app-enemy-bp-enemy-aicontroller-eventgraph">All/Content/App/Enemy/BP_Enemy_AIController: EventGraph</a></li>
         <li><a href="#all-content-app-enemy-bp-enemy-base-class-defaults-and-components">All/Content/App/Enemy/BP_Enemy_Base: Class Defaults and Components</a></li>
         <li><a href="#all-content-app-enemy-bp-enemy-base-eventgraph">All/Content/App/Enemy/BP_Enemy_Base: EventGraph</a></li>
-        <li><a href="#all-content-app-enemy-bp-enemy-base-function-set-target">All/Content/App/Enemy/BP_Enemy_Base: Function Set Target</a></li>
+        <li><a href="#all-content-app-enemy-bp-enemy-base-function-set-hero-seen">All/Content/App/Enemy/BP_Enemy_Base: Function Set Hero Seen</a></li>
       </ol>
     </nav>
     <section id="create-new-aicontroller-blueprint-at-all-content-app-enemy-bp-enemy-aicontroller">
@@ -64,7 +64,7 @@
    CustomProperties Pin (PinId=953BD1E7079AB38E10662393232DC8EE,PinName=&quot;ReturnValue&quot;,Direction=&quot;EGPD_Output&quot;,PinType.PinCategory=&quot;object&quot;,PinType.PinSubCategory=&quot;&quot;,PinType.PinSubCategoryObject=&quot;/Script/CoreUObject.Class'/Script/Engine.Pawn'&quot;,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_DynamicCast_1 F7F6FD0F4644839EB2488A071C031EDD,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
 End Object
 Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name=&quot;K2Node_CallFunction_1&quot; ExportPath=&quot;/Script/BlueprintGraph.K2Node_CallFunction'/Game/App/Enemy/BP_Enemy_AIController.BP_Enemy_AIController:EventGraph.K2Node_CallFunction_1'&quot;
-   FunctionReference=(MemberName=&quot;Set Target&quot;)
+   FunctionReference=(MemberName=&quot;Set Hero Seen&quot;)
    NodePosX=1120
    NodePosY=448
    NodeGuid=F7276FC6242646D1596ED25C840E6BEF
@@ -129,9 +129,9 @@ End Object
           <thead><tr><th>Setting</th><th>Before</th><th>After</th></tr></thead>
           <tbody>
             <tr><td>Add Variable</td><td class="none">—</td><td>Target (<span class="pin-dot" style="color: var(--pin-object)">◉</span> BP Hero Object Reference)</td></tr>
-            <tr><td>Add Function</td><td class="none">—</td><td><code>Set Target</code></td></tr>
-            <tr><td>Set Target › Add Input</td><td class="none">—</td><td>Hero (<span class="pin-dot" style="color: var(--pin-object)">◉</span> BP Hero Object Reference)</td></tr>
-            <tr><td>Set Target › Add Input</td><td class="none">—</td><td>Seen (<span class="pin-dot" style="color: var(--pin-boolean)">◉</span> Boolean)</td></tr>
+            <tr><td>Add Function</td><td class="none">—</td><td><code>Set Hero Seen</code></td></tr>
+            <tr><td>Set Hero Seen › Add Input</td><td class="none">—</td><td>Hero (<span class="pin-dot" style="color: var(--pin-object)">◉</span> BP Hero Object Reference)</td></tr>
+            <tr><td>Set Hero Seen › Add Input</td><td class="none">—</td><td>Seen (<span class="pin-dot" style="color: var(--pin-boolean)">◉</span> Boolean)</td></tr>
             <tr><td>Class Defaults › AI Controller Class</td><td>AIController</td><td>BP_Enemy_AIController</td></tr>
           </tbody>
         </table>
@@ -226,14 +226,14 @@ End Object
 </textarea>
       </div>
     </section>
-    <section id="all-content-app-enemy-bp-enemy-base-function-set-target">
-      <h2>All/Content/App/Enemy/BP_Enemy_Base: Function Set Target</h2>
+    <section id="all-content-app-enemy-bp-enemy-base-function-set-hero-seen">
+      <h2>All/Content/App/Enemy/BP_Enemy_Base: Function Set Hero Seen</h2>
       <div class="editor-view">
         <p>The graph to build</p>
         <p class="hint">Move: hold the left mouse button and drag. Zoom: hold Ctrl and scroll the wheel. Reset and Fullscreen are in the top bar. Touch screen: drag with one finger, pinch with two.</p>
         <div class="bue-graph"></div>
-        <textarea class="bue-current" hidden>Begin Object Class=/Script/BlueprintGraph.K2Node_FunctionEntry Name=&quot;K2Node_FunctionEntry_0&quot; ExportPath=&quot;/Script/BlueprintGraph.K2Node_FunctionEntry'/Game/App/Enemy/BP_Enemy_Base.BP_Enemy_Base:Set Target.K2Node_FunctionEntry_0'&quot;
-   FunctionReference=(MemberName=&quot;Set Target&quot;)
+        <textarea class="bue-current" hidden>Begin Object Class=/Script/BlueprintGraph.K2Node_FunctionEntry Name=&quot;K2Node_FunctionEntry_0&quot; ExportPath=&quot;/Script/BlueprintGraph.K2Node_FunctionEntry'/Game/App/Enemy/BP_Enemy_Base.BP_Enemy_Base:Set Hero Seen.K2Node_FunctionEntry_0'&quot;
+   FunctionReference=(MemberName=&quot;Set Hero Seen&quot;)
    bIsEditable=True
    NodePosX=0
    NodePosY=0
@@ -242,7 +242,7 @@ End Object
    CustomProperties Pin (PinId=E4E565C037725C8C8CEE2E8C0E266EBD,PinName=&quot;Hero&quot;,Direction=&quot;EGPD_Output&quot;,PinType.PinCategory=&quot;object&quot;,PinType.PinSubCategory=&quot;&quot;,PinType.PinSubCategoryObject=&quot;/Script/CoreUObject.Class'/Script/Engine.BPHero'&quot;,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_VariableSet_1 B1DB6FF4511C4E2E7A59E0D4D1AB61AE,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
    CustomProperties Pin (PinId=C7CD76B6155379A1D6B590F93030AC7E,PinName=&quot;Seen&quot;,Direction=&quot;EGPD_Output&quot;,PinType.PinCategory=&quot;bool&quot;,PinType.PinSubCategory=&quot;&quot;,PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_IfThenElse_0 A2E72E6CE131977BE05A4C16E019F558,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
 End Object
-Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name=&quot;K2Node_IfThenElse_0&quot; ExportPath=&quot;/Script/BlueprintGraph.K2Node_IfThenElse'/Game/App/Enemy/BP_Enemy_Base.BP_Enemy_Base:Set Target.K2Node_IfThenElse_0'&quot;
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name=&quot;K2Node_IfThenElse_0&quot; ExportPath=&quot;/Script/BlueprintGraph.K2Node_IfThenElse'/Game/App/Enemy/BP_Enemy_Base.BP_Enemy_Base:Set Hero Seen.K2Node_IfThenElse_0'&quot;
    NodePosX=240
    NodePosY=0
    NodeGuid=66B0C507927D597A51A2759102AF6585
@@ -251,7 +251,7 @@ Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name=&quot;K2Node_If
    CustomProperties Pin (PinId=E768E0EB751D898B59B6C1F163A4A1EF,PinName=&quot;then&quot;,PinFriendlyName=NSLOCTEXT(&quot;K2Node&quot;, &quot;true&quot;, &quot;true&quot;),Direction=&quot;EGPD_Output&quot;,PinType.PinCategory=&quot;exec&quot;,PinType.PinSubCategory=&quot;&quot;,PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_VariableSet_1 D6306126D7777C62322461D2A9B01505,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
    CustomProperties Pin (PinId=F9469E9590616F5ED841F1560367FCEB,PinName=&quot;else&quot;,PinFriendlyName=NSLOCTEXT(&quot;K2Node&quot;, &quot;false&quot;, &quot;false&quot;),Direction=&quot;EGPD_Output&quot;,PinType.PinCategory=&quot;exec&quot;,PinType.PinSubCategory=&quot;&quot;,PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,LinkedTo=(K2Node_VariableSet_0 49AE55162488021CCB97367439ED23F4,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
 End Object
-Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name=&quot;K2Node_VariableSet_0&quot; ExportPath=&quot;/Script/BlueprintGraph.K2Node_VariableSet'/Game/App/Enemy/BP_Enemy_Base.BP_Enemy_Base:Set Target.K2Node_VariableSet_0'&quot;
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name=&quot;K2Node_VariableSet_0&quot; ExportPath=&quot;/Script/BlueprintGraph.K2Node_VariableSet'/Game/App/Enemy/BP_Enemy_Base.BP_Enemy_Base:Set Hero Seen.K2Node_VariableSet_0'&quot;
    VariableReference=(MemberName=&quot;Target&quot;,bSelfContext=True)
    NodePosX=544
    NodePosY=160
@@ -261,7 +261,7 @@ Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name=&quot;K2Node_V
    CustomProperties Pin (PinId=ECD8A1630744DCC7F9ECF38ED1A2E5FF,PinName=&quot;Target&quot;,PinType.PinCategory=&quot;object&quot;,PinType.PinSubCategory=&quot;&quot;,PinType.PinSubCategoryObject=&quot;/Script/CoreUObject.Class'/Script/Engine.BPHero'&quot;,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
    CustomProperties Pin (PinId=08840EFF96ED60F903AEA3138B1FE2B4,PinName=&quot;Output_Get&quot;,Direction=&quot;EGPD_Output&quot;,PinType.PinCategory=&quot;object&quot;,PinType.PinSubCategory=&quot;&quot;,PinType.PinSubCategoryObject=&quot;/Script/CoreUObject.Class'/Script/Engine.BPHero'&quot;,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
 End Object
-Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name=&quot;K2Node_VariableSet_1&quot; ExportPath=&quot;/Script/BlueprintGraph.K2Node_VariableSet'/Game/App/Enemy/BP_Enemy_Base.BP_Enemy_Base:Set Target.K2Node_VariableSet_1'&quot;
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name=&quot;K2Node_VariableSet_1&quot; ExportPath=&quot;/Script/BlueprintGraph.K2Node_VariableSet'/Game/App/Enemy/BP_Enemy_Base.BP_Enemy_Base:Set Hero Seen.K2Node_VariableSet_1'&quot;
    VariableReference=(MemberName=&quot;Target&quot;,bSelfContext=True)
    NodePosX=544
    NodePosY=16

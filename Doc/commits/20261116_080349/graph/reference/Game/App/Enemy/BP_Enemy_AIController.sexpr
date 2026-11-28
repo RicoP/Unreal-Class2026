@@ -17,7 +17,7 @@
     (node "K2Node_CallFunction_0" "Get Controlled Pawn" (pos 464 624)
       (pin in "self" "Controller Object Reference")
       (pin out "ReturnValue" "Pawn Object Reference" (links (pin "K2Node_DynamicCast_1" "Object"))))
-    (node "K2Node_CallFunction_1" "Set Target" (pos 1120 448)
+    (node "K2Node_CallFunction_1" "Set Hero Seen" (pos 1120 448)
       (pin in "execute" "Exec" (links (pin "K2Node_DynamicCast_0" "then")))
       (pin out "then" "Exec")
       (pin in "self" "BP Enemy Base Object Reference" (links (pin "K2Node_DynamicCast_1" "AsBP Enemy Base")))

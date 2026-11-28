@@ -5,7 +5,7 @@
   (variables
     (added "Target" (type "BP Hero Object Reference") (category "Default") (default "") (instance-editable false)))
   (functions
-    (added "Set Target" (override false) (pure false) (const false) (access "Public") (category "") (inputs (param "Hero" (type "BP Hero Object Reference") (default "")) (param "Seen" (type "Boolean") (default ""))) (outputs)))
+    (added "Set Hero Seen" (override false) (pure false) (const false) (access "Public") (category "") (inputs (param "Hero" (type "BP Hero Object Reference") (default "")) (param "Seen" (type "Boolean") (default ""))) (outputs)))
   (defaults
     (added "Target" (old none) (new "None"))
     (changed "AIControllerClass" (old "/Script/CoreUObject.Class'/Script/AIModule.AIController'") (new "/Script/Engine.BlueprintGeneratedClass'/Game/App/Enemy/BP_Enemy_AIController.BP_Enemy_AIController_C'")))
@@ -48,9 +48,9 @@
       (node "K2Node_CallFunction_2" "GetPlayerCharacter" (pos -368 640))
       (pin in "PlayerIndex" "Integer" (default "0"))
       (pin out "ReturnValue" "Character Object Reference" (links (pin "K2Node_AIMoveTo_0" "TargetActor")))))
-  (graph "Set Target" added
+  (graph "Set Hero Seen" added
     (node-added addition
-      (node "K2Node_FunctionEntry_0" "Set Target" (pos 0 0))
+      (node "K2Node_FunctionEntry_0" "Set Hero Seen" (pos 0 0))
       (pin out "then" "Exec" (links (pin "K2Node_IfThenElse_0" "execute")))
       (pin out "Hero" "BP Hero Object Reference" (links (pin "K2Node_VariableSet_1" "Target")))
       (pin out "Seen" "Boolean" (links (pin "K2Node_IfThenElse_0" "Condition"))))
@@ -61,13 +61,13 @@
       (pin out "then" "Exec" (links (pin "K2Node_VariableSet_1" "execute")))
       (pin out "else" "Exec" (links (pin "K2Node_VariableSet_0" "execute"))))
     (node-added addition
-      (node "K2Node_VariableSet_1" "Set Target" (pos 544 16))
+      (node "K2Node_VariableSet_1" "Set Hero Seen" (pos 544 16))
       (pin in "execute" "Exec" (links (pin "K2Node_IfThenElse_0" "then")))
       (pin out "then" "Exec")
       (pin in "Target" "BP Hero Object Reference" (links (pin "K2Node_FunctionEntry_0" "Hero")))
       (pin out "Output_Get" "BP Hero Object Reference"))
     (node-added addition
-      (node "K2Node_VariableSet_0" "Set Target" (pos 544 160))
+      (node "K2Node_VariableSet_0" "Set Hero Seen" (pos 544 160))
       (pin in "execute" "Exec" (links (pin "K2Node_IfThenElse_0" "else")))
       (pin out "then" "Exec")
       (pin in "Target" "BP Hero Object Reference")

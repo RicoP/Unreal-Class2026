@@ -4,8 +4,6 @@
   (parent "/Script/Engine.Character")
   (variables
     (removed "AI Timer Handle" (type "Timer Handle Structure") (category "Default") (default "") (instance-editable false)))
-  (functions
-    (renamed "Set Target" "Set Hero Seen"))
   (defaults
     (removed "AI Timer Handle" (old "()") (new none) (display "AI Timer Handle")))
   (graph "EventGraph"
@@ -247,7 +245,7 @@
   (graph "Set Hero Seen"
     (node-moved minor
       (text "Moved Node 'Set Hero Seen'")
-      (old (node "K2Node_FunctionEntry_0" "Set Target" (pos 0 -48)))
+      (old (node "K2Node_FunctionEntry_0" "Set Hero Seen" (pos 0 -48)))
       (new (node "K2Node_FunctionEntry_0" "Set Hero Seen" (pos -96 -48))))
     (pin-links-added addition
       (text "Added Link to 'then'")

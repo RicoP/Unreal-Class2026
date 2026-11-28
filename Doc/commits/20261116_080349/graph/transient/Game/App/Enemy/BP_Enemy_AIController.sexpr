@@ -51,7 +51,7 @@
       (pin out "AsBP Enemy Base" "BP Enemy Base Object Reference" (links (pin "K2Node_CallFunction_1" "self")))
       (pin out "bSuccess" "Boolean"))
     (node-added addition
-      (node "K2Node_CallFunction_1" "Set Target" (pos 1120 448))
+      (node "K2Node_CallFunction_1" "Set Hero Seen" (pos 1120 448))
       (pin in "execute" "Exec" (links (pin "K2Node_DynamicCast_0" "then")))
       (pin out "then" "Exec")
       (pin in "self" "BP Enemy Base Object Reference" (links (pin "K2Node_DynamicCast_1" "AsBP Enemy Base")))

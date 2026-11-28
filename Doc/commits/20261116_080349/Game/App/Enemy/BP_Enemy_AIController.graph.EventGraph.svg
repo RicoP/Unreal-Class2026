@@ -85,7 +85,7 @@
         <g class="cluster default flowchart-label" id="N_EventGraph_K2Node_CallFunction_1">
           <rect style="fill:var(--node-body);stroke:var(--border-call);stroke-width:2px;" rx="0" ry="0" x="985.8437775039671" y="0.000007724761985627993" width="164.99996365070353" height="136.99999515295025"/>
           <g class="cluster-label" transform="translate(1032.1797052204606, 4.000007724761986)">
-            <foreignObject width="72.328125" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">Set Target</span></div></foreignObject>
+            <foreignObject width="72.328125" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">Set Hero Seen</span></div></foreignObject>
           </g>
         </g>
         <g class="cluster default flowchart-label" id="N_EventGraph_K2Node_DynamicCast_0">

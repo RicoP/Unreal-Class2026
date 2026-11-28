@@ -97,7 +97,7 @@
         <g class="cluster default flowchart-label" id="N_Set_Hero_Seen_K2Node_VariableSet_3">
           <rect style="fill:var(--node-body);stroke:var(--border-setter-dim);stroke-width:3px;stroke-dasharray:5 5;" rx="0" ry="0" x="2574.859467878341" y="345.50002506792543" width="164.99986678123423" height="61.0000076425074"/>
           <g class="cluster-label" transform="translate(2621.1952788895364, 349.50002506792543)">
-            <foreignObject width="72.328125" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text-dim); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text-dim);">Set Target</span></div></foreignObject>
+            <foreignObject width="72.328125" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text-dim); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text-dim);">Set Hero Seen</span></div></foreignObject>
           </g>
         </g>
         <g class="cluster default flowchart-label" id="N_Set_Hero_Seen_K2Node_VariableSet_4">
@@ -133,7 +133,7 @@
         <g class="cluster default flowchart-label" id="N_Set_Hero_Seen_K2Node_VariableSet_2">
           <rect style="fill:var(--node-body);stroke:var(--border-setter-dim);stroke-width:3px;stroke-dasharray:5 5;" rx="0" ry="0" x="740.9999962219595" y="-0.000015981197179826268" width="164.99998068988316" height="61.000024922787816"/>
           <g class="cluster-label" transform="translate(787.33589975819, 3.99998401880282)">
-            <foreignObject width="72.328125" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text-dim); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text-dim);">Set Target</span></div></foreignObject>
+            <foreignObject width="72.328125" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text-dim); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text-dim);">Set Hero Seen</span></div></foreignObject>
           </g>
         </g>
         <g class="cluster default flowchart-label" id="N_Set_Hero_Seen_K2Node_IfThenElse_0">
