@@ -371,8 +371,8 @@ to rebuild it themselves.
   guessed, GUIDs made up) and regenerates `doc.html`. These texts only show the graph as it
   is after the step (no Before view), only the part the step's old diagram showed (everything
   connected to the change, with the comment boxes around it), and
-  animation graphs (`AnimGraphNode_*`) keep their diagram SVG because the renderer doesn't know
-  them. A real export beats a guess: existing `graph/native` files are never overwritten.
+  animation graphs (`AnimGraphNode_*`) are drawn as plain function-style nodes titled with the
+  export's title, their x positions stretched by 1.5 because the editor draws them wider. A real export beats a guess: existing `graph/native` files are never overwritten.
   `--regenerate` rewrites `doc.html` from the sources, so hand edits to a step (the navmesh
   setting section in `20261109_084022`) are lost and must be added again.
 - Section order in `doc.html` (`dependencyOrder` in `export_doc.mjs`): import
