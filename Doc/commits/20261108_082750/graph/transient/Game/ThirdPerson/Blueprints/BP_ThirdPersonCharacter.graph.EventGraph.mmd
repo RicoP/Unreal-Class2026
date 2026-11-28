@@ -1,0 +1,70 @@
+---
+config:
+  look: classic
+  themeCSS: "g.node *, g.cluster * { filter: none !important; }"
+  flowchart:
+    curve: monotoneX
+    nodeSpacing: 8
+    rankSpacing: 30
+    subGraphTitleMargin:
+      top: 4
+      bottom: 4
+---
+flowchart LR
+
+    %% graph EventGraph
+
+    subgraph N_EventGraph_K2Node_EnhancedInputAction_0["◆ EnhancedInputAction IA_Zoom"]
+        N_EventGraph_K2Node_EnhancedInputAction_0_anchor_in[" "]
+        N_EventGraph_K2Node_EnhancedInputAction_0_Triggered>"<span style='display:inline-block;min-width:150px;text-align:right'>Triggered ▶</span>"]
+        N_EventGraph_K2Node_EnhancedInputAction_0_ActionValue["<span style='display:inline-block;min-width:150px;text-align:right'>Action Value ●</span>"]
+    end
+    subgraph N_EventGraph_K2Node_VariableGet_0["Get Camera Boom"]
+    end
+    subgraph N_EventGraph_K2Node_VariableGet_1["Get Target Arm Length"]
+    end
+    subgraph N_EventGraph_K2Node_PromotableOperator_0["float + float"]
+    end
+    subgraph N_EventGraph_K2Node_VariableSet_0["Set Target Arm Length"]
+        N_EventGraph_K2Node_VariableSet_0_anchor_in[" "]
+        N_EventGraph_K2Node_VariableSet_0_anchor_out[" "]
+        N_EventGraph_K2Node_VariableSet_0_TargetArmLength["<span style='display:inline-block;min-width:150px;text-align:left'>● Target Arm Length</span>"]
+        N_EventGraph_K2Node_VariableSet_0_self["<span style='display:inline-block;min-width:150px;text-align:left'>● Target</span>"]
+    end
+
+    %% Wires
+    N_EventGraph_K2Node_EnhancedInputAction_0_ActionValue --> N_EventGraph_K2Node_PromotableOperator_0
+    N_EventGraph_K2Node_EnhancedInputAction_0_Triggered ==> N_EventGraph_K2Node_VariableSet_0_anchor_in
+    N_EventGraph_K2Node_VariableGet_0 --> N_EventGraph_K2Node_VariableGet_1
+    N_EventGraph_K2Node_VariableGet_0 --> N_EventGraph_K2Node_VariableSet_0_self
+    N_EventGraph_K2Node_VariableGet_1 --> N_EventGraph_K2Node_PromotableOperator_0
+    N_EventGraph_K2Node_PromotableOperator_0 --> N_EventGraph_K2Node_VariableSet_0_TargetArmLength
+
+    %% Keep inputs left of outputs inside each node
+    N_EventGraph_K2Node_EnhancedInputAction_0_anchor_in ~~~ N_EventGraph_K2Node_EnhancedInputAction_0_Triggered
+    N_EventGraph_K2Node_EnhancedInputAction_0_anchor_in ~~~ N_EventGraph_K2Node_EnhancedInputAction_0_ActionValue
+    N_EventGraph_K2Node_VariableSet_0_TargetArmLength ~~~ N_EventGraph_K2Node_VariableSet_0_anchor_out
+    N_EventGraph_K2Node_VariableSet_0_self ~~~ N_EventGraph_K2Node_VariableSet_0_anchor_out
+    N_EventGraph_K2Node_VariableSet_0_anchor_in ~~~ N_EventGraph_K2Node_VariableSet_0_anchor_out
+
+    %% Nodes
+    style N_EventGraph_K2Node_EnhancedInputAction_0 fill:#151515,stroke:#b3261e,stroke-width:3px,color:#f2f2f2
+    style N_EventGraph_K2Node_VariableGet_0 fill:#151515,stroke:#00aaf5,stroke-width:2px,color:#00aaf5,rx:16px,ry:16px
+    style N_EventGraph_K2Node_VariableGet_1 fill:#151515,stroke:#38d500,stroke-width:2px,color:#38d500,rx:16px,ry:16px
+    style N_EventGraph_K2Node_PromotableOperator_0 fill:#151515,stroke:#38d500,stroke-width:2px,color:#38d500
+    style N_EventGraph_K2Node_VariableSet_0 fill:#151515,stroke:#2b5d8f,stroke-width:3px,color:#f2f2f2
+
+    %% Pins
+    classDef pin_anchor fill:#151515,stroke:#151515,color:#151515
+    classDef pin_exec fill:#151515,stroke:#151515,color:#ffffff
+    classDef pin_float fill:#151515,stroke:#151515,color:#38d500
+    classDef pin_object fill:#151515,stroke:#151515,color:#00aaf5
+    class N_EventGraph_K2Node_EnhancedInputAction_0_anchor_in,N_EventGraph_K2Node_VariableSet_0_anchor_in,N_EventGraph_K2Node_VariableSet_0_anchor_out pin_anchor
+    class N_EventGraph_K2Node_EnhancedInputAction_0_Triggered pin_exec
+    class N_EventGraph_K2Node_EnhancedInputAction_0_ActionValue,N_EventGraph_K2Node_VariableSet_0_TargetArmLength pin_float
+    class N_EventGraph_K2Node_VariableSet_0_self pin_object
+
+    %% Wire colours (dimmed and dashed between two nodes that aren't part of the change)
+    linkStyle 1 stroke:#ffffff,stroke-width:3px
+    linkStyle 0,4,5 stroke:#38d500,stroke-width:2px
+    linkStyle 2,3 stroke:#00aaf5,stroke-width:2px

@@ -1,0 +1,102 @@
+---
+config:
+  look: classic
+  themeCSS: "g.node *, g.cluster * { filter: none !important; }"
+  flowchart:
+    curve: monotoneX
+    nodeSpacing: 8
+    rankSpacing: 30
+    subGraphTitleMargin:
+      top: 4
+      bottom: 4
+---
+flowchart LR
+
+    %% graph EventGraph
+
+    subgraph N_EventGraph_K2Node_Event_0["◆ Event BeginPlay"]
+    end
+    subgraph N_EventGraph_K2Node_CustomEvent_0["◆ CustomEvent"]
+    end
+    subgraph N_EventGraph_K2Node_CallFunction_2["Get Player Character"]
+    end
+    subgraph N_EventGraph_K2Node_Self_0["Self"]
+    end
+    subgraph N_EventGraph_K2Node_CallFunction_1["Set Timer by Event"]
+        N_EventGraph_K2Node_CallFunction_1_anchor_in[" "]
+        N_EventGraph_K2Node_CallFunction_1_anchor_out[" "]
+        N_EventGraph_K2Node_CallFunction_1_Delegate["<span style='display:inline-block;min-width:150px;text-align:left'>● Connect to Event CustomEvent</span>"]
+        N_EventGraph_K2Node_CallFunction_1_Time["<span style='display:inline-block;min-width:150px;text-align:left'><span style='border:1px solid currentColor;border-radius:3px;padding:0 5px'>0.5</span> Time</span>"]
+        N_EventGraph_K2Node_CallFunction_1_bLooping["<span style='display:inline-block;min-width:150px;text-align:left'><span style='border:1px solid currentColor;border-radius:3px;padding:0 5px'>true</span> Looping</span>"]
+        N_EventGraph_K2Node_CallFunction_1_InitialStartDelayVariance["<span style='display:inline-block;min-width:150px;text-align:left'><span style='border:1px solid currentColor;border-radius:3px;padding:0 5px'>0.2</span> Initial Start Delay Variance</span>"]
+        N_EventGraph_K2Node_CallFunction_1_ReturnValue["<span style='display:inline-block;min-width:150px;text-align:right'>Return Value ●</span>"]
+    end
+    subgraph N_EventGraph_K2Node_AIMoveTo_0["AI MoveTo"]
+        N_EventGraph_K2Node_AIMoveTo_0_anchor_in[" "]
+        N_EventGraph_K2Node_AIMoveTo_0_anchor_out[" "]
+        N_EventGraph_K2Node_AIMoveTo_0_Pawn["<span style='display:inline-block;min-width:150px;text-align:left'>● Pawn</span>"]
+        N_EventGraph_K2Node_AIMoveTo_0_TargetActor["<span style='display:inline-block;min-width:150px;text-align:left'>● Target Actor</span>"]
+        N_EventGraph_K2Node_AIMoveTo_0_AcceptanceRadius["<span style='display:inline-block;min-width:150px;text-align:left'><span style='border:1px solid currentColor;border-radius:3px;padding:0 5px'>50</span> Acceptance Radius</span>"]
+    end
+    subgraph N_EventGraph_K2Node_VariableSet_0["Set AI Timer Handle"]
+        N_EventGraph_K2Node_VariableSet_0_anchor_in[" "]
+        N_EventGraph_K2Node_VariableSet_0_anchor_out[" "]
+        N_EventGraph_K2Node_VariableSet_0_AI_Timer_Handle["<span style='display:inline-block;min-width:150px;text-align:left'>● AI Timer Handle</span>"]
+    end
+
+    %% Wires
+    N_EventGraph_K2Node_Event_0 ==> N_EventGraph_K2Node_CallFunction_1_anchor_in
+    N_EventGraph_K2Node_CustomEvent_0 ==> N_EventGraph_K2Node_AIMoveTo_0_anchor_in
+    N_EventGraph_K2Node_CallFunction_2 --> N_EventGraph_K2Node_AIMoveTo_0_TargetActor
+    N_EventGraph_K2Node_Self_0 --> N_EventGraph_K2Node_AIMoveTo_0_Pawn
+    N_EventGraph_K2Node_CallFunction_1_ReturnValue --> N_EventGraph_K2Node_VariableSet_0_AI_Timer_Handle
+    N_EventGraph_K2Node_CallFunction_1_anchor_out ==> N_EventGraph_K2Node_VariableSet_0_anchor_in
+
+    %% Keep inputs left of outputs inside each node
+    N_EventGraph_K2Node_CallFunction_1_Delegate ~~~ N_EventGraph_K2Node_CallFunction_1_ReturnValue
+    N_EventGraph_K2Node_CallFunction_1_Delegate ~~~ N_EventGraph_K2Node_CallFunction_1_anchor_out
+    N_EventGraph_K2Node_CallFunction_1_Time ~~~ N_EventGraph_K2Node_CallFunction_1_ReturnValue
+    N_EventGraph_K2Node_CallFunction_1_Time ~~~ N_EventGraph_K2Node_CallFunction_1_anchor_out
+    N_EventGraph_K2Node_CallFunction_1_bLooping ~~~ N_EventGraph_K2Node_CallFunction_1_ReturnValue
+    N_EventGraph_K2Node_CallFunction_1_bLooping ~~~ N_EventGraph_K2Node_CallFunction_1_anchor_out
+    N_EventGraph_K2Node_CallFunction_1_InitialStartDelayVariance ~~~ N_EventGraph_K2Node_CallFunction_1_ReturnValue
+    N_EventGraph_K2Node_CallFunction_1_InitialStartDelayVariance ~~~ N_EventGraph_K2Node_CallFunction_1_anchor_out
+    N_EventGraph_K2Node_CallFunction_1_anchor_in ~~~ N_EventGraph_K2Node_CallFunction_1_ReturnValue
+    N_EventGraph_K2Node_CallFunction_1_anchor_in ~~~ N_EventGraph_K2Node_CallFunction_1_anchor_out
+    N_EventGraph_K2Node_AIMoveTo_0_Pawn ~~~ N_EventGraph_K2Node_AIMoveTo_0_anchor_out
+    N_EventGraph_K2Node_AIMoveTo_0_TargetActor ~~~ N_EventGraph_K2Node_AIMoveTo_0_anchor_out
+    N_EventGraph_K2Node_AIMoveTo_0_AcceptanceRadius ~~~ N_EventGraph_K2Node_AIMoveTo_0_anchor_out
+    N_EventGraph_K2Node_AIMoveTo_0_anchor_in ~~~ N_EventGraph_K2Node_AIMoveTo_0_anchor_out
+    N_EventGraph_K2Node_VariableSet_0_AI_Timer_Handle ~~~ N_EventGraph_K2Node_VariableSet_0_anchor_out
+    N_EventGraph_K2Node_VariableSet_0_anchor_in ~~~ N_EventGraph_K2Node_VariableSet_0_anchor_out
+
+    %% Nodes
+    style N_EventGraph_K2Node_Event_0 fill:#151515,stroke:#5c1d19,stroke-width:3px,color:#787878,stroke-dasharray:5 5
+    style N_EventGraph_K2Node_CustomEvent_0 fill:#151515,stroke:#5c1d19,stroke-width:3px,color:#787878,stroke-dasharray:5 5
+    style N_EventGraph_K2Node_CallFunction_2 fill:#151515,stroke:#0c587a,stroke-width:2px,color:#0c587a,stroke-dasharray:5 5,rx:16px,ry:16px
+    style N_EventGraph_K2Node_Self_0 fill:#151515,stroke:#0c587a,stroke-width:2px,color:#0c587a,stroke-dasharray:5 5,rx:16px,ry:16px
+    style N_EventGraph_K2Node_CallFunction_1 fill:#151515,stroke:#2b3b45,stroke-width:2px,color:#787878,stroke-dasharray:5 5
+    style N_EventGraph_K2Node_AIMoveTo_0 fill:#151515,stroke:#2b3b45,stroke-width:2px,color:#787878,stroke-dasharray:5 5
+    style N_EventGraph_K2Node_VariableSet_0 fill:#151515,stroke:#2b5d8f,stroke-width:3px,color:#f2f2f2
+
+    %% Pins
+    classDef pin_anchor fill:#151515,stroke:#151515,color:#151515
+    classDef pin_boolean_dim fill:#151515,stroke:#151515,color:#4f0c0c
+    classDef pin_delegate_dim fill:#151515,stroke:#151515,color:#7e2525
+    classDef pin_float_dim fill:#151515,stroke:#151515,color:#256b0c
+    classDef pin_object_dim fill:#151515,stroke:#151515,color:#0c587a
+    classDef pin_other fill:#151515,stroke:#151515,color:#777777
+    classDef pin_other_dim fill:#151515,stroke:#151515,color:#414141
+    class N_EventGraph_K2Node_CallFunction_1_anchor_in,N_EventGraph_K2Node_CallFunction_1_anchor_out,N_EventGraph_K2Node_AIMoveTo_0_anchor_in,N_EventGraph_K2Node_AIMoveTo_0_anchor_out,N_EventGraph_K2Node_VariableSet_0_anchor_in,N_EventGraph_K2Node_VariableSet_0_anchor_out pin_anchor
+    class N_EventGraph_K2Node_CallFunction_1_bLooping pin_boolean_dim
+    class N_EventGraph_K2Node_CallFunction_1_Delegate pin_delegate_dim
+    class N_EventGraph_K2Node_CallFunction_1_Time,N_EventGraph_K2Node_CallFunction_1_InitialStartDelayVariance,N_EventGraph_K2Node_AIMoveTo_0_AcceptanceRadius pin_float_dim
+    class N_EventGraph_K2Node_AIMoveTo_0_Pawn,N_EventGraph_K2Node_AIMoveTo_0_TargetActor pin_object_dim
+    class N_EventGraph_K2Node_VariableSet_0_AI_Timer_Handle pin_other
+    class N_EventGraph_K2Node_CallFunction_1_ReturnValue pin_other_dim
+
+    %% Wire colours (dimmed and dashed between two nodes that aren't part of the change)
+    linkStyle 5 stroke:#ffffff,stroke-width:3px
+    linkStyle 0,1 stroke:#7e7e7e,stroke-width:3px,stroke-dasharray:6 4
+    linkStyle 2,3 stroke:#0c587a,stroke-width:2px,stroke-dasharray:6 4
+    linkStyle 4 stroke:#777777,stroke-width:2px

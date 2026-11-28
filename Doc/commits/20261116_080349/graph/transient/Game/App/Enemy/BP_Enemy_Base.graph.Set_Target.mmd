@@ -1,0 +1,80 @@
+---
+config:
+  look: classic
+  themeCSS: "g.node *, g.cluster * { filter: none !important; }"
+  flowchart:
+    curve: monotoneX
+    nodeSpacing: 8
+    rankSpacing: 30
+    subGraphTitleMargin:
+      top: 4
+      bottom: 4
+---
+flowchart LR
+
+    %% graph Function Set Target
+
+    subgraph N_Set_Target_K2Node_FunctionEntry_0["Set Target"]
+        N_Set_Target_K2Node_FunctionEntry_0_anchor_in[" "]
+        N_Set_Target_K2Node_FunctionEntry_0_anchor_out[" "]
+        N_Set_Target_K2Node_FunctionEntry_0_Hero["<span style='display:inline-block;min-width:150px;text-align:right'>Hero ●</span>"]
+        N_Set_Target_K2Node_FunctionEntry_0_Seen["<span style='display:inline-block;min-width:150px;text-align:right'>Seen ●</span>"]
+    end
+    subgraph N_Set_Target_K2Node_IfThenElse_0["Branch"]
+        N_Set_Target_K2Node_IfThenElse_0_anchor_in[" "]
+        N_Set_Target_K2Node_IfThenElse_0_Condition["<span style='display:inline-block;min-width:150px;text-align:left'>● Condition</span>"]
+        N_Set_Target_K2Node_IfThenElse_0_then>"<span style='display:inline-block;min-width:150px;text-align:right'>True ▶</span>"]
+        N_Set_Target_K2Node_IfThenElse_0_else>"<span style='display:inline-block;min-width:150px;text-align:right'>False ▶</span>"]
+        %% pin-order N_Set_Target_K2Node_IfThenElse_0_then N_Set_Target_K2Node_IfThenElse_0_else
+    end
+    subgraph N_Set_Target_K2Node_VariableSet_1["Set Target"]
+        N_Set_Target_K2Node_VariableSet_1_anchor_in[" "]
+        N_Set_Target_K2Node_VariableSet_1_anchor_out[" "]
+        N_Set_Target_K2Node_VariableSet_1_Target["<span style='display:inline-block;min-width:150px;text-align:left'>● Target</span>"]
+    end
+    subgraph N_Set_Target_K2Node_VariableSet_0["Set Target"]
+        N_Set_Target_K2Node_VariableSet_0_anchor_in[" "]
+        N_Set_Target_K2Node_VariableSet_0_anchor_out[" "]
+        N_Set_Target_K2Node_VariableSet_0_Target["<span style='display:inline-block;min-width:150px;text-align:left'>● Target</span>"]
+    end
+
+    %% Wires
+    N_Set_Target_K2Node_FunctionEntry_0_Hero --> N_Set_Target_K2Node_VariableSet_1_Target
+    N_Set_Target_K2Node_FunctionEntry_0_Seen --> N_Set_Target_K2Node_IfThenElse_0_Condition
+    N_Set_Target_K2Node_FunctionEntry_0_anchor_out ==> N_Set_Target_K2Node_IfThenElse_0_anchor_in
+    N_Set_Target_K2Node_IfThenElse_0_else ==> N_Set_Target_K2Node_VariableSet_0_anchor_in
+    N_Set_Target_K2Node_IfThenElse_0_then ==> N_Set_Target_K2Node_VariableSet_1_anchor_in
+
+    %% Keep inputs left of outputs inside each node
+    N_Set_Target_K2Node_FunctionEntry_0_anchor_in ~~~ N_Set_Target_K2Node_FunctionEntry_0_Hero
+    N_Set_Target_K2Node_FunctionEntry_0_anchor_in ~~~ N_Set_Target_K2Node_FunctionEntry_0_Seen
+    N_Set_Target_K2Node_FunctionEntry_0_anchor_in ~~~ N_Set_Target_K2Node_FunctionEntry_0_anchor_out
+    N_Set_Target_K2Node_IfThenElse_0_Condition ~~~ N_Set_Target_K2Node_IfThenElse_0_then
+    N_Set_Target_K2Node_IfThenElse_0_Condition ~~~ N_Set_Target_K2Node_IfThenElse_0_else
+    N_Set_Target_K2Node_IfThenElse_0_anchor_in ~~~ N_Set_Target_K2Node_IfThenElse_0_then
+    N_Set_Target_K2Node_IfThenElse_0_anchor_in ~~~ N_Set_Target_K2Node_IfThenElse_0_else
+    N_Set_Target_K2Node_VariableSet_1_Target ~~~ N_Set_Target_K2Node_VariableSet_1_anchor_out
+    N_Set_Target_K2Node_VariableSet_1_anchor_in ~~~ N_Set_Target_K2Node_VariableSet_1_anchor_out
+    N_Set_Target_K2Node_VariableSet_0_Target ~~~ N_Set_Target_K2Node_VariableSet_0_anchor_out
+    N_Set_Target_K2Node_VariableSet_0_anchor_in ~~~ N_Set_Target_K2Node_VariableSet_0_anchor_out
+
+    %% Nodes
+    style N_Set_Target_K2Node_FunctionEntry_0 fill:#151515,stroke:#8a8a8a,stroke-width:2px,color:#f2f2f2
+    style N_Set_Target_K2Node_IfThenElse_0 fill:#151515,stroke:#8a8a8a,stroke-width:2px,color:#f2f2f2
+    style N_Set_Target_K2Node_VariableSet_1 fill:#151515,stroke:#2b5d8f,stroke-width:3px,color:#f2f2f2
+    style N_Set_Target_K2Node_VariableSet_0 fill:#151515,stroke:#2b5d8f,stroke-width:3px,color:#f2f2f2
+
+    %% Pins
+    classDef pin_anchor fill:#151515,stroke:#151515,color:#151515
+    classDef pin_boolean fill:#151515,stroke:#151515,color:#950000
+    classDef pin_exec fill:#151515,stroke:#151515,color:#ffffff
+    classDef pin_object fill:#151515,stroke:#151515,color:#00aaf5
+    class N_Set_Target_K2Node_FunctionEntry_0_anchor_in,N_Set_Target_K2Node_FunctionEntry_0_anchor_out,N_Set_Target_K2Node_IfThenElse_0_anchor_in,N_Set_Target_K2Node_VariableSet_1_anchor_in,N_Set_Target_K2Node_VariableSet_1_anchor_out,N_Set_Target_K2Node_VariableSet_0_anchor_in,N_Set_Target_K2Node_VariableSet_0_anchor_out pin_anchor
+    class N_Set_Target_K2Node_FunctionEntry_0_Seen,N_Set_Target_K2Node_IfThenElse_0_Condition pin_boolean
+    class N_Set_Target_K2Node_IfThenElse_0_then,N_Set_Target_K2Node_IfThenElse_0_else pin_exec
+    class N_Set_Target_K2Node_FunctionEntry_0_Hero,N_Set_Target_K2Node_VariableSet_1_Target,N_Set_Target_K2Node_VariableSet_0_Target pin_object
+
+    %% Wire colours (dimmed and dashed between two nodes that aren't part of the change)
+    linkStyle 1 stroke:#950000,stroke-width:2px
+    linkStyle 2,3,4 stroke:#ffffff,stroke-width:3px
+    linkStyle 0 stroke:#00aaf5,stroke-width:2px

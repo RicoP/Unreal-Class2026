@@ -363,6 +363,17 @@ to rebuild it themselves.
   (`assetMetadata`, `kind="retarget"`); the heading reads "Retarget <N>
   <type> assets in <folder>", and these sections come right after the
   import steps.
+- Retrofitting old steps: steps finished before the plugin wrote `graph/native` (steps 1-11)
+  were given editor views afterwards, from their lossy `.sexpr` references:
+  `python Plugins/BlueprintDiffExport/Tools/retrofit_step.py Doc/commits/<step>` redraws the
+  step's diagrams one per graph, writes approximate editor texts (`sexpr_to_native.py`: classes
+  from the node ids, titles from the export's titles, function owners, struct and class paths
+  guessed, GUIDs made up) and regenerates `doc.html`. These texts only show the graph as it
+  is after the step (no Before view, and the whole graph, not only the changed part), and
+  animation graphs (`AnimGraphNode_*`) keep their diagram SVG because the renderer doesn't know
+  them. A real export beats a guess: existing `graph/native` files are never overwritten.
+  `--regenerate` rewrites `doc.html` from the sources, so hand edits to a step (the navmesh
+  setting section in `20261109_084022`) are lost and must be added again.
 - Section order in `doc.html` (`dependencyOrder` in `export_doc.mjs`): import
   steps first, then every asset after the assets of the same doc it refers
   to, so students build what is needed before what needs it (`BP_Hero` before
