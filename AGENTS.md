@@ -369,7 +369,8 @@ to rebuild it themselves.
   step's diagrams one per graph, writes approximate editor texts (`sexpr_to_native.py`: classes
   from the node ids, titles from the export's titles, function owners, struct and class paths
   guessed, GUIDs made up) and regenerates `doc.html`. These texts only show the graph as it
-  is after the step (no Before view, and the whole graph, not only the changed part), and
+  is after the step (no Before view), only the part the step's old diagram showed (everything
+  connected to the change, with the comment boxes around it), and
   animation graphs (`AnimGraphNode_*`) keep their diagram SVG because the renderer doesn't know
   them. A real export beats a guess: existing `graph/native` files are never overwritten.
   `--regenerate` rewrites `doc.html` from the sources, so hand edits to a step (the navmesh
