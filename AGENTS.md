@@ -278,7 +278,7 @@ to rebuild it themselves.
   then the summary list is empty. `withoutIdleDefaultEvents` therefore leaves
   those comment boxes out of both texts; unchanged ones stay. The renderer files
   stay as they are.
-- A `doc.html` with more than one section starts with a `Contents` list
+- Every `doc.html` starts with a `Contents` list
   (`<nav class="toc">`) of links to its sections: `writeDoc` gives every
   `<section>` an `id` made from its heading (made unique) and links to it.
   The headings stay plain `<h2>` without attributes, because the site index
