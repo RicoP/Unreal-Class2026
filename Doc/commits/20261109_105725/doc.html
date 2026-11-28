@@ -18,6 +18,9 @@
       body[data-palette="blue-yellow-safe"] svg { --border-event: #ff7043; --border-setter: #9fb6ff; --border-call: #4f7f8f; --pin-boolean: #ff4f6d; --pin-byte: #b0b0b0; --pin-integer: #888888; --pin-integer64: #c8c8c8; --pin-float: #7dff4d; --pin-name: #ce93d8; --pin-string: #009e73; --pin-text: #ff9de2; --pin-vector: #ffb000; --pin-rotator: #d070ff; --pin-transform: #ff8c1a; --pin-object: #ab47bc; --pin-delegate: #e53935; --pin-other: #777777; }
       body[data-palette="high-contrast"] svg { --node-body: #000000; --text: #ffffff; --text-muted: #d0d0d0; --border-event: #ff8c1a; --border-setter: #5aa9ff; --border-call: #a8c8e8; --border-neutral: #bfbfbf; --border-function: #e0e0e0; --border-context: #808080; --table-header: #262626; --table-stripe: #101010; --pin-exec: #ffffff; --pin-boolean: #ff6680; --pin-byte: #00e0d0; --pin-integer: #00ffc8; --pin-integer64: #b8ffe0; --pin-float: #7dff4d; --pin-name: #e0a3ff; --pin-string: #ff66ff; --pin-text: #ffb3d1; --pin-vector: #ffe14d; --pin-rotator: #c0ccff; --pin-transform: #ffad5c; --pin-object: #33d1ff; --pin-delegate: #ff5c5c; --pin-other: #c8c8c8; }
       body[data-palette="greyscale"] svg { --node-body: #000000; --text: #ffffff; --text-muted: #bdbdbd; --border-event: #ffffff; --border-setter: #808080; --border-call: #b8b8b8; --border-neutral: #6e6e6e; --border-function: #bdbdbd; --border-context: #4a4a4a; --table-header: #262626; --table-stripe: #141414; --pin-exec: #ffffff; --pin-boolean: #5c5c5c; --pin-byte: #8e8e8e; --pin-integer: #c6c6c6; --pin-integer64: #c6c6c6; --pin-float: #c6c6c6; --pin-name: #8e8e8e; --pin-string: #8e8e8e; --pin-text: #8e8e8e; --pin-vector: #ffffff; --pin-rotator: #c6c6c6; --pin-transform: #8e8e8e; --pin-object: #8e8e8e; --pin-delegate: #5c5c5c; --pin-other: #6e6e6e; }
+      div.intro { margin: 16px 0 8px; padding: 12px 16px; border: 1px solid #3a3a3a; background: #151515; }
+      div.intro .intro-title { margin: 0 0 6px; font-size: 16px; font-weight: bold; }
+      div.intro p { margin: 0 0 8px; max-width: 70ch; line-height: 1.6; }
       nav.toc { margin: 16px 0 8px; padding: 12px 16px; border: 1px solid var(--border-neutral, #3a3a3a); background: #151515; }
       nav.toc p { margin: 0 0 6px; font-weight: bold; }
       nav.toc ol { margin: 0; padding-left: 28px; font-size: 14px; line-height: 1.7; }
@@ -28,6 +31,12 @@
     <header>
       <label>Colours <select id="palette"><option value="default">Unreal editor</option><option value="red-green-safe">Red-green safe (protanopia, deuteranopia)</option><option value="blue-yellow-safe">Blue-yellow safe (tritanopia)</option><option value="high-contrast">High contrast</option><option value="greyscale">Greyscale (achromatopsia, print)</option></select></label>
     </header>
+    <div class="intro">
+      <h2 class="intro-title">About this step</h2>
+      <p>In this step, you give the enemies a better look.</p>
+      <p>You import the Kenney characters. They share their animations. Then you change the enemy Blueprints to use the new characters and their animations.</p>
+      <p>You also recreate the level geometry from the screenshot.</p>
+    </div>
     <nav class="toc">
       <p>Contents</p>
       <ol>

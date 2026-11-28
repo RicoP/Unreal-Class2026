@@ -278,6 +278,13 @@ to rebuild it themselves.
   then the summary list is empty. `withoutIdleDefaultEvents` therefore leaves
   those comment boxes out of both texts; unchanged ones stay. The renderer files
   stay as they are.
+- Every step doc has a short introduction above the Contents (`<div class="intro">`, heading
+  "About this step", a class on the `<h2>` because the site index only reads plain ones): what
+  the step does and why, in plain English that follows ASD-STE100 (short sentences, active
+  voice, present tense, one idea per sentence, no detail that the doc itself holds). The text is
+  `intro.txt` in the step folder (paragraphs separated by a blank line); `writeDoc` embeds it, so
+  `--regenerate` keeps it. Write it for the Transient step before `--finish`. Steps with hand
+  edits (`20261109_084022`, `20261109_105725`) got the block inserted by script instead.
 - Every `doc.html` starts with a `Contents` list
   (`<nav class="toc">`) of links to its sections: `writeDoc` gives every
   `<section>` an `id` made from its heading (made unique) and links to it.

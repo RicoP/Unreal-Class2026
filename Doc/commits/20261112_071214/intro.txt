@@ -1,0 +1,5 @@
+In this step, you animate the enemy.
+
+You make a Blend Space that mixes the idle animation and the walk animation. You make an Animation Blueprint that sets the mix from the speed of the enemy. Then you set the enemy Blueprint to use it.
+
+The enemy now looks correct when it stands still and when it moves.

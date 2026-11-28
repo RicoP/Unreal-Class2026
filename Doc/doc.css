@@ -123,3 +123,9 @@ body.step { padding: 24px 16px; }
 
 /* The index lists its steps as a row of jump markers. */
 .index .toc ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; padding-left: 0; }
+
+/* The introduction above the contents: what the step does and why (intro.txt in the step folder). */
+.step .intro { margin: 16px 0 8px; padding: 12px 16px; border: 1px solid var(--border-neutral); background: var(--node-body); }
+.step .intro .intro-title { margin: 0 0 6px; font-size: 16px; font-weight: bold; color: var(--text); }
+.step .intro p { margin: 0 0 8px; max-width: 70ch; line-height: 1.6; color: var(--text); }
+.step .intro p:last-child { margin-bottom: 0; }

@@ -1,0 +1,5 @@
+In this step, the player attacks and the enemy takes damage.
+
+You add an Input Action for the left mouse button. The player Blueprint plays an attack montage when the player presses the button. You change the animations for the attack.
+
+The enemy gets a Life value. It dies when the Life value reaches zero.

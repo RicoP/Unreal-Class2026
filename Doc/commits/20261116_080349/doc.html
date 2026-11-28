@@ -15,6 +15,12 @@
     <header>
       <label>Colours <select id="palette"><option value="default">Unreal editor</option><option value="red-green-safe">Red-green safe (protanopia, deuteranopia)</option><option value="blue-yellow-safe">Blue-yellow safe (tritanopia)</option><option value="high-contrast">High contrast</option><option value="greyscale">Greyscale (achromatopsia, print)</option></select></label>
     </header>
+    <div class="intro">
+      <h2 class="intro-title">About this step</h2>
+      <p>In this step, the enemy chases the player only when it sees the player.</p>
+      <p>You make an AI Controller with an AI Perception component. The component gives the enemy sight. A new function stores the hero when the enemy sees the hero. It clears the hero when the enemy does not see the hero.</p>
+      <p>The enemy moves only to a target that is set. Before this step, it always moved to the player.</p>
+    </div>
     <nav class="toc">
       <p>Contents</p>
       <ol>

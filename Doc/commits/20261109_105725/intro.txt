@@ -1,0 +1,5 @@
+In this step, you give the enemies a better look.
+
+You import the Kenney characters. They share their animations. Then you change the enemy Blueprints to use the new characters and their animations.
+
+You also recreate the level geometry from the screenshot.
