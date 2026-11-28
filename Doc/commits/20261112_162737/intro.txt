@@ -1,5 +1,5 @@
-In this step, the player attacks and the enemy takes damage.
+In this step, the enemy reacts to a hit.
 
-You add an Input Action for the left mouse button. The player Blueprint plays an attack montage when the player presses the button. You change the animations for the attack.
+You give the enemy a Life value. The enemy plays a montage when the weapon hits it. The montage holds its last frame. The Animation Blueprint of the enemy gets a Slot node, which plays the montage.
 
-The enemy gets a Life value. It dies when the Life value reaches zero.
+The enemy now dies when the Life value reaches zero.

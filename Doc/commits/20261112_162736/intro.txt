@@ -1,0 +1,5 @@
+In this step, the player attacks.
+
+You add an Input Action for the left mouse button and add it to the input mapping. The player Blueprint plays an attack montage when the player presses the button. A variable blocks a new attack while an attack plays. You also change the attack animation so that it plays on the spot.
+
+The enemy in the next step reacts to this attack.
