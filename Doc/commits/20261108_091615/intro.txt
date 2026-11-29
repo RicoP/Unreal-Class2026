@@ -1,0 +1,5 @@
+In this step, you limit the camera zoom.
+
+You change the zoom Input Action. You also change the player Blueprint. The camera arm now stays between a shortest length and a longest length.
+
+The camera cannot go too close to the character. It also cannot go too far away.

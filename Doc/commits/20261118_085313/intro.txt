@@ -1,0 +1,5 @@
+In this step, you make the chase work on the navigation mesh.
+
+The enemy remembers the last place that it could reach. When a move fails, the enemy goes to that place. You also change the ghost and the AI Controller for the chase.
+
+The enemy keeps moving when the target is in a place that it cannot reach.

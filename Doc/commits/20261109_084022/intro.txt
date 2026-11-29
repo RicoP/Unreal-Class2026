@@ -1,0 +1,5 @@
+In this step, you add the first enemy.
+
+You make an enemy Character Blueprint. It moves to the player. You also make a child Blueprint for a second enemy.
+
+An enemy must know where it can walk. A Nav Mesh Bounds Volume in the level and one project setting give it this information. The setting keeps the navigation mesh current when the level changes.

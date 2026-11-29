@@ -1,0 +1,5 @@
+In this step, the enemy reacts to a hit.
+
+You give the enemy a Life value. The enemy plays a montage when the weapon hits it. The montage holds its last frame. The Animation Blueprint of the enemy gets a Slot node, which plays the montage.
+
+The enemy now dies when the Life value reaches zero.

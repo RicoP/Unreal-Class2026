@@ -1,0 +1,399 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="my-svg" width="100%" style="max-width: 1593.98px; background-color: transparent;" viewBox="-7.5 -18 1593.98 560" role="graphics-document document" aria-roledescription="flowchart-v2">
+  <metadata>
+    <bde:asset xmlns:bde="urn:blueprint-diff-export" package="/Game/App/Hero/BP_Hero" kind="blueprint" class="Blueprint" type="Blueprint Class" new="true" revision="none" parent="/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter_C" part="graph" graph="EventGraph" source="graph/transient/Game/App/Hero/BP_Hero.sexpr"/>
+  </metadata>
+  <style>
+    :where(svg){--node-body:#151515;--text:#f2f2f2;--text-muted:#999999;--border-event:#b3261e;--border-setter:#2b5d8f;--border-neutral:#3a3a3a;--border-function:#8a8a8a;--border-call:#456980;--border-context:#555555;--table-header:#262626;--table-stripe:#1c1c1c;--pin-exec:#ffffff;--pin-boolean:#950000;--pin-byte:#006f65;--pin-integer:#1fe3af;--pin-integer64:#ace3af;--pin-float:#38d500;--pin-name:#cd82ff;--pin-string:#ff00d4;--pin-text:#e77caa;--pin-vector:#ffca23;--pin-rotator:#a0b4ff;--pin-transform:#ff7300;--pin-object:#00aaf5;--pin-delegate:#ff3838;--pin-class:#5900bc;--pin-struct:#0059cb;--pin-interface:#f1ffaa;--pin-other:#777777;--text-dim:color-mix(in srgb, var(--text) 45%, var(--node-body));--border-event-dim:color-mix(in srgb, var(--border-event) 45%, var(--node-body));--border-setter-dim:color-mix(in srgb, var(--border-setter) 45%, var(--node-body));--border-function-dim:color-mix(in srgb, var(--border-function) 45%, var(--node-body));--border-call-dim:color-mix(in srgb, var(--border-call) 45%, var(--node-body));--pin-exec-dim:color-mix(in srgb, var(--pin-exec) 45%, var(--node-body));--pin-boolean-dim:color-mix(in srgb, var(--pin-boolean) 45%, var(--node-body));--pin-byte-dim:color-mix(in srgb, var(--pin-byte) 45%, var(--node-body));--pin-integer-dim:color-mix(in srgb, var(--pin-integer) 45%, var(--node-body));--pin-integer64-dim:color-mix(in srgb, var(--pin-integer64) 45%, var(--node-body));--pin-float-dim:color-mix(in srgb, var(--pin-float) 45%, var(--node-body));--pin-name-dim:color-mix(in srgb, var(--pin-name) 45%, var(--node-body));--pin-string-dim:color-mix(in srgb, var(--pin-string) 45%, var(--node-body));--pin-text-dim:color-mix(in srgb, var(--pin-text) 45%, var(--node-body));--pin-vector-dim:color-mix(in srgb, var(--pin-vector) 45%, var(--node-body));--pin-rotator-dim:color-mix(in srgb, var(--pin-rotator) 45%, var(--node-body));--pin-transform-dim:color-mix(in srgb, var(--pin-transform) 45%, var(--node-body));--pin-object-dim:color-mix(in srgb, var(--pin-object) 45%, var(--node-body));--pin-delegate-dim:color-mix(in srgb, var(--pin-delegate) 45%, var(--node-body));--pin-other-dim:color-mix(in srgb, var(--pin-other) 45%, var(--node-body));}
+  </style>
+  <style>
+    #my-svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;fill:#333;}
+    #my-svg .error-icon{fill:#552222;}
+    #my-svg .error-text{fill:#552222;stroke:#552222;}
+    #my-svg .edge-thickness-normal{stroke-width:2px;}
+    #my-svg .edge-thickness-thick{stroke-width:3.5px;}
+    #my-svg .edge-pattern-solid{stroke-dasharray:0;}
+    #my-svg .edge-pattern-dashed{stroke-dasharray:3;}
+    #my-svg .edge-pattern-dotted{stroke-dasharray:2;}
+    #my-svg .marker{fill:#333333;stroke:#333333;}
+    #my-svg .marker.cross{stroke:#333333;}
+    #my-svg svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;}
+    #my-svg .label{font-family:"trebuchet ms",verdana,arial,sans-serif;color:#333;}
+    #my-svg .cluster-label text{fill:#333;}
+    #my-svg .cluster-label span,#my-svg p{color:#333;}
+    #my-svg .label text,#my-svg span,#my-svg p{fill:#333;color:#333;}
+    #my-svg .node rect,#my-svg .node circle,#my-svg .node ellipse,#my-svg .node polygon,#my-svg .node path{fill:#ECECFF;stroke:#9370DB;stroke-width:1px;}
+    #my-svg .flowchart-label text{text-anchor:middle;}
+    #my-svg .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}
+    #my-svg .node .label{text-align:center;}
+    #my-svg .node.clickable{cursor:pointer;}
+    #my-svg .arrowheadPath{fill:#333333;}
+    #my-svg .edgePath .path{stroke:#333333;stroke-width:2.0px;}
+    #my-svg .flowchart-link{stroke:#333333;fill:none;}
+    #my-svg .edgeLabel{background-color:#e8e8e8;text-align:center;}
+    #my-svg .edgeLabel rect{opacity:0.5;background-color:#e8e8e8;fill:#e8e8e8;}
+    #my-svg .labelBkg{background-color:rgba(232, 232, 232, 0.5);}
+    #my-svg .cluster rect{fill:#ffffde;stroke:#aaaa33;stroke-width:1px;}
+    #my-svg .cluster text{fill:#333;}
+    #my-svg .cluster span,#my-svg p{color:#333;}
+    #my-svg div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:12px;background:hsl(80, 100%, 96.2745098039%);border:1px solid #aaaa33;border-radius:2px;pointer-events:none;z-index:100;}
+    #my-svg .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#333;}
+    #my-svg g.node *,#my-svg g.cluster *{filter:none!important;}
+    #my-svg :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}
+    #my-svg .pin_anchor&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--node-body)!important;}
+    #my-svg .pin_anchor span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--node-body)!important;}
+    #my-svg .pin_anchor tspan{fill:var(--node-body)!important;}
+    #my-svg .pin_boolean&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-boolean)!important;}
+    #my-svg .pin_boolean span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-boolean)!important;}
+    #my-svg .pin_boolean tspan{fill:var(--pin-boolean)!important;}
+    #my-svg .pin_exec&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-exec)!important;}
+    #my-svg .pin_exec span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-exec)!important;}
+    #my-svg .pin_exec tspan{fill:var(--pin-exec)!important;}
+    #my-svg .pin_name&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-name)!important;}
+    #my-svg .pin_name span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-name)!important;}
+    #my-svg .pin_name tspan{fill:var(--pin-name)!important;}
+    #my-svg .pin_object&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-object)!important;}
+    #my-svg .pin_object span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-object)!important;}
+    #my-svg .pin_object tspan{fill:var(--pin-object)!important;}
+    #my-svg .pin_other&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-other)!important;}
+    #my-svg .pin_other span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-other)!important;}
+    #my-svg .pin_other tspan{fill:var(--pin-other)!important;}
+  </style>
+  <g>
+    <marker id="my-svg_flowchart-pointEnd" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-00aaf5" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-object);stroke:var(--pin-object);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-ffffff" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-exec);stroke:var(--pin-exec);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointStart" class="marker flowchart" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-circleEnd" class="marker flowchart" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+      <circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-circleStart" class="marker flowchart" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+      <circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-crossEnd" class="marker cross flowchart" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-crossStart" class="marker cross flowchart" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <g class="root">
+      <g class="clusters"/>
+      <g class="edgePaths"/>
+      <g class="edgeLabels"/>
+      <g class="nodes">
+        <g class="root" transform="translate(-7.5, 0)">
+          <g class="clusters">
+            <g class="cluster default flowchart-label" id="C_EventGraph_EdGraphNode_Comment_2">
+              <rect style="fill:none;stroke:#6c6c6c;stroke-width:2px;" rx="0" ry="0" x="71.00000179521749" y="-15.999983522295963" width="1451.984379010275" height="374.999987590313"/>
+              <g class="cluster-label" transform="translate(643.585941300355, -9.999969910085213)">
+                <foreignObject width="306.8125" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: rgb(108, 108, 108); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:#6c6c6c;">Moved over from BP_ThirdPersonCharacter</span></div></foreignObject>
+              </g>
+            </g>
+            <g class="cluster default flowchart-label" id="C_EventGraph_EdGraphNode_Comment_1">
+              <rect style="fill:none;stroke:#6c6c6c;stroke-width:2px;" rx="0" ry="0" x="832.0000237494706" y="21.00002854168406" width="383.999957969785" height="109.99996363520631"/>
+              <g class="cluster-label" transform="translate(977.1171570971608, 27.000020842254116)">
+                <foreignObject width="93.765625" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: rgb(108, 108, 108); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:#6c6c6c;">New Variable</span></div></foreignObject>
+              </g>
+            </g>
+            <g class="cluster default flowchart-label" id="N_EventGraph_K2Node_Event_0">
+              <rect style="fill:var(--node-body);stroke:var(--border-event);stroke-width:3px;" rx="0" ry="0" x="83.00000179521739" y="36.00001236051321" width="230.00000186115506" height="62.999988907575585"/>
+              <g class="cluster-label" transform="translate(100.39843867346642, 40.00001236051321)">
+                <foreignObject width="195.203125" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">◆ Event ActorBeginOverlap</span></div></foreignObject>
+              </g>
+            </g>
+            <g class="cluster default flowchart-label" id="N_EventGraph_K2Node_DynamicCast_0">
+              <rect style="fill:var(--node-body);stroke:var(--border-function);stroke-width:2px;" rx="0" ry="0" x="372.9999991849066" y="37.00002254694698" width="377.9999893113972" height="101.99999094158414"/>
+              <g class="cluster-label" transform="translate(472.1328120306134, 41.00002254694698)">
+                <foreignObject width="179.734375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">Cast To BP_Weapon_Base</span></div></foreignObject>
+              </g>
+            </g>
+            <g class="cluster default flowchart-label" id="N_EventGraph_K2Node_CallFunction_6">
+              <rect style="fill:var(--node-body);stroke:var(--border-call);stroke-width:2px;" rx="0" ry="0" x="1279.00001603365" y="58.000011421740055" width="231.9843647718426" height="288.999992646277"/>
+              <g class="cluster-label" transform="translate(1296.8047015279533, 62.000011421740055)">
+                <foreignObject width="196.375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">Attach Actor To Component</span></div></foreignObject>
+              </g>
+            </g>
+            <g class="cluster default flowchart-label" id="N_EventGraph_K2Node_VariableSet_1">
+              <rect style="fill:var(--node-body);stroke:var(--border-setter);stroke-width:3px;" rx="0" ry="0" x="844.0000237494706" y="58.00000233054163" width="359.999957969785" height="60.99998984634874"/>
+              <g class="cluster-label" transform="translate(957.6875304028391, 62.00000233054163)">
+                <foreignObject width="132.625" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">Set Active Weapon</span></div></foreignObject>
+              </g>
+            </g>
+          </g>
+          <g class="edgePaths">
+            <path d="M313,82C341.6699660001129,82,341.6699660001129,81.99999531432985,370.33993200022576,81.99999531432985" id="L-N_EventGraph_K2Node_Event_0_OtherActor-N_EventGraph_K2Node_DynamicCast_0_Object-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_Event_0_OtherActor LE-N_EventGraph_K2Node_DynamicCast_0_Object" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+            <path d="M313.0000036563724,50.50000086054206C341.66996782829915,50.50000086054206,341.66996782829915,50.50001606196162,370.3399320002259,50.50001606196162" id="L-N_EventGraph_K2Node_Event_0_anchor_out-N_EventGraph_K2Node_DynamicCast_0_anchor_in-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_Event_0_anchor_out LE-N_EventGraph_K2Node_DynamicCast_0_anchor_in" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+            <path d="M751,122C796.169978282395,122,796.169978282395,102.00000142455099,841.33995656479,102.00000142455099" id="L-N_EventGraph_K2Node_DynamicCast_0_AsBP_Weapon_Base-N_EventGraph_K2Node_VariableSet_1_Active_Weapon-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_DynamicCast_0_AsBP_Weapon_Base LE-N_EventGraph_K2Node_VariableSet_1_Active_Weapon" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+            <path d="M751.5,82.5C796.4199782823949,82.5,796.4199782823949,71.50000650137662,841.3399565647899,71.50000650137662" id="L-N_EventGraph_K2Node_DynamicCast_0_then-N_EventGraph_K2Node_VariableSet_1_anchor_in-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_DynamicCast_0_then LE-N_EventGraph_K2Node_VariableSet_1_anchor_in" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+            <path d="M1204,102C1240.1699744244845,102,1240.1699744244845,102.00000142455099,1276.339948848969,102.00000142455099" id="L-N_EventGraph_K2Node_VariableSet_1_Output_Get-N_EventGraph_K2Node_CallFunction_6_self-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_VariableSet_1_Output_Get LE-N_EventGraph_K2Node_CallFunction_6_self" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+            <path d="M1203.9999817192559,71.50000650137662C1240.1699652841125,71.50000650137662,1240.1699652841125,71.50001104697583,1276.339948848969,71.50001104697583" id="L-N_EventGraph_K2Node_VariableSet_1_anchor_out-N_EventGraph_K2Node_CallFunction_6_anchor_in-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_VariableSet_1_anchor_out LE-N_EventGraph_K2Node_CallFunction_6_anchor_in" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+            <path d="M1162.008,231C1219.1739744244846,231,1219.1739744244846,140.00000847354528,1276.339948848969,140.00000847354528" id="L-N_EventGraph_K2Node_VariableGet_0-N_EventGraph_K2Node_CallFunction_6_Parent-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_VariableGet_0 LE-N_EventGraph_K2Node_CallFunction_6_Parent" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+            <path d="M110.15500179521742,97.00000126808874L50.155,110.75C56.103,96.375,62.052,82,68,82C73,82,78,82,83,82" id="L-N_EventGraph_K2Node_Event_0_anchor_in-N_EventGraph_K2Node_Event_0_OtherActor-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_Event_0_anchor_in LE-N_EventGraph_K2Node_Event_0_OtherActor" style="stroke-width: 0;fill:none;"/>
+            <path d="M110.15500179521742,97.00000126808874L50.155,125.75C56.103,140.125,62.052,154.5,68,154.5C108.833,154.5,149.667,154.5,190.5,154.5L190.5,77.5000012680888" id="L-N_EventGraph_K2Node_Event_0_anchor_in-N_EventGraph_K2Node_Event_0_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_Event_0_anchor_in LE-N_EventGraph_K2Node_Event_0_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M538,73.538C543,72.769,548,72,553,72C558.408,69.9587687781518,563.815,66.49416931335415,569.223,65.223" id="L-N_EventGraph_K2Node_DynamicCast_0_Object-N_EventGraph_K2Node_DynamicCast_0_then-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_DynamicCast_0_Object LE-N_EventGraph_K2Node_DynamicCast_0_then" style="stroke-width: 0;fill:none;"/>
+            <path d="M518.643,99C530.095,101.992,541.548,104.983,553,108.25C573.445,112.91068205457844,593.89,107.2224836238,614.334,105" id="L-N_EventGraph_K2Node_DynamicCast_0_Object-N_EventGraph_K2Node_DynamicCast_0_AsBP_Weapon_Base-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_DynamicCast_0_Object LE-N_EventGraph_K2Node_DynamicCast_0_AsBP_Weapon_Base" style="stroke-width: 0;fill:none;"/>
+            <path d="M463.0000000000001,101.48101348853112L463,152.481C493,144.707,523,136.934,553,128.25C572.549,120.20169430783412,592.099,109.24197522182061,611.648,100.5" id="L-N_EventGraph_K2Node_DynamicCast_0_anchor_in-N_EventGraph_K2Node_DynamicCast_0_then-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_DynamicCast_0_anchor_in LE-N_EventGraph_K2Node_DynamicCast_0_then" style="stroke-width: 0;fill:none;"/>
+            <path d="M463.0000000000001,104.26901348853113L463,155.269C493,159.885,523,164.5,553,155.33727570356422C564,149.2406389695252,575,141.25897783056564,586,136.286" id="L-N_EventGraph_K2Node_DynamicCast_0_anchor_in-N_EventGraph_K2Node_DynamicCast_0_AsBP_Weapon_Base-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_DynamicCast_0_anchor_in LE-N_EventGraph_K2Node_DynamicCast_0_AsBP_Weapon_Base" style="stroke-width: 0;fill:none;"/>
+            <path d="M1009,88.25C1014,91.87275008714708,1019,101.57247261677676,1024,113.19658857092104C1035.452,125.984,1046.905,122.492,1058.357,119" id="L-N_EventGraph_K2Node_VariableSet_1_Active_Weapon-N_EventGraph_K2Node_VariableSet_1_Output_Get-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_VariableSet_1_Active_Weapon LE-N_EventGraph_K2Node_VariableSet_1_Output_Get" style="stroke-width: 0;fill:none;"/>
+            <path d="M1009,110.46199999999999C1014,112.28207838583864,1019,115.92395079834161,1024,120.14195480203193C1054,151.4573459876066,1084,145.269,1114,136.038L1114,75.03799217689033" id="L-N_EventGraph_K2Node_VariableSet_1_Active_Weapon-N_EventGraph_K2Node_VariableSet_1_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_VariableSet_1_Active_Weapon LE-N_EventGraph_K2Node_VariableSet_1_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M934.0000000000002,105.23100233054157L934,91.231C964,86.615,994,82,1024,82C1029,82,1034,83.538,1039,85.077" id="L-N_EventGraph_K2Node_VariableSet_1_anchor_in-N_EventGraph_K2Node_VariableSet_1_Output_Get-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_VariableSet_1_anchor_in LE-N_EventGraph_K2Node_VariableSet_1_Output_Get" style="stroke-width: 0;fill:none;"/>
+            <path d="M934.0000000000002,107.25000233054163L934,93.25C964,97.481,994,101.712,1024,108.25C1054,114.788,1084,123.635,1114,132.481L1114,71.48099217689037" id="L-N_EventGraph_K2Node_VariableSet_1_anchor_in-N_EventGraph_K2Node_VariableSet_1_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_VariableSet_1_anchor_in LE-N_EventGraph_K2Node_VariableSet_1_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M1443.999867521048,102C1466.1463975828665,102,1495.0192632480755,102,1522.760377736305,102C1532.6993753114318,102,1540.398,194.25,1547.605,286.5L1487.605005805493,286.50000000000017" id="L-N_EventGraph_K2Node_CallFunction_6_self-N_EventGraph_K2Node_CallFunction_6_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_CallFunction_6_self LE-N_EventGraph_K2Node_CallFunction_6_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M1443.999867521048,140C1472.3036591705386,158.3244813690646,1509.82,195.8616371163281,1525.984,226.45703470189505C1532.592,230.9183099135616,1539.199,258.75,1545.806,286.5L1485.8060058054925,286.50000000000017" id="L-N_EventGraph_K2Node_CallFunction_6_Parent-N_EventGraph_K2Node_CallFunction_6_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_CallFunction_6_Parent LE-N_EventGraph_K2Node_CallFunction_6_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M1488.3594683737758,178C1502.6754099500718,206.2772925398717,1517.214,255.18568361619623,1525.984,273C1530.984,273,1535.984,280,1540.984,287L1480.9840058054924,286.99999999999994" id="L-N_EventGraph_K2Node_CallFunction_6_SocketName-N_EventGraph_K2Node_CallFunction_6_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_CallFunction_6_SocketName LE-N_EventGraph_K2Node_CallFunction_6_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M1502.6095561535362,216C1510.4207707112867,238.5222056913957,1519.589,282.7110948485929,1525.984,313.49813626664223C1530.984,315,1535.984,308,1540.984,301L1480.9840058054924,301.00000000000006" id="L-N_EventGraph_K2Node_CallFunction_6_LocationRule-N_EventGraph_K2Node_CallFunction_6_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_CallFunction_6_LocationRule LE-N_EventGraph_K2Node_CallFunction_6_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M1499.9840047802927,254C1507.2613874120602,261.267689868106,1516.5274004351259,279.53786493966265,1525.9459370614347,303.5183386527933C1532.592,327.1621099982492,1539.199,329.25,1545.806,301.5L1485.8060058054925,301.50000000000006" id="L-N_EventGraph_K2Node_CallFunction_6_RotationRule-N_EventGraph_K2Node_CallFunction_6_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_CallFunction_6_RotationRule LE-N_EventGraph_K2Node_CallFunction_6_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M1478.8278841373924,292C1491.2301614974187,300.46858370192615,1510.2700977294796,321.4653599393463,1525.984,348.3824088727679C1532.949,366.49954214130355,1539.913,350.25,1546.877,301.5L1486.877005805493,301.50000000000006" id="L-N_EventGraph_K2Node_CallFunction_6_ScaleRule-N_EventGraph_K2Node_CallFunction_6_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_CallFunction_6_ScaleRule LE-N_EventGraph_K2Node_CallFunction_6_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M1510.984,330C1515.984,332.18402777777777,1520.984,338.22222222222223,1525.984,347.34375C1533.102,364.1307286588842,1540.219,371.25,1547.336,301.5L1487.336005805493,301.50000000000006" id="L-N_EventGraph_K2Node_CallFunction_6_bWeldSimulatedBodies-N_EventGraph_K2Node_CallFunction_6_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_CallFunction_6_bWeldSimulatedBodies LE-N_EventGraph_K2Node_CallFunction_6_anchor_out" style="stroke-width: 0;fill:none;"/>
+            <path d="M1402.4920000000004,138.5000114217401L1402.492,134.5C1443.656,134.5,1484.82,134.5,1525.984,134.5C1533.132,134.5,1540.279,210.5,1547.426,286.5L1487.4260058054929,286.50000000000017" id="L-N_EventGraph_K2Node_CallFunction_6_anchor_in-N_EventGraph_K2Node_CallFunction_6_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_EventGraph_K2Node_CallFunction_6_anchor_in LE-N_EventGraph_K2Node_CallFunction_6_anchor_out" style="stroke-width: 0;fill:none;"/>
+          </g>
+          <g class="edgeLabels">
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="edgeLabel">
+              <g class="label" transform="translate(0, 0)">
+                <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+              </g>
+            </g>
+          </g>
+          <g class="nodes">
+            <g class="node default pin_object flowchart-label" id="flowchart-N_EventGraph_K2Node_Event_0_OtherActor-6" data-node="true" data-id="N_EventGraph_K2Node_Event_0_OtherActor" transform="translate(198, 82)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-115" y="-17" width="230" height="34"/>
+              <g class="label" style="" transform="translate(-107.5, -9.5)">
+                <rect/>
+                <foreignObject width="215" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:215px;text-align:right">Other Actor ●</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_object flowchart-label" id="flowchart-N_EventGraph_K2Node_DynamicCast_0_Object-8" data-node="true" data-id="N_EventGraph_K2Node_DynamicCast_0_Object" transform="translate(455.5, 82)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+              <g class="label" style="" transform="translate(-75, -9.5)">
+                <rect/>
+                <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left">● Object</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_object flowchart-label" id="flowchart-N_EventGraph_K2Node_DynamicCast_0_AsBP_Weapon_Base-10" data-node="true" data-id="N_EventGraph_K2Node_DynamicCast_0_AsBP_Weapon_Base" transform="translate(668.5, 122)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+              <g class="label" style="" transform="translate(-75, -9.5)">
+                <rect/>
+                <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">AsBP Weapon Base ●</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_object flowchart-label" id="flowchart-N_EventGraph_K2Node_VariableSet_1_Active_Weapon-2" data-node="true" data-id="N_EventGraph_K2Node_VariableSet_1_Active_Weapon" transform="translate(926.5, 102)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+              <g class="label" style="" transform="translate(-75, -9.5)">
+                <rect/>
+                <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left">● Active Weapon</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_exec flowchart-label" id="flowchart-N_EventGraph_K2Node_DynamicCast_0_then-9" data-node="true" data-id="N_EventGraph_K2Node_DynamicCast_0_then" transform="translate(668.5, 82)">
+              <polygon points="-18,0 165,0 165,-36 -18,-36 0,-18" class="label-container" transform="translate(-82.5,18)" style=""/>
+              <g class="label" style="" transform="translate(-75, -10.5)">
+                <rect/>
+                <foreignObject width="150" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">Then ▶</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_object flowchart-label" id="flowchart-N_EventGraph_K2Node_VariableSet_1_Output_Get-3" data-node="true" data-id="N_EventGraph_K2Node_VariableSet_1_Output_Get" transform="translate(1121.5, 102)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+              <g class="label" style="" transform="translate(-75, -9.5)">
+                <rect/>
+                <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">Output Get ●</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_object flowchart-label" id="flowchart-N_EventGraph_K2Node_CallFunction_6_self-13" data-node="true" data-id="N_EventGraph_K2Node_CallFunction_6_self" transform="translate(1361.500055021048, 102)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+              <g class="label" style="" transform="translate(-75, -9.5)">
+                <rect/>
+                <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left">● Target</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default default flowchart-label" id="flowchart-N_EventGraph_K2Node_VariableGet_0-32" data-node="true" data-id="N_EventGraph_K2Node_VariableGet_0" transform="translate(1121.5, 231)">
+              <rect class="basic label-container" style="fill:var(--node-body);stroke:var(--pin-object);stroke-width:2px;rx:16px;ry:16px;" rx="0" ry="0" x="-40.5078125" y="-17" width="81.015625" height="34"/>
+              <g class="label" style="color:var(--pin-object);" transform="translate(-33.0078125, -9.5)">
+                <rect/>
+                <foreignObject width="66.015625" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--pin-object); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--pin-object);">Get Mesh</span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_object flowchart-label" id="flowchart-N_EventGraph_K2Node_CallFunction_6_Parent-14" data-node="true" data-id="N_EventGraph_K2Node_CallFunction_6_Parent" transform="translate(1361.500055021048, 140)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+              <g class="label" style="" transform="translate(-75, -9.5)">
+                <rect/>
+                <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left">● Parent</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_name flowchart-label" id="flowchart-N_EventGraph_K2Node_CallFunction_6_SocketName-15" data-node="true" data-id="N_EventGraph_K2Node_CallFunction_6_SocketName" transform="translate(1383.6796558737758, 178)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-104.6796875" y="-17" width="209.359375" height="34"/>
+              <g class="label" style="" transform="translate(-97.1796875, -9.5)">
+                <rect/>
+                <foreignObject width="194.359375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left"><span style="border:1px solid currentColor;border-radius:3px;padding:0 5px">HandGrip_R</span> Socket Name</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_other flowchart-label" id="flowchart-N_EventGraph_K2Node_CallFunction_6_LocationRule-16" data-node="true" data-id="N_EventGraph_K2Node_CallFunction_6_LocationRule" transform="translate(1390.8047436535362, 216)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-111.8046875" y="-17" width="223.609375" height="34"/>
+              <g class="label" style="" transform="translate(-104.3046875, -9.5)">
+                <rect/>
+                <foreignObject width="208.609375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left"><span style="border:1px solid currentColor;border-radius:3px;padding:0 5px">SnapToTarget</span> Location Rule</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_other flowchart-label" id="flowchart-N_EventGraph_K2Node_CallFunction_6_RotationRule-17" data-node="true" data-id="N_EventGraph_K2Node_CallFunction_6_RotationRule" transform="translate(1389.4921922802928, 254)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-110.4921875" y="-17" width="220.984375" height="34"/>
+              <g class="label" style="" transform="translate(-102.9921875, -9.5)">
+                <rect/>
+                <foreignObject width="205.984375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left"><span style="border:1px solid currentColor;border-radius:3px;padding:0 5px">KeepRelative</span> Rotation Rule</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_other flowchart-label" id="flowchart-N_EventGraph_K2Node_CallFunction_6_ScaleRule-18" data-node="true" data-id="N_EventGraph_K2Node_CallFunction_6_ScaleRule" transform="translate(1378.9140716373925, 292)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-99.9140625" y="-17" width="199.828125" height="34"/>
+              <g class="label" style="" transform="translate(-92.4140625, -9.5)">
+                <rect/>
+                <foreignObject width="184.828125" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left"><span style="border:1px solid currentColor;border-radius:3px;padding:0 5px">SnapToTarget</span> Scale Rule</span></span></div></foreignObject>
+              </g>
+            </g>
+            <g class="node default pin_boolean flowchart-label" id="flowchart-N_EventGraph_K2Node_CallFunction_6_bWeldSimulatedBodies-19" data-node="true" data-id="N_EventGraph_K2Node_CallFunction_6_bWeldSimulatedBodies" transform="translate(1394.9921875, 330)">
+              <rect class="basic label-container" style="" rx="0" ry="0" x="-115.9921875" y="-17" width="231.984375" height="34"/>
+              <g class="label" style="" transform="translate(-108.4921875, -9.5)">
+                <rect/>
+                <foreignObject width="216.984375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left"><span style="border:1px solid currentColor;border-radius:3px;padding:0 5px">TRUE</span> Weld Simulated Bodies</span></span></div></foreignObject>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="node default default flowchart-label" id="flowchart-N_EventGraph_K2Node_CallParentFunction_0-70" data-node="true" data-id="N_EventGraph_K2Node_CallParentFunction_0" transform="translate(788.9921875, 517)">
+          <rect class="basic label-container" style="fill:var(--node-body);stroke:var(--border-call);stroke-width:2px;" rx="0" ry="0" x="-102.328125" y="-17" width="204.65625" height="34"/>
+          <g class="label" style="color:var(--text);" transform="translate(-94.828125, -9.5)">
+            <rect/>
+            <foreignObject width="189.65625" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">Parent: ActorBeginOverlap</span></div></foreignObject>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect style="fill: none; stroke: var(--border-event); stroke-width: 3px; pointer-events: none;" rx="0" ry="0" x="83.00000179521739" y="36.00001236051321" width="230.00000186115506" height="62.999988907575585" transform="matrix(1,0,0,1,-7.5,0)"/>
+  <rect style="fill: none; stroke: var(--border-function); stroke-width: 2px; pointer-events: none;" rx="0" ry="0" x="372.9999991849066" y="37.00002254694698" width="377.9999893113972" height="101.99999094158414" transform="matrix(1,0,0,1,-7.5,0)"/>
+  <rect style="fill: none; stroke: var(--border-call); stroke-width: 2px; pointer-events: none;" rx="0" ry="0" x="1279.00001603365" y="58.000011421740055" width="231.9843647718426" height="288.999992646277" transform="matrix(1,0,0,1,-7.5,0)"/>
+  <rect style="fill: none; stroke: var(--border-setter); stroke-width: 3px; pointer-events: none;" rx="0" ry="0" x="844.0000237494706" y="58.00000233054163" width="359.999957969785" height="60.99998984634874" transform="matrix(1,0,0,1,-7.5,0)"/>
+</svg>

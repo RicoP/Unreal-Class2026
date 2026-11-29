@@ -11,14 +11,28 @@
     <header>
       <label>Colours <select id="palette"><option value="default">Unreal editor</option><option value="red-green-safe">Red-green safe (protanopia, deuteranopia)</option><option value="blue-yellow-safe">Blue-yellow safe (tritanopia)</option><option value="high-contrast">High contrast</option><option value="greyscale">Greyscale (achromatopsia, print)</option></select></label>
     </header>
-    <section>
+    <div class="intro">
+      <h2 class="intro-title">About this step</h2>
+      <p>In this step, you import the Universal Animation Libraries. You retarget their animations to the mannequin skeleton.</p>
+      <p>A retarget copies an animation from one skeleton to another skeleton. The project characters can then use animations that other artists made for other characters.</p>
+    </div>
+    <nav class="toc">
+      <p>Contents</p>
+      <ol>
+        <li><a href="#import-ual1-standard-glb-into-all-content-extern-assets-ual1-standard">Import UAL1_Standard.glb into All/Content/Extern_Assets/UAL1_Standard</a></li>
+        <li><a href="#import-ual2-standard-glb-into-all-content-extern-assets-ual2-standard">Import UAL2_Standard.glb into All/Content/Extern_Assets/UAL2_Standard</a></li>
+        <li><a href="#retarget-43-anim-sequence-assets-in-all-content-extern-assets-ual1-standard-skel">Retarget 43 Anim Sequence assets in All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes</a></li>
+        <li><a href="#retarget-43-anim-sequence-assets-in-all-content-extern-assets-ual2-standard-skel">Retarget 43 Anim Sequence assets in All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes</a></li>
+      </ol>
+    </nav>
+    <section id="import-ual1-standard-glb-into-all-content-extern-assets-ual1-standard">
       <h2>Import UAL1_Standard.glb into All/Content/Extern_Assets/UAL1_Standard</h2>
       <div class="table">
         <table>
-          <caption>Import <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_Standard.glb</a></caption>
+          <caption>Import <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_Standard" target="_blank" rel="noopener">UAL1_Standard.glb</a></caption>
           <thead><tr><th>Setting</th><th>Value</th></tr></thead>
           <tbody>
-            <tr><td>Files</td><td><a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_Standard.glb</a></td></tr>
+            <tr><td>Files</td><td><a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_Standard" target="_blank" rel="noopener">UAL1_Standard.glb</a></td></tr>
             <tr><td>Pipeline Display Name</td><td>Default GLTF Assets Pipeline</td></tr>
             <tr><td>Scene Name Sub Folder</td><td>True</td></tr>
             <tr><td>Common Meshes Properties › Convert Statics With Morph Targets To Skeletals</td><td>True</td></tr>
@@ -31,21 +45,21 @@
             <tr><td>Animation Pipeline › Frame Alignment</td><td>Snap To Closest</td></tr>
             <tr><td>Material Pipeline › Import Materials</td><td>False</td></tr>
             <tr><td>Material Pipeline › Texture Pipeline › Import Textures</td><td>False</td></tr>
-            <tr><td>Creates Anim Sequence</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_StandardA_TPose</a>, <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_StandardCrouch_Fwd_Loop</a>, …, <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_StandardWalk_Loop</a></td></tr>
-            <tr><td>Creates Skeletal Mesh</td><td><a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_Standard</a></td></tr>
-            <tr><td>Creates Skeleton</td><td><a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_Standard_Skeleton</a></td></tr>
+            <tr><td>Creates Anim Sequence</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_StandardA_TPose" target="_blank" rel="noopener">UAL1_StandardA_TPose</a>, <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_StandardCrouch_Fwd_Loop" target="_blank" rel="noopener">UAL1_StandardCrouch_Fwd_Loop</a>, …, <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_StandardWalk_Loop" target="_blank" rel="noopener">UAL1_StandardWalk_Loop</a></td></tr>
+            <tr><td>Creates Skeletal Mesh</td><td><a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_Standard" target="_blank" rel="noopener">UAL1_Standard</a></td></tr>
+            <tr><td>Creates Skeleton</td><td><a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_Standard_Skeleton" target="_blank" rel="noopener">UAL1_Standard_Skeleton</a></td></tr>
           </tbody>
         </table>
       </div>
     </section>
-    <section>
+    <section id="import-ual2-standard-glb-into-all-content-extern-assets-ual2-standard">
       <h2>Import UAL2_Standard.glb into All/Content/Extern_Assets/UAL2_Standard</h2>
       <div class="table">
         <table>
-          <caption>Import <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_Standard.glb</a></caption>
+          <caption>Import <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_Standard" target="_blank" rel="noopener">UAL2_Standard.glb</a></caption>
           <thead><tr><th>Setting</th><th>Value</th></tr></thead>
           <tbody>
-            <tr><td>Files</td><td><a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_Standard.glb</a></td></tr>
+            <tr><td>Files</td><td><a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_Standard" target="_blank" rel="noopener">UAL2_Standard.glb</a></td></tr>
             <tr><td>Pipeline Display Name</td><td>Default GLTF Assets Pipeline</td></tr>
             <tr><td>Scene Name Sub Folder</td><td>True</td></tr>
             <tr><td>Common Meshes Properties › Convert Statics With Morph Targets To Skeletals</td><td>True</td></tr>
@@ -58,39 +72,39 @@
             <tr><td>Animation Pipeline › Frame Alignment</td><td>Snap To Closest</td></tr>
             <tr><td>Material Pipeline › Import Materials</td><td>False</td></tr>
             <tr><td>Material Pipeline › Texture Pipeline › Import Textures</td><td>False</td></tr>
-            <tr><td>Creates Anim Sequence</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_StandardA_TPose</a>, <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_StandardChest_Open</a>, …, <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_StandardZombie_Walk_Fwd_Loop</a></td></tr>
-            <tr><td>Creates Skeletal Mesh</td><td><a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_Standard</a></td></tr>
-            <tr><td>Creates Skeleton</td><td><a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_Standard_Skeleton</a></td></tr>
+            <tr><td>Creates Anim Sequence</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_StandardA_TPose" target="_blank" rel="noopener">UAL2_StandardA_TPose</a>, <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_StandardChest_Open" target="_blank" rel="noopener">UAL2_StandardChest_Open</a>, …, <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_StandardZombie_Walk_Fwd_Loop" target="_blank" rel="noopener">UAL2_StandardZombie_Walk_Fwd_Loop</a></td></tr>
+            <tr><td>Creates Skeletal Mesh</td><td><a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_Standard" target="_blank" rel="noopener">UAL2_Standard</a></td></tr>
+            <tr><td>Creates Skeleton</td><td><a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_Standard_Skeleton" target="_blank" rel="noopener">UAL2_Standard_Skeleton</a></td></tr>
           </tbody>
         </table>
       </div>
     </section>
-    <section>
+    <section id="retarget-43-anim-sequence-assets-in-all-content-extern-assets-ual1-standard-skel">
       <h2>Retarget 43 Anim Sequence assets in All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes</h2>
       <div class="table">
         <table>
           <caption>Retarget 43 Anim Sequence assets</caption>
           <thead><tr><th>Setting</th><th>Value</th></tr></thead>
           <tbody>
-            <tr><td>Assets</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_StandardA_TPose_RETARGET</a>, <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_StandardCrouch_Fwd_Loop_RETARGET</a>, …, <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_StandardWalk_Loop_RETARGET</a></td></tr>
+            <tr><td>Assets</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_StandardA_TPose_RETARGET" target="_blank" rel="noopener">UAL1_StandardA_TPose_RETARGET</a>, <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_StandardCrouch_Fwd_Loop_RETARGET" target="_blank" rel="noopener">UAL1_StandardCrouch_Fwd_Loop_RETARGET</a>, …, <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_StandardWalk_Loop_RETARGET" target="_blank" rel="noopener">UAL1_StandardWalk_Loop_RETARGET</a></td></tr>
             <tr><td>Retarget Source Asset</td><td>SKM_Quinn_Simple</td></tr>
             <tr><td>Skeleton</td><td>SK_Mannequin</td></tr>
-            <tr><td>Retargeted from</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_StandardA_TPose</a>, <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_StandardCrouch_Fwd_Loop</a>, …, <a href="https://quaternius.itch.io/universal-animation-library" target="_blank" rel="noopener">UAL1_StandardWalk_Loop</a></td></tr>
+            <tr><td>Retargeted from</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_StandardA_TPose" target="_blank" rel="noopener">UAL1_StandardA_TPose</a>, <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_StandardCrouch_Fwd_Loop" target="_blank" rel="noopener">UAL1_StandardCrouch_Fwd_Loop</a>, …, <a href="https://quaternius.itch.io/universal-animation-library" title="All/Content/Extern_Assets/UAL1_Standard/SkeletalMeshes/UAL1_StandardWalk_Loop" target="_blank" rel="noopener">UAL1_StandardWalk_Loop</a></td></tr>
           </tbody>
         </table>
       </div>
     </section>
-    <section>
+    <section id="retarget-43-anim-sequence-assets-in-all-content-extern-assets-ual2-standard-skel">
       <h2>Retarget 43 Anim Sequence assets in All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes</h2>
       <div class="table">
         <table>
           <caption>Retarget 43 Anim Sequence assets</caption>
           <thead><tr><th>Setting</th><th>Value</th></tr></thead>
           <tbody>
-            <tr><td>Assets</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_StandardA_TPose_RETARGET</a>, <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_StandardChest_Open_RETARGET</a>, …, <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_StandardZombie_Walk_Fwd_Loop_RETARGET</a></td></tr>
+            <tr><td>Assets</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_StandardA_TPose_RETARGET" target="_blank" rel="noopener">UAL2_StandardA_TPose_RETARGET</a>, <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_StandardChest_Open_RETARGET" target="_blank" rel="noopener">UAL2_StandardChest_Open_RETARGET</a>, …, <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_StandardZombie_Walk_Fwd_Loop_RETARGET" target="_blank" rel="noopener">UAL2_StandardZombie_Walk_Fwd_Loop_RETARGET</a></td></tr>
             <tr><td>Retarget Source Asset</td><td>SKM_Quinn_Simple</td></tr>
             <tr><td>Skeleton</td><td>SK_Mannequin</td></tr>
-            <tr><td>Retargeted from</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_StandardA_TPose</a>, <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_StandardChest_Open</a>, …, <a href="https://quaternius.itch.io/universal-animation-library-2" target="_blank" rel="noopener">UAL2_StandardZombie_Walk_Fwd_Loop</a></td></tr>
+            <tr><td>Retargeted from</td><td>43 in all: <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_StandardA_TPose" target="_blank" rel="noopener">UAL2_StandardA_TPose</a>, <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_StandardChest_Open" target="_blank" rel="noopener">UAL2_StandardChest_Open</a>, …, <a href="https://quaternius.itch.io/universal-animation-library-2" title="All/Content/Extern_Assets/UAL2_Standard/SkeletalMeshes/UAL2_StandardZombie_Walk_Fwd_Loop" target="_blank" rel="noopener">UAL2_StandardZombie_Walk_Fwd_Loop</a></td></tr>
           </tbody>
         </table>
       </div>

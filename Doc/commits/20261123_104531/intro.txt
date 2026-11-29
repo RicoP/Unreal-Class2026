@@ -1,0 +1,5 @@
+In this step, you add footstep notifies.
+
+A notify is an event that you put on an animation at a set time. You make a notify Blueprint for the left foot and a child Blueprint for the right foot. You put them on the walk animation and the jog animation.
+
+The notifies tell the game when a foot touches the ground.

@@ -1,0 +1,5 @@
+In this step, the footsteps play the correct sound for each surface, in the 3D world.
+
+You make a Sound Attenuation. It sets how the sound becomes quieter with distance. You make a Macro Library with a macro that plays the sound for a surface. The footstep notify calls the macro.
+
+The sound code is in one place.

@@ -1,0 +1,5 @@
+In this step, the enemy chases the player only when it sees the player.
+
+You make an AI Controller with an AI Perception component. The component gives the enemy sight. A new function stores the hero when the enemy sees the hero. It clears the hero when the enemy does not see the hero.
+
+The enemy moves only to a target that is set. Before this step, it always moved to the player.

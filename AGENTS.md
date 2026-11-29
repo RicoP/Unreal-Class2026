@@ -278,7 +278,14 @@ to rebuild it themselves.
   then the summary list is empty. `withoutIdleDefaultEvents` therefore leaves
   those comment boxes out of both texts; unchanged ones stay. The renderer files
   stay as they are.
-- A `doc.html` with more than one section starts with a `Contents` list
+- Every step doc has a short introduction above the Contents (`<div class="intro">`, heading
+  "About this step", a class on the `<h2>` because the site index only reads plain ones): what
+  the step does and why, in plain English that follows ASD-STE100 (short sentences, active
+  voice, present tense, one idea per sentence, no detail that the doc itself holds). The text is
+  `intro.txt` in the step folder (paragraphs separated by a blank line); `writeDoc` embeds it, so
+  `--regenerate` keeps it. Write it for the Transient step before `--finish`. Steps with hand
+  edits (`20261109_084022`, `20261109_105725`) got the block inserted by script instead.
+- Every `doc.html` starts with a `Contents` list
   (`<nav class="toc">`) of links to its sections: `writeDoc` gives every
   `<section>` an `id` made from its heading (made unique) and links to it.
   The headings stay plain `<h2>` without attributes, because the site index
@@ -363,6 +370,18 @@ to rebuild it themselves.
   (`assetMetadata`, `kind="retarget"`); the heading reads "Retarget <N>
   <type> assets in <folder>", and these sections come right after the
   import steps.
+- Retrofitting old steps: steps finished before the plugin wrote `graph/native` (steps 1-11)
+  were given editor views afterwards, from their lossy `.sexpr` references:
+  `python Plugins/BlueprintDiffExport/Tools/retrofit_step.py Doc/commits/<step>` redraws the
+  step's diagrams one per graph, writes approximate editor texts (`sexpr_to_native.py`: classes
+  from the node ids, titles from the export's titles, function owners, struct and class paths
+  guessed, GUIDs made up) and regenerates `doc.html`. These texts only show the graph as it
+  is after the step (no Before view), only the part the step's old diagram showed (everything
+  connected to the change, with the comment boxes around it), and
+  animation graphs (`AnimGraphNode_*`) are drawn as plain function-style nodes titled with the
+  export's title, their x positions stretched by 1.5 because the editor draws them wider. A real export beats a guess: existing `graph/native` files are never overwritten.
+  `--regenerate` rewrites `doc.html` from the sources, so hand edits to a step (the navmesh
+  setting section in `20261109_084022`) are lost and must be added again.
 - Section order in `doc.html` (`dependencyOrder` in `export_doc.mjs`): import
   steps first, then every asset after the assets of the same doc it refers
   to, so students build what is needed before what needs it (`BP_Hero` before

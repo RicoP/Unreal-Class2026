@@ -1,0 +1,5 @@
+In this step, the enemy chases a ghost of the player when it loses sight of the player.
+
+You make a ghost Character. It walks forward and does not block anything. The enemy puts the ghost at the position of the player when it loses sight. Then the enemy follows the ghost.
+
+The enemy does not know where the player is at all times.

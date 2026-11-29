@@ -1,0 +1,5 @@
+In this step, you draw a debug line from the enemy to its target.
+
+The line is red when the target is the ghost. It is blue when the target is the player. You also hide the ghost in the game.
+
+The line shows you what the enemy chases while you test.

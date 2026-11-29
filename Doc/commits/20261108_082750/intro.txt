@@ -1,0 +1,5 @@
+In this step, you add camera zoom with the mouse wheel.
+
+You make an Input Action for the wheel and add it to the input mapping. Then you change the player Blueprint. It moves the camera arm when the wheel turns.
+
+The player can now move the camera closer to the character or farther from it.

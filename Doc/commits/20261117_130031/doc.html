@@ -15,7 +15,20 @@
     <header>
       <label>Colours <select id="palette"><option value="default">Unreal editor</option><option value="red-green-safe">Red-green safe (protanopia, deuteranopia)</option><option value="blue-yellow-safe">Blue-yellow safe (tritanopia)</option><option value="high-contrast">High contrast</option><option value="greyscale">Greyscale (achromatopsia, print)</option></select></label>
     </header>
-    <section>
+    <div class="intro">
+      <h2 class="intro-title">About this step</h2>
+      <p>In this step, you draw a debug line from the enemy to its target.</p>
+      <p>The line is red when the target is the ghost. It is blue when the target is the player. You also hide the ghost in the game.</p>
+      <p>The line shows you what the enemy chases while you test.</p>
+    </div>
+    <nav class="toc">
+      <p>Contents</p>
+      <ol>
+        <li><a href="#all-content-app-hero-bp-ghost-class-defaults-and-components">All/Content/App/Hero/BP_Ghost: Class Defaults and Components</a></li>
+        <li><a href="#all-content-app-enemy-bp-enemy-base-eventgraph">All/Content/App/Enemy/BP_Enemy_Base: EventGraph</a></li>
+      </ol>
+    </nav>
+    <section id="all-content-app-hero-bp-ghost-class-defaults-and-components">
       <h2>All/Content/App/Hero/BP_Ghost: Class Defaults and Components</h2>
       <div class="table">
         <table>
@@ -27,7 +40,7 @@
         </table>
       </div>
     </section>
-    <section>
+    <section id="all-content-app-enemy-bp-enemy-base-eventgraph">
       <h2>All/Content/App/Enemy/BP_Enemy_Base: EventGraph</h2>
       <div class="editor-view">
         <p>Before (left) and after (right), with the list of changes</p>

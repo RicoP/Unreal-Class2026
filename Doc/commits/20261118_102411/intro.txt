@@ -1,0 +1,3 @@
+In this step, you import the Universal Animation Libraries. You retarget their animations to the mannequin skeleton.
+
+A retarget copies an animation from one skeleton to another skeleton. The project characters can then use animations that other artists made for other characters.

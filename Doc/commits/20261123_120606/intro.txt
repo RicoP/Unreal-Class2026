@@ -1,0 +1,5 @@
+In this step, the footstep notify finds the surface under the foot.
+
+It uses a sphere overlap to find the ground. Then it reads the physical material of the ground. You make three physical materials: metal, stone and wood.
+
+The game now knows which sound to play for each surface.

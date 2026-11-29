@@ -1,0 +1,5 @@
+In this step, you add weapon pickups.
+
+A data table lists each weapon with its strength and its hit animation. A pickup Blueprint reads the row of its weapon and spawns that weapon. The hero stores the strength and the hit animation of the weapon in use.
+
+The data for each weapon is in one place.

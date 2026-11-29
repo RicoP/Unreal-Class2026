@@ -1,0 +1,5 @@
+In this step, the player picks up a weapon when the player walks into it.
+
+You change the weapon Blueprints. Then you add an overlap event to the player Blueprint. The event attaches the weapon to the hand of the character.
+
+The player can now hold a weapon in the game.

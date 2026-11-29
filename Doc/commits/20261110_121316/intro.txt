@@ -1,0 +1,5 @@
+In this step, you add weapons.
+
+You import the weapon meshes. Then you make a base Blueprint for all weapons and a child Blueprint for the sword.
+
+The base Blueprint holds what all weapons share. Each child Blueprint holds only what is different.
