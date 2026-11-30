@@ -18,17 +18,21 @@
     <div class="intro">
       <h2 class="intro-title">About this step</h2>
       <p>In this step, you add the footstep sounds.</p>
-      <p>You import a sound pack and make one MetaSound base. The base plays a random sound and changes its pitch by a small amount. Three presets of the base give the sounds for metal, stone and wood.</p>
+      <p>You import a sound pack and make one MetaSound base. The base plays a random sound and changes its pitch by a small amount. Three presets of the base give the sounds for metal, stone and wood. You then set the preset and a sound range on each physical material.</p>
       <p>One graph is enough for all surfaces.</p>
     </div>
     <nav class="toc">
       <p>Contents</p>
       <ol>
         <li><a href="#import-90-files-from-https-mgw-sound-design-itch-io-footsteps-mini-sound-pack">Import 90 files from https://mgw-sound-design.itch.io/footsteps-mini-sound-pack</a></li>
+        <li><a href="#all-content-app-world-surfaces-bp-appphysicalmaterial-class-defaults-and-compone">All/Content/App/World/Surfaces/BP_AppPhysicalMaterial: Class Defaults and Components</a></li>
         <li><a href="#create-meta-sound-source-at-all-content-app-world-surfaces-ms-surfacebase">Create Meta Sound Source at All/Content/App/World/Surfaces/MS_SurfaceBase</a></li>
         <li><a href="#create-preset-of-ms-surfacebase-with-the-name-ms-metal">Create Preset of MS_SurfaceBase with the name MS_Metal</a></li>
         <li><a href="#create-preset-of-ms-surfacebase-with-the-name-ms-stone">Create Preset of MS_SurfaceBase with the name MS_Stone</a></li>
         <li><a href="#create-preset-of-ms-surfacebase-with-the-name-ms-wood">Create Preset of MS_SurfaceBase with the name MS_Wood</a></li>
+        <li><a href="#all-content-app-world-surfaces-pm-metal">All/Content/App/World/Surfaces/PM_Metal</a></li>
+        <li><a href="#all-content-app-world-surfaces-pm-stone">All/Content/App/World/Surfaces/PM_Stone</a></li>
+        <li><a href="#all-content-app-world-surfaces-pm-wood">All/Content/App/World/Surfaces/PM_Wood</a></li>
       </ol>
     </nav>
     <section id="import-90-files-from-https-mgw-sound-design-itch-io-footsteps-mini-sound-pack">
@@ -41,6 +45,22 @@
             <tr><td>Source</td><td><a href="https://mgw-sound-design.itch.io/footsteps-mini-sound-pack" target="_blank" rel="noopener">https://mgw-sound-design.itch.io/footsteps-mini-sound-pack</a></td></tr>
             <tr><td>Move To</td><td>All/Content/Extern_Assets/</td></tr>
             <tr><td>Sound Wave</td><td>90 in all: <a href="https://mgw-sound-design.itch.io/footsteps-mini-sound-pack" title="All/Content/Extern_Assets/Footsteps_Mini_Sound_Pack/BootsLinoleum_01" target="_blank" rel="noopener">BootsLinoleum_01</a>, <a href="https://mgw-sound-design.itch.io/footsteps-mini-sound-pack" title="All/Content/Extern_Assets/Footsteps_Mini_Sound_Pack/BootsLinoleum_02" target="_blank" rel="noopener">BootsLinoleum_02</a>, …, <a href="https://mgw-sound-design.itch.io/footsteps-mini-sound-pack" title="All/Content/Extern_Assets/Footsteps_Mini_Sound_Pack/Wet_Snow_Mono_05" target="_blank" rel="noopener">Wet_Snow_Mono_05</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="all-content-app-world-surfaces-bp-appphysicalmaterial-class-defaults-and-compone">
+      <h2>All/Content/App/World/Surfaces/BP_AppPhysicalMaterial: Class Defaults and Components</h2>
+      <div class="table">
+        <table>
+          <caption>BP_AppPhysicalMaterial (Blueprint Class)</caption>
+          <thead><tr><th>Setting</th><th>Before</th><th>After</th></tr></thead>
+          <tbody>
+            <tr><td>Add Variable</td><td class="none">—</td><td>Footstep Sound (<span class="pin-dot" style="color: var(--pin-object)">◉</span> Meta Sound Source Object Reference)</td></tr>
+            <tr><td>Footstep Sound › Category</td><td class="none">—</td><td>App</td></tr>
+            <tr><td>Footstep Sound › Instance Editable</td><td class="none">—</td><td>True</td></tr>
+            <tr><td>Add Variable</td><td class="none">—</td><td>Footstep Max Range (<span class="pin-dot" style="color: var(--pin-float)">◉</span> Float)</td></tr>
+            <tr><td>Footstep Max Range › Category</td><td class="none">—</td><td>App</td></tr>
           </tbody>
         </table>
       </div>
@@ -171,6 +191,45 @@ End Object
           <thead><tr><th>Setting</th><th>Value</th></tr></thead>
           <tbody>
             <tr><td>Sounds</td><td>5 in all: <a href="https://mgw-sound-design.itch.io/footsteps-mini-sound-pack" title="All/Content/Extern_Assets/Footsteps_Mini_Sound_Pack/Linoleum_Mono_01" target="_blank" rel="noopener">Linoleum_Mono_01</a>, <a href="https://mgw-sound-design.itch.io/footsteps-mini-sound-pack" title="All/Content/Extern_Assets/Footsteps_Mini_Sound_Pack/Linoleum_Mono_02" target="_blank" rel="noopener">Linoleum_Mono_02</a>, …, <a href="https://mgw-sound-design.itch.io/footsteps-mini-sound-pack" title="All/Content/Extern_Assets/Footsteps_Mini_Sound_Pack/Linoleum_Mono_05" target="_blank" rel="noopener">Linoleum_Mono_05</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="all-content-app-world-surfaces-pm-metal">
+      <h2>All/Content/App/World/Surfaces/PM_Metal</h2>
+      <div class="table">
+        <table>
+          <caption>PM_Metal (BP_AppPhysicalMaterial)</caption>
+          <thead><tr><th>Setting</th><th>Before</th><th>After</th></tr></thead>
+          <tbody>
+            <tr><td>Footstep › Footstep Sound</td><td class="none">—</td><td>MS_Metal</td></tr>
+            <tr><td>Footstep › Max › Footstep Max Range</td><td class="none">—</td><td>1000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="all-content-app-world-surfaces-pm-stone">
+      <h2>All/Content/App/World/Surfaces/PM_Stone</h2>
+      <div class="table">
+        <table>
+          <caption>PM_Stone (BP_AppPhysicalMaterial)</caption>
+          <thead><tr><th>Setting</th><th>Before</th><th>After</th></tr></thead>
+          <tbody>
+            <tr><td>Footstep › Footstep Sound</td><td class="none">—</td><td>MS_Stone</td></tr>
+            <tr><td>Footstep › Max › Footstep Max Range</td><td class="none">—</td><td>1000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="all-content-app-world-surfaces-pm-wood">
+      <h2>All/Content/App/World/Surfaces/PM_Wood</h2>
+      <div class="table">
+        <table>
+          <caption>PM_Wood (BP_AppPhysicalMaterial)</caption>
+          <thead><tr><th>Setting</th><th>Before</th><th>After</th></tr></thead>
+          <tbody>
+            <tr><td>Footstep › Footstep Sound</td><td class="none">—</td><td>MS_Wood</td></tr>
+            <tr><td>Footstep › Max › Footstep Max Range</td><td class="none">—</td><td>1000</td></tr>
           </tbody>
         </table>
       </div>

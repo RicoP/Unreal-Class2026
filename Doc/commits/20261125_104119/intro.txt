@@ -1,5 +1,5 @@
 In this step, you add the footstep sounds.
 
-You import a sound pack and make one MetaSound base. The base plays a random sound and changes its pitch by a small amount. Three presets of the base give the sounds for metal, stone and wood.
+You import a sound pack and make one MetaSound base. The base plays a random sound and changes its pitch by a small amount. Three presets of the base give the sounds for metal, stone and wood. You then set the preset and a sound range on each physical material.
 
 One graph is enough for all surfaces.

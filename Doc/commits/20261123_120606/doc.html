@@ -19,7 +19,7 @@
     <div class="intro">
       <h2 class="intro-title">About this step</h2>
       <p>In this step, the footstep notify finds the surface under the foot.</p>
-      <p>It uses a sphere overlap to find the ground. Then it reads the physical material of the ground. You make three physical materials: metal, stone and wood.</p>
+      <p>It uses a sphere overlap to find the ground. Then it reads the physical material of the ground. You make a base Blueprint for physical materials. Then you make three physical materials from it: metal, stone and wood.</p>
       <p>The game now knows which sound to play for each surface.</p>
     </div>
     <nav class="toc">
@@ -27,9 +27,10 @@
       <ol>
         <li><a href="#all-content-app-animations-bp-animnotify-footstep-l-class-defaults-and-component">All/Content/App/Animations/BP_AnimNotify_Footstep_L: Class Defaults and Components</a></li>
         <li><a href="#all-content-app-animations-bp-animnotify-footstep-l-function-received-notify-ove">All/Content/App/Animations/BP_AnimNotify_Footstep_L: Function Received_Notify (override)</a></li>
-        <li><a href="#create-physical-material-at-all-content-app-world-surfaces-pm-metal">Create Physical Material at All/Content/App/World/Surfaces/PM_Metal</a></li>
-        <li><a href="#create-physical-material-at-all-content-app-world-surfaces-pm-stone">Create Physical Material at All/Content/App/World/Surfaces/PM_Stone</a></li>
-        <li><a href="#create-physical-material-at-all-content-app-world-surfaces-pm-wood">Create Physical Material at All/Content/App/World/Surfaces/PM_Wood</a></li>
+        <li><a href="#create-new-physicalmaterial-blueprint-at-all-content-app-world-surfaces-bp-appph">Create New PhysicalMaterial Blueprint at All/Content/App/World/Surfaces/BP_AppPhysicalMaterial</a></li>
+        <li><a href="#create-bp-app-physical-material-c-at-all-content-app-world-surfaces-pm-metal">Create BP_AppPhysicalMaterial at All/Content/App/World/Surfaces/PM_Metal</a></li>
+        <li><a href="#create-bp-app-physical-material-c-at-all-content-app-world-surfaces-pm-stone">Create BP_AppPhysicalMaterial at All/Content/App/World/Surfaces/PM_Stone</a></li>
+        <li><a href="#create-bp-app-physical-material-c-at-all-content-app-world-surfaces-pm-wood">Create BP_AppPhysicalMaterial at All/Content/App/World/Surfaces/PM_Wood</a></li>
       </ol>
     </nav>
     <section id="all-content-app-animations-bp-animnotify-footstep-l-class-defaults-and-component">
@@ -481,38 +482,50 @@ End Object
 </textarea>
       </div>
     </section>
-    <section id="create-physical-material-at-all-content-app-world-surfaces-pm-metal">
-      <h2>Create Physical Material at All/Content/App/World/Surfaces/PM_Metal</h2>
+    <section id="create-new-physicalmaterial-blueprint-at-all-content-app-world-surfaces-bp-appph">
+      <h2>Create New PhysicalMaterial Blueprint at All/Content/App/World/Surfaces/BP_AppPhysicalMaterial</h2>
       <div class="table">
         <table>
-          <caption>PM_Metal (Physical Material)</caption>
+          <caption>BP_AppPhysicalMaterial (Blueprint Class)</caption>
           <thead><tr><th>Setting</th><th>Value</th></tr></thead>
           <tbody>
-            <tr><td>Debug Color</td><td><span class="color-square" style="background-color: rgba(152, 218, 176, 1)">i</span> (R=0.312449,G=0.703082,B=0.433200,A=1.000000)</td></tr>
+            <tr><td>Parent Class</td><td>Physical Material</td></tr>
           </tbody>
         </table>
       </div>
     </section>
-    <section id="create-physical-material-at-all-content-app-world-surfaces-pm-stone">
-      <h2>Create Physical Material at All/Content/App/World/Surfaces/PM_Stone</h2>
+    <section id="create-bp-app-physical-material-c-at-all-content-app-world-surfaces-pm-metal">
+      <h2>Create BP_AppPhysicalMaterial at All/Content/App/World/Surfaces/PM_Metal</h2>
       <div class="table">
         <table>
-          <caption>PM_Stone (Physical Material)</caption>
+          <caption>PM_Metal (BP_AppPhysicalMaterial)</caption>
           <thead><tr><th>Setting</th><th>Value</th></tr></thead>
           <tbody>
-            <tr><td>Debug Color</td><td><span class="color-square" style="background-color: rgba(237, 213, 194, 1)">i</span> (R=0.849409,G=0.663834,B=0.541983,A=1.000000)</td></tr>
+            <tr><td>Debug Color</td><td><span class="color-square" style="background-color: rgba(236, 86, 194, 1)">i</span> (R=0.838842,G=0.092994,B=0.542384,A=1.000000)</td></tr>
           </tbody>
         </table>
       </div>
     </section>
-    <section id="create-physical-material-at-all-content-app-world-surfaces-pm-wood">
-      <h2>Create Physical Material at All/Content/App/World/Surfaces/PM_Wood</h2>
+    <section id="create-bp-app-physical-material-c-at-all-content-app-world-surfaces-pm-stone">
+      <h2>Create BP_AppPhysicalMaterial at All/Content/App/World/Surfaces/PM_Stone</h2>
       <div class="table">
         <table>
-          <caption>PM_Wood (Physical Material)</caption>
+          <caption>PM_Stone (BP_AppPhysicalMaterial)</caption>
           <thead><tr><th>Setting</th><th>Value</th></tr></thead>
           <tbody>
-            <tr><td>Debug Color</td><td><span class="color-square" style="background-color: rgba(201, 31, 172, 1)">i</span> (R=0.581586,G=0.013917,B=0.411933,A=1.000000)</td></tr>
+            <tr><td>Debug Color</td><td><span class="color-square" style="background-color: rgba(53, 237, 250, 1)">i</span> (R=0.035343,G=0.849939,B=0.957902,A=1.000000)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="create-bp-app-physical-material-c-at-all-content-app-world-surfaces-pm-wood">
+      <h2>Create BP_AppPhysicalMaterial at All/Content/App/World/Surfaces/PM_Wood</h2>
+      <div class="table">
+        <table>
+          <caption>PM_Wood (BP_AppPhysicalMaterial)</caption>
+          <thead><tr><th>Setting</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr><td>Debug Color</td><td><span class="color-square" style="background-color: rgba(242, 151, 238, 1)">i</span> (R=0.886420,G=0.311225,B=0.851635,A=1.000000)</td></tr>
           </tbody>
         </table>
       </div>

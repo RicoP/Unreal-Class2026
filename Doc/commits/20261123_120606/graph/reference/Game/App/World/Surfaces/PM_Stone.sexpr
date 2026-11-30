@@ -1,0 +1,5 @@
+(asset "/Game/App/World/Surfaces/PM_Stone"
+  (class "BP_AppPhysicalMaterial_C")
+  (revision working-copy)
+  (properties
+    (set "DebugColor" "(R=0.035343,G=0.849939,B=0.957902,A=1.000000)" (display "Debug Color"))))

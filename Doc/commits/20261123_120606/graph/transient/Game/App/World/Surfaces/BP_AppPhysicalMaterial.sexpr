@@ -1,0 +1,5 @@
+(blueprint-diff "/Game/App/World/Surfaces/BP_AppPhysicalMaterial"
+  (old none)
+  (new working-copy)
+  (parent "/Script/PhysicsCore.PhysicalMaterial")
+  (graph "EventGraph" added))

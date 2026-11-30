@@ -1,0 +1,8 @@
+(blueprint-diff "/Game/App/World/Surfaces/BP_AppPhysicalMaterial"
+  (old (revision "b97f8588") (date "2026-11-25T08:34:00.000Z") (description "Move Phys Mats"))
+  (new working-copy)
+  (parent "/Script/PhysicsCore.PhysicalMaterial")
+  (variables
+    (added "Footstep Sound" (type "Meta Sound Source Object Reference") (category "App") (default "") (instance-editable true))
+    (added "Footstep Max Range" (type "Float (double-precision)") (category "App") (default "") (instance-editable false)))
+)

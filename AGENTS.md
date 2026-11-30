@@ -160,6 +160,9 @@ to rebuild it themselves.
   row is `Notifies | <before> | <after>` (`SETTING_NAMES` in
   `sexpr_to_table.py`), with times trimmed (`0.42 s`). The section order
   puts the montage after the notify Blueprint it names.
+- Folders named `_GENERATED` (output of editor tools, e.g. `Content/ThirdPerson/_GENERATED`) are never
+  documented: the bulk export skips them (`ExportChanged`; needs a plugin build), and `export_doc.mjs`
+  (`diffFiles`) ignores diffs below one, so old exports there don't show up.
 - The bulk export doesn't count a changed level as a failure: its
   notification ends with "Changed levels left out (<names>): export their
   actors from the Outliner."

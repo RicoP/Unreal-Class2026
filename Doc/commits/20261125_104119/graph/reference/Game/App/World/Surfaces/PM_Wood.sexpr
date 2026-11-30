@@ -1,0 +1,7 @@
+(asset "/Game/App/World/Surfaces/PM_Wood"
+  (class "BP_AppPhysicalMaterial_C")
+  (revision working-copy)
+  (properties
+    (set "Footstep Sound" "/Script/MetasoundEngine.MetaSoundSource'/Game/App/World/Surfaces/MS_Wood.MS_Wood'" (display "Footstep Sound"))
+    (set "Footstep Max Range" "1000.000000" (display "Footstep Max Range"))
+    (set "DebugColor" "(R=0.886420,G=0.311225,B=0.851635,A=1.000000)" (display "Debug Color"))))

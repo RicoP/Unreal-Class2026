@@ -1,0 +1,7 @@
+(asset-diff "/Game/App/World/Surfaces/PM_Wood"
+  (class "BP_AppPhysicalMaterial_C")
+  (old (revision "b97f8588") (date "2026-11-25T08:34:00.000Z") (description "Move Phys Mats"))
+  (new working-copy)
+  (properties
+    (added "Footstep Sound" (old none) (new "/Script/MetasoundEngine.MetaSoundSource'/Game/App/World/Surfaces/MS_Wood.MS_Wood'") (display "Footstep Sound"))
+    (added "Footstep Max Range" (old none) (new "1000.000000") (display "Footstep Max Range"))))

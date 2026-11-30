@@ -1,0 +1,8 @@
+(blueprint "/Game/App/World/Surfaces/BP_AppPhysicalMaterial"
+  (revision working-copy)
+  (parent "/Script/PhysicsCore.PhysicalMaterial")
+  (variables
+    (variable "Footstep Sound" (type "Meta Sound Source Object Reference") (category "App") (default "") (instance-editable true))
+    (variable "Footstep Max Range" (type "Float (double-precision)") (category "App") (default "") (instance-editable false)))
+  (functions)
+  (graph "EventGraph"))

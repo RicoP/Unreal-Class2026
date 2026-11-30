@@ -1,0 +1,7 @@
+(asset-diff "/Game/App/World/Surfaces/PM_Wood"
+  (class "BP_AppPhysicalMaterial_C")
+  (old none)
+  (baseline class-default)
+  (new working-copy)
+  (properties
+    (changed "DebugColor" (old "(R=0.000000,G=0.000000,B=0.000000,A=0.000000)") (new "(R=0.886420,G=0.311225,B=0.851635,A=1.000000)") (display "Debug Color"))))

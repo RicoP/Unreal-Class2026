@@ -1,0 +1,6 @@
+(blueprint "/Game/App/World/Surfaces/BP_AppPhysicalMaterial"
+  (revision working-copy)
+  (parent "/Script/PhysicsCore.PhysicalMaterial")
+  (variables)
+  (functions)
+  (graph "EventGraph"))
