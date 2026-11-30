@@ -1,0 +1,22 @@
+(blueprint-diff "/Game/App/Enemy/BP_Enemy_AIController"
+  (old (revision "860d5efa") (date "2026-11-18T07:53:35.000Z") (description "Enemies chase a ghost on the navmesh, with a fallback target\n\n- BP_Enemy_Base: Last Good Location variables, AI MoveTo with a\n  fallback to the last reachable location, Set Target renamed to\n  Set Hero Seen, debug print on a failed move.\n- BP_Enemy_AIController and BP_Ghost: adjustments for the ghost chase.\n- Level: enemies and navmesh bounds placed for testing.\n- DefaultEngine.ini: RuntimeGeneration=Dynamic for the navmesh.\n- Doc/commits/20261118_085313: documentation of this step.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"))
+  (new working-copy)
+  (parent "/Script/AIModule.AIController")
+  (defaults
+    (removed "bHidden" (old "True") (new "True") (display "Actor Hidden In Game"))
+    (removed "bRelevantForLevelBounds" (old "True") (new "True") (display "Relevant for Level Bounds"))
+    (removed "bGenerateOverlapEventsDuringLevelStreaming" (old "False") (new "False") (display "Generate Overlap Events During Level Streaming"))
+    (removed "UpdateOverlapsMethodDuringLevelStreaming" (old "UseConfigDefault") (new "UseConfigDefault") (display "Update Overlaps Method During Level Streaming"))
+    (removed "DefaultUpdateOverlapsMethodDuringLevelStreaming" (old "OnlyUpdateMovable") (new "OnlyUpdateMovable") (display "Default Update Overlaps Method During Level Streaming"))
+    (removed "SpriteScale" (old "1.000000") (new "1.000000") (display "Editor Billboard Scale")))
+  (components
+    (component "AIPerception" (class "AIPerceptionComponent") (kind added)
+      (properties
+        (changed "SensesConfig" (old "(\"/Script/AIModule.AISenseConfig_Sight'/Game/App/Enemy/BP_Enemy_AIController.BP_Enemy_AIController_C:AIPerception_GEN_VARIABLE.AISenseConfig_Sight_0'\")") (new "(\"/Script/AIModule.AISenseConfig_Sight'/Game/App/Enemy/BP_Enemy_AIController.BP_Enemy_AIController_C:AIPerception_GEN_VARIABLE.AISenseConfig_Sight_0'\",\"/Script/AIModule.AISenseConfig_Hearing'/Game/App/Enemy/BP_Enemy_AIController.BP_Enemy_AIController_C:AIPerception_GEN_VARIABLE.AISenseConfig_Hearing_0'\")") (display "Senses Config"))
+        (changed "SensesConfig AI_Hearing_config Detect_Neutrals" (old "False") (new "True"))
+        (changed "SensesConfig AI_Hearing_config Detect_Friendlies" (old "False") (new "True")))))
+  (graph "EventGraph"
+    (node-moved minor
+      (text "Moved Node 'On Target Perception Updated (AIPerception)'")
+      (old (node "K2Node_ComponentBoundEvent_0" "On Target Perception Updated (AIPerception)" (pos -224 464)))
+      (new (node "K2Node_ComponentBoundEvent_0" "On Target Perception Updated (AIPerception)" (pos -160 464))))))

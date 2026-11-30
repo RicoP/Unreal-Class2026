@@ -1,0 +1,5 @@
+In this step, enemies hear footsteps.
+
+You add a hearing sense to the AI Perception component of the enemy. The macro that plays the footstep sound now also reports a noise event. It reads the range of the noise from the physical material of the surface. The footstep notify keeps its owner in a local variable.
+
+An enemy now detects the sound of a footstep inside its range.

@@ -1,0 +1,712 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="my-svg" width="100%" style="max-width: 2861.64px; background-color: transparent;" viewBox="-8 -12 2861.64 703.5" role="graphics-document document" aria-roledescription="flowchart-v2">
+  <metadata>
+    <bde:asset xmlns:bde="urn:blueprint-diff-export" package="/Game/App/Utilities/BP_AppMacroLibrary" kind="blueprint" class="Blueprint" type="Blueprint Class" new="false" revision="ce216eeb" parent="/Script/CoreUObject.Object" blueprinttype="MacroLibrary" part="graph" graph="Play Sound For Surface (macro)" source="graph/transient/Game/App/Utilities/BP_AppMacroLibrary.sexpr"/>
+  </metadata>
+  <style>
+    :where(svg){--node-body:#151515;--text:#f2f2f2;--text-muted:#999999;--border-event:#b3261e;--border-setter:#2b5d8f;--border-neutral:#3a3a3a;--border-function:#8a8a8a;--border-call:#456980;--border-context:#555555;--table-header:#262626;--table-stripe:#1c1c1c;--pin-exec:#ffffff;--pin-boolean:#950000;--pin-byte:#006f65;--pin-integer:#1fe3af;--pin-integer64:#ace3af;--pin-float:#38d500;--pin-name:#cd82ff;--pin-string:#ff00d4;--pin-text:#e77caa;--pin-vector:#ffca23;--pin-rotator:#a0b4ff;--pin-transform:#ff7300;--pin-object:#00aaf5;--pin-delegate:#ff3838;--pin-class:#5900bc;--pin-struct:#0059cb;--pin-interface:#f1ffaa;--pin-other:#777777;--text-dim:color-mix(in srgb, var(--text) 45%, var(--node-body));--border-event-dim:color-mix(in srgb, var(--border-event) 45%, var(--node-body));--border-setter-dim:color-mix(in srgb, var(--border-setter) 45%, var(--node-body));--border-function-dim:color-mix(in srgb, var(--border-function) 45%, var(--node-body));--border-call-dim:color-mix(in srgb, var(--border-call) 45%, var(--node-body));--pin-exec-dim:color-mix(in srgb, var(--pin-exec) 45%, var(--node-body));--pin-boolean-dim:color-mix(in srgb, var(--pin-boolean) 45%, var(--node-body));--pin-byte-dim:color-mix(in srgb, var(--pin-byte) 45%, var(--node-body));--pin-integer-dim:color-mix(in srgb, var(--pin-integer) 45%, var(--node-body));--pin-integer64-dim:color-mix(in srgb, var(--pin-integer64) 45%, var(--node-body));--pin-float-dim:color-mix(in srgb, var(--pin-float) 45%, var(--node-body));--pin-name-dim:color-mix(in srgb, var(--pin-name) 45%, var(--node-body));--pin-string-dim:color-mix(in srgb, var(--pin-string) 45%, var(--node-body));--pin-text-dim:color-mix(in srgb, var(--pin-text) 45%, var(--node-body));--pin-vector-dim:color-mix(in srgb, var(--pin-vector) 45%, var(--node-body));--pin-rotator-dim:color-mix(in srgb, var(--pin-rotator) 45%, var(--node-body));--pin-transform-dim:color-mix(in srgb, var(--pin-transform) 45%, var(--node-body));--pin-object-dim:color-mix(in srgb, var(--pin-object) 45%, var(--node-body));--pin-delegate-dim:color-mix(in srgb, var(--pin-delegate) 45%, var(--node-body));--pin-other-dim:color-mix(in srgb, var(--pin-other) 45%, var(--node-body));}
+  </style>
+  <style>
+    #my-svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;fill:#333;}
+    #my-svg .error-icon{fill:#552222;}
+    #my-svg .error-text{fill:#552222;stroke:#552222;}
+    #my-svg .edge-thickness-normal{stroke-width:2px;}
+    #my-svg .edge-thickness-thick{stroke-width:3.5px;}
+    #my-svg .edge-pattern-solid{stroke-dasharray:0;}
+    #my-svg .edge-pattern-dashed{stroke-dasharray:3;}
+    #my-svg .edge-pattern-dotted{stroke-dasharray:2;}
+    #my-svg .marker{fill:#333333;stroke:#333333;}
+    #my-svg .marker.cross{stroke:#333333;}
+    #my-svg svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;}
+    #my-svg .label{font-family:"trebuchet ms",verdana,arial,sans-serif;color:#333;}
+    #my-svg .cluster-label text{fill:#333;}
+    #my-svg .cluster-label span,#my-svg p{color:#333;}
+    #my-svg .label text,#my-svg span,#my-svg p{fill:#333;color:#333;}
+    #my-svg .node rect,#my-svg .node circle,#my-svg .node ellipse,#my-svg .node polygon,#my-svg .node path{fill:#ECECFF;stroke:#9370DB;stroke-width:1px;}
+    #my-svg .flowchart-label text{text-anchor:middle;}
+    #my-svg .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}
+    #my-svg .node .label{text-align:center;}
+    #my-svg .node.clickable{cursor:pointer;}
+    #my-svg .arrowheadPath{fill:#333333;}
+    #my-svg .edgePath .path{stroke:#333333;stroke-width:2.0px;}
+    #my-svg .flowchart-link{stroke:#333333;fill:none;}
+    #my-svg .edgeLabel{background-color:#e8e8e8;text-align:center;}
+    #my-svg .edgeLabel rect{opacity:0.5;background-color:#e8e8e8;fill:#e8e8e8;}
+    #my-svg .labelBkg{background-color:rgba(232, 232, 232, 0.5);}
+    #my-svg .cluster rect{fill:#ffffde;stroke:#aaaa33;stroke-width:1px;}
+    #my-svg .cluster text{fill:#333;}
+    #my-svg .cluster span,#my-svg p{color:#333;}
+    #my-svg div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:12px;background:hsl(80, 100%, 96.2745098039%);border:1px solid #aaaa33;border-radius:2px;pointer-events:none;z-index:100;}
+    #my-svg .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#333;}
+    #my-svg g.node *,#my-svg g.cluster *{filter:none!important;}
+    #my-svg :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}
+    #my-svg .pin_anchor&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--node-body)!important;}
+    #my-svg .pin_anchor span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--node-body)!important;}
+    #my-svg .pin_anchor tspan{fill:var(--node-body)!important;}
+    #my-svg .pin_boolean_dim&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-boolean-dim)!important;}
+    #my-svg .pin_boolean_dim span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-boolean-dim)!important;}
+    #my-svg .pin_boolean_dim tspan{fill:var(--pin-boolean-dim)!important;}
+    #my-svg .pin_exec&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-exec)!important;}
+    #my-svg .pin_exec span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-exec)!important;}
+    #my-svg .pin_exec tspan{fill:var(--pin-exec)!important;}
+    #my-svg .pin_exec_dim&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-exec-dim)!important;}
+    #my-svg .pin_exec_dim span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-exec-dim)!important;}
+    #my-svg .pin_exec_dim tspan{fill:var(--pin-exec-dim)!important;}
+    #my-svg .pin_float&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-float)!important;}
+    #my-svg .pin_float span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-float)!important;}
+    #my-svg .pin_float tspan{fill:var(--pin-float)!important;}
+    #my-svg .pin_float_dim&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-float-dim)!important;}
+    #my-svg .pin_float_dim span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-float-dim)!important;}
+    #my-svg .pin_float_dim tspan{fill:var(--pin-float-dim)!important;}
+    #my-svg .pin_name&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-name)!important;}
+    #my-svg .pin_name span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-name)!important;}
+    #my-svg .pin_name tspan{fill:var(--pin-name)!important;}
+    #my-svg .pin_object&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-object)!important;}
+    #my-svg .pin_object span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-object)!important;}
+    #my-svg .pin_object tspan{fill:var(--pin-object)!important;}
+    #my-svg .pin_object_dim&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-object-dim)!important;}
+    #my-svg .pin_object_dim span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-object-dim)!important;}
+    #my-svg .pin_object_dim tspan{fill:var(--pin-object-dim)!important;}
+    #my-svg .pin_vector&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-vector)!important;}
+    #my-svg .pin_vector span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-vector)!important;}
+    #my-svg .pin_vector tspan{fill:var(--pin-vector)!important;}
+    #my-svg .pin_vector_dim&gt;*{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-vector-dim)!important;}
+    #my-svg .pin_vector_dim span{fill:var(--node-body)!important;stroke:var(--node-body)!important;color:var(--pin-vector-dim)!important;}
+    #my-svg .pin_vector_dim tspan{fill:var(--pin-vector-dim)!important;}
+  </style>
+  <g>
+    <marker id="my-svg_flowchart-pointEnd" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-00aaf5" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-object);stroke:var(--pin-object);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-7e661b" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-vector-dim);stroke:var(--pin-vector-dim);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-ffca23" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-vector);stroke:var(--pin-vector);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-0c587a" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-object-dim);stroke:var(--pin-object-dim);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-7e7e7e" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-exec-dim);stroke:var(--pin-exec-dim);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-4f0c0c" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-boolean-dim);stroke:var(--pin-boolean-dim);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-ffffff" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-exec);stroke:var(--pin-exec);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointEnd-38d500" class="marker flowchart" viewBox="0 0 10 10" refX="6" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="fill:var(--pin-float);stroke:var(--pin-float);stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-pointStart" class="marker flowchart" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-circleEnd" class="marker flowchart" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+      <circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-circleStart" class="marker flowchart" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+      <circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-crossEnd" class="marker cross flowchart" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <marker id="my-svg_flowchart-crossStart" class="marker cross flowchart" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"/>
+    </marker>
+    <g class="root">
+      <g class="clusters">
+        <g class="cluster default flowchart-label" id="N_Play_Sound_For_Surface_K2Node_Tunnel_1">
+          <rect style="fill:var(--node-body);stroke:var(--border-function-dim);stroke-width:2px;stroke-dasharray:5 5;" rx="0" ry="0" x="2584.6406861126425" y="136.99998381733894" width="182.99985697269403" height="102.99999035000792"/>
+          <g class="cluster-label" transform="translate(2647.9686958789825, 140.99998381733894)">
+            <foreignObject width="56.34375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text-dim); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text-dim);">Outputs</span></div></foreignObject>
+          </g>
+        </g>
+        <g class="cluster default flowchart-label" id="N_Play_Sound_For_Surface_K2Node_CallFunction_0">
+          <rect style="fill:var(--node-body);stroke:var(--border-call);stroke-width:2px;" rx="0" ry="0" x="2309.6407161235807" y="198.49995493292818" width="169.99986236095447" height="212.9999985337256"/>
+          <g class="cluster-label" transform="translate(2326.7031175315383, 202.49995493292818)">
+            <foreignObject width="135.875" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">Report Noise Event</span></div></foreignObject>
+          </g>
+        </g>
+        <g class="cluster default flowchart-label" id="N_Play_Sound_For_Surface_K2Node_DynamicCast_0">
+          <rect style="fill:var(--node-body);stroke:var(--border-function);stroke-width:2px;" rx="0" ry="0" x="1853.640535652637" y="128.4999981239439" width="377.9999944746496" height="141.99998859316088"/>
+          <g class="cluster-label" transform="translate(1984.4374533474443, 132.4999981239439)">
+            <foreignObject width="116.40625" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">Cast To BP_Hero</span></div></foreignObject>
+          </g>
+        </g>
+        <g class="cluster default flowchart-label" id="N_Play_Sound_For_Surface_K2Node_CallFunction_11">
+          <rect style="fill:var(--node-body);stroke:var(--border-call-dim);stroke-width:2px;stroke-dasharray:5 5;" rx="0" ry="0" x="1550.6406024605035" y="262.50002344548716" width="198.0000438898801" height="175.00002840757338"/>
+          <g class="cluster-label" transform="translate(1568.0234846130013, 266.50002344548716)">
+            <foreignObject width="163.234375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text-dim); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text-dim);">Play Sound At Location</span></div></foreignObject>
+          </g>
+        </g>
+        <g class="cluster default flowchart-label" id="N_Play_Sound_For_Surface_K2Node_DynamicCast_1">
+          <rect style="fill:var(--node-body);stroke:var(--border-function);stroke-width:2px;" rx="0" ry="0" x="890.4843531757593" y="209.99999411702174" width="414.56247932016856" height="142.00005118846866"/>
+          <g class="cluster-label" transform="translate(985.1171875, 213.99999411702174)">
+            <foreignObject width="225.296875" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text);">Cast To BP_AppPhysicalMaterial</span></div></foreignObject>
+          </g>
+        </g>
+        <g class="cluster default flowchart-label" id="N_Play_Sound_For_Surface_K2Node_IfThenElse_0">
+          <rect style="fill:var(--node-body);stroke:var(--border-function-dim);stroke-width:2px;stroke-dasharray:5 5;" rx="0" ry="0" x="434.4843637399375" y="359.25003918409357" width="378.000021765381" height="102.9999772191045"/>
+          <g class="cluster-label" transform="translate(598.937494283542, 363.25003918409357)">
+            <foreignObject width="49.09375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text-dim); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text-dim);">Branch</span></div></foreignObject>
+          </g>
+        </g>
+        <g class="cluster default flowchart-label" id="N_Play_Sound_For_Surface_K2Node_Tunnel_0">
+          <rect style="fill:var(--node-body);stroke:var(--border-function-dim);stroke-width:2px;stroke-dasharray:5 5;" rx="0" ry="0" x="60.00000225491823" y="77.99999074041841" width="164.9999956388026" height="174.9999780386686"/>
+          <g class="cluster-label" transform="translate(120.66405973443761, 81.99999074041841)">
+            <foreignObject width="43.671875" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text-dim); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text-dim);">Inputs</span></div></foreignObject>
+          </g>
+        </g>
+      </g>
+      <g class="edgePaths">
+        <path d="M224.99999789372083,121.99998109042633C1038.5794805219089,121.99998109042633,1038.5794805219089,173.50002062395208,1852.1589631500967,173.50002062395208" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Instigator-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Instigator LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+        <path d="M224.99999789372083,235.99997162669888C277.3709989468604,235.99997162669888,277.3709989468604,564.25,329.742,564.25C354.656,564.25,379.57,564.25,404.484,564.25C409.484,564.25,414.484,564.25,419.484,564.25C451.984,564.25,484.484,564.25,516.984,564.25C549.484,564.25,581.984,564.25,614.484,564.25C652.984,564.25,691.484,564.25,729.984,564.25C768.484,564.25,806.984,564.25,845.484,564.25C850.484,564.25,855.484,524.25,860.484,524.25C865.484,524.25,870.484,524.25,875.484,524.25C907.984,524.25,940.484,524.25,972.984,524.25C1005.484,524.25,1037.984,524.25,1070.484,524.25C1112.078,524.25,1153.672,524.25,1195.266,524.25C1236.859,524.25,1278.453,524.25,1320.047,524.25C1325.047,524.25,1330.047,348.5,1335.047,348.5C1365.979,348.5,1396.911,348.5,1427.844,348.5C1488.5015149789815,348.5,1488.5015149789815,344.4999518468976,1549.159029957963,344.4999518468976" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Location-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Location-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Location LE-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Location" style="stroke:var(--pin-vector-dim);stroke-width:2px;stroke-dasharray:6 4;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-7e661b)"/>
+        <path d="M224.99999789372083,235.99997162669888C277.3709989468604,235.99997162669888,277.3709989468604,113.5,329.742,113.5C354.656,113.5,379.57,113.5,404.484,113.5C409.484,113.5,414.484,113.5,419.484,113.5C451.984,113.5,484.484,113.5,516.984,113.5C549.484,113.5,581.984,113.5,614.484,113.5C652.984,113.5,691.484,113.5,729.984,113.5C768.484,113.5,806.984,113.5,845.484,113.5C850.484,113.5,855.484,113.5,860.484,113.5C865.484,113.5,870.484,113.5,875.484,113.5C907.984,113.5,940.484,113.5,972.984,113.5C1005.484,113.5,1037.984,113.5,1070.484,113.5C1112.078,113.5,1153.672,113.5,1195.266,113.5C1236.859,113.5,1278.453,113.5,1320.047,113.5C1325.047,113.5,1330.047,113.5,1335.047,113.5C1365.979,113.5,1396.911,113.5,1427.844,113.5C1458.776,113.5,1489.708,113.5,1520.641,113.5C1525.641,113.5,1530.641,113.5,1535.641,113.5C1573.641,113.5,1611.641,113.5,1649.641,113.5C1687.641,113.5,1725.641,113.5,1763.641,113.5C1771.141,113.5,1778.641,113.5,1786.141,113.5C1793.641,113.5,1801.141,113.5,1808.641,113.5C1813.641,113.5,1818.641,113.5,1823.641,113.5C1828.641,113.5,1833.641,113.5,1838.641,113.5C1871.141,113.5,1903.641,113.5,1936.141,113.5C1968.641,113.5,2001.141,113.5,2033.641,113.5C2072.141,113.5,2110.641,113.5,2149.141,113.5C2187.641,113.5,2226.141,113.5,2264.641,113.5C2286.40007181052,113.5,2286.40007181052,242.4999689325689,2308.15914362104,242.4999689325689" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Location-N_Play_Sound_For_Surface_K2Node_CallFunction_0_NoiseLocation-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Location LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_NoiseLocation" style="stroke:var(--pin-vector);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffca23)"/>
+        <path d="M224.99999789372083,198.0000020720064C246.7592191109126,198.0000020720064,246.7592191109126,404.2499522730707,268.51844032810436,404.2499522730707" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Compare-N_Play_Sound_For_Surface_K2Node_PromotableOperator_0-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Compare LE-N_Play_Sound_For_Surface_K2Node_PromotableOperator_0" style="stroke:var(--pin-object-dim);stroke-width:2px;stroke-dasharray:6 4;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-0c587a)"/>
+        <path d="M224.99999789372083,159.99997793585055C246.7592191109126,159.99997793585055,246.7592191109126,404.2499522730707,268.51844032810436,404.2499522730707" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Found-N_Play_Sound_For_Surface_K2Node_PromotableOperator_0-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Found LE-N_Play_Sound_For_Surface_K2Node_PromotableOperator_0" style="stroke:var(--pin-object-dim);stroke-width:2px;stroke-dasharray:6 4;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-0c587a)"/>
+        <path d="M224.99999789372083,159.99997793585055C557.0013892834697,159.99997793585055,557.0013892834697,254.9999973401426,889.0027806732187,254.9999973401426" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Found-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Found LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+        <path d="M224.99999789372083,91.49998733922826C329.00139456555894,91.49998733922826,329.00139456555894,372.7500309482218,433.00279123739705,372.7500309482218" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_out-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_anchor_in-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_out LE-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_anchor_in" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec-dim);stroke-width:3px;stroke-dasharray:6 4;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-7e7e7e)"/>
+        <path d="M389.484,404.25C411.2433956186985,404.25,411.2433956186985,404.2499522730707,433.00279123739705,404.2499522730707" id="L-N_Play_Sound_For_Surface_K2Node_PromotableOperator_0-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_Condition-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_PromotableOperator_0 LE-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_Condition" style="stroke:var(--pin-boolean-dim);stroke-width:2px;stroke-dasharray:6 4;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-4f0c0c)"/>
+        <path d="M812.984,444.75C823.818,447.94324534948146,834.651,456.13663261312934,845.484,466.74994118648226C850.484,471.5991575734311,855.484,651.5,860.484,651.5C865.484,651.5,870.484,651.5,875.484,651.5C907.984,651.5,940.484,651.5,972.984,651.5C1005.484,651.5,1037.984,651.5,1070.484,651.5C1112.078,651.5,1153.672,651.5,1195.266,651.5C1236.859,651.5,1278.453,651.5,1320.047,651.5C1325.047,651.5,1330.047,651.5,1335.047,651.5C1365.979,651.5,1396.911,651.5,1427.844,651.5C1458.776,651.5,1489.708,651.5,1520.641,651.5C1525.641,651.5,1530.641,651.5,1535.641,651.5C1573.641,651.5,1611.641,651.5,1649.641,651.5C1687.641,651.5,1725.641,651.5,1763.641,651.5C1771.141,651.5,1778.641,651.5,1786.141,651.5C1793.641,651.5,1801.141,651.5,1808.641,651.5C1813.641,651.5,1818.641,651.5,1823.641,651.5C1828.641,651.5,1833.641,651.5,1838.641,651.5C1871.141,651.5,1903.641,651.5,1936.141,651.5C1968.641,651.5,2001.141,651.5,2033.641,651.5C2072.141,651.5,2110.641,651.5,2149.141,651.5C2187.641,651.5,2226.141,651.5,2264.641,651.5C2269.641,651.5,2274.641,651.5,2279.641,651.5C2284.641,651.5,2289.641,651.5,2294.641,651.5C2327.974,651.5,2361.307,651.5,2394.641,651.5C2427.974,651.5,2461.307,651.5,2494.641,651.5C2502.141,651.5,2509.641,651.5,2517.141,651.5C2524.641,651.5,2532.141,651.5,2539.641,650.3694264101022C2561.4000568050506,650.3694264101022,2561.4000568050506,221.99999002516256,2583.1591136101015,221.99999002516256" id="L-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_else-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Else-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_else LE-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Else" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec-dim);stroke-width:3px;stroke-dasharray:6 4;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-7e7e7e)"/>
+        <path d="M812.984,404.75C850.9933903366095,404.75,850.9933903366095,223.49997636675846,889.0027806732189,223.49997636675846" id="L-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_then-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_anchor_in-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_then LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_anchor_in" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+        <path d="M1305.0468324959277,335.0000481531024C1326.8060537131194,335.0000481531024,1326.8060537131194,306.5000095829366,1348.565274930311,306.5000095829366" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material-N_Play_Sound_For_Surface_K2Node_VariableGet_1-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material LE-N_Play_Sound_For_Surface_K2Node_VariableGet_1" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+        <path d="M1305.0468324959277,335.0000481531024C1366.4454162479637,335.0000481531024,1366.4454162479637,556.75,1427.844,556.75C1458.776,556.75,1489.708,556.75,1520.641,556.75C1525.641,556.75,1530.641,556.75,1535.641,556.75C1573.641,556.75,1611.641,556.75,1649.641,556.75C1687.641,556.75,1725.641,556.75,1763.641,556.75C1771.141,556.75,1778.641,556.75,1786.141,556.75C1793.641,556.75,1801.141,556.75,1808.641,556.75C1813.641,556.75,1818.641,556.75,1823.641,556.75C1828.641,556.75,1833.641,556.75,1838.641,556.75C1871.141,556.75,1903.641,556.75,1936.141,556.75C1994.7203668016557,556.75,1994.7203668016557,556.7500150218605,2053.2997336033113,556.7500150218605" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material-N_Play_Sound_For_Surface_K2Node_VariableGet_3-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material LE-N_Play_Sound_For_Surface_K2Node_VariableGet_3" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+        <path d="M1305.5472344938519,295.5C1312.42973229305,309.78864108030683,1309.9719635693975,331.58396682432885,1320.047,285.37664981269734C1325.047,271.9787031317893,1330.047,44,1335.047,44C1365.979,44,1396.911,44,1427.844,44C1458.776,44,1489.708,44,1520.641,44C1525.641,44,1530.641,44,1535.641,44C1573.641,44,1611.641,44,1649.641,44C1687.641,44,1725.641,44,1763.641,44C1771.141,44,1778.641,44,1786.141,44C1793.641,44,1801.141,44,1808.641,44C1813.641,44,1818.641,44,1823.641,44C1828.641,44,1833.641,44,1838.641,44C1871.141,44,1903.641,44,1936.141,44C1968.641,44,2001.141,44,2033.641,44C2072.141,44,2110.641,44,2149.141,44C2187.641,44,2226.141,44,2264.641,44C2269.641,44,2274.641,44,2279.641,44C2284.641,44,2289.641,44,2294.641,44C2327.974,44,2361.307,44,2394.641,44C2427.974,44,2461.307,44,2494.641,44C2502.141,44,2509.641,44,2517.141,44C2524.641,44,2532.141,44,2539.641,44C2561.4000568050506,44,2561.4000568050506,181.99996461868272,2583.1591136101015,181.99996461868272" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_CastFailed-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_CastFailed LE-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+        <path d="M1305.0468324959277,254.9999973401426C1427.1029312269452,254.9999973401426,1427.1029312269452,276.0000179380179,1549.159029957963,276.0000179380179" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_then-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_in-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_then LE-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_in" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+        <path d="M1505.641,306.5C1527.4000149789815,306.5,1527.4000149789815,306.5000095829366,1549.159029957963,306.5000095829366" id="L-N_Play_Sound_For_Surface_K2Node_VariableGet_1-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Sound-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_VariableGet_1 LE-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Sound" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+        <path d="M2243.5,556.75C2275.82957181052,556.75,2275.82957181052,356.5000140503048,2308.15914362104,356.5000140503048" id="L-N_Play_Sound_For_Surface_K2Node_VariableGet_3-N_Play_Sound_For_Surface_K2Node_CallFunction_0_MaxRange-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_VariableGet_3 LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_MaxRange" style="stroke:var(--pin-float);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-38d500)"/>
+        <path d="M1748.6406463503836,276.0000179380179C1800.39980475024,276.0000179380179,1800.39980475024,142.00000365749008,1852.1589631500963,142.00000365749008" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_anchor_in-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_anchor_in" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+        <path d="M2231.641,253.5C2269.90007181052,253.5,2269.90007181052,318.49996262341733,2308.15914362104,318.49996262341733" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_AsBP_Hero-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Instigator-0" class="edge-thickness-normal edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_AsBP_Hero LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Instigator" style="stroke:var(--pin-object);stroke-width:2px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-00aaf5)"/>
+        <path d="M2232.141,214C2242.974,284.5663551470886,2253.807,366.79977400496944,2264.641,293.5942102902067C2269.641,260.1472072503129,2274.641,94,2279.641,94C2284.641,94,2289.641,94,2294.641,94C2327.974,94,2361.307,94,2394.641,94C2427.974,94,2461.307,94,2494.641,94C2502.141,94,2509.641,94,2517.141,94C2524.641,94,2532.141,94,2539.641,94C2561.4000568050506,94,2561.4000568050506,181.99996461868272,2583.1591136101015,181.99996461868272" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_CastFailed-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_CastFailed LE-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+        <path d="M2232.141,174C2270.15007181052,174,2270.15007181052,211.99996335655453,2308.1591436210397,211.99996335655453" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_then-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_in-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_then LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_in" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+        <path d="M2479.640578484535,211.99996335655453C2531.3998460473185,211.99996335655453,2531.3998460473185,181.99996461868272,2583.1591136101015,181.99996461868272" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out LE-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found" style="stroke-width: 3.5px;fill:none;stroke:var(--pin-exec);stroke-width:3px;fill:none;" marker-end="url(#my-svg_flowchart-pointEnd-ffffff)"/>
+        <path d="M90.00000225491823,250.99996877908688L30,268.25C35,265.25,40,262.25,45,261.43444571943695C50,230.85362613545055,55,184.15631909889896,60,160" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Found-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Found" style="stroke-width: 0;fill:none;"/>
+        <path d="M86.51800225491823,250.99996877908688L26.518,278.75C32.679,296,38.839,292.8912250970821,45,258.9210212180335C50,229.8519392528675,55,207.15696726887447,60,198" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Compare-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Compare" style="stroke-width: 0;fill:none;"/>
+        <path d="M83.68000225491824,250.99996877908688L23.68,278.75C30.787,346.5,37.893,290.763400161649,45,263.8515625C50,249.2037037037037,55,239.5072337962963,60,236" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Location-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Location" style="stroke-width: 0;fill:none;"/>
+        <path d="M83.63100225491823,250.99996877908688L23.631,263.75C30.754,192.875,37.877,122,45,122C50,122,55,122,60,122" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Instigator-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Instigator" style="stroke-width: 0;fill:none;"/>
+        <path d="M83.17700225491822,250.99996877908688L23.177,278.75C30.451,399.625,37.726,520.5,45,520.5C75,520.5,105,520.5,135,520.5L135,172.249968779087" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_Tunnel_0_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M599.484,404.25C604.484,404.25,609.484,404.25,614.484,404.25C625.651,404.25,636.818,404.5,647.984,404.75" id="L-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_Condition-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_then-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_Condition LE-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_then" style="stroke-width: 0;fill:none;"/>
+        <path d="M545.318,421.25C568.373,438.623,591.429,453.9325902767289,614.484,436.20284721587944C620.918,431.20114861719895,627.353,427.502988522337,633.787,426.75" id="L-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_Condition-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_else-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_Condition LE-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_else" style="stroke-width: 0;fill:none;"/>
+        <path d="M524.484,400.59601640319784L524.484,462.596C554.484,456.887,584.484,451.178,614.484,442.75C635.151,436.944,655.818,429.847,676.484,422.75" id="L-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_anchor_in-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_then-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_then" style="stroke-width: 0;fill:none;"/>
+        <path d="M524.484,404.86501640319807L524.484,466.865C554.484,482.558,584.484,496.43337222201325,614.484,470.6961461771991C621.858,464.425574689293,629.232,458.8868719510435,636.605,456.129" id="L-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_anchor_in-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_else-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_else" style="stroke-width: 0;fill:none;"/>
+        <path d="M1047.479,238C1055.147,239.82063927582095,1062.816,248.77434659895982,1070.484,263.90634789822093C1101.663,320.28304018929043,1132.841,315.93209327921755,1191.3002344938518,237.5" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_then-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_then" style="stroke-width: 0;fill:none;"/>
+        <path d="M991.249,238C1017.661,277.0241774789453,1044.073,253.5,1070.484,283.8465945337643C1088.6539304947753,329.69853689290073,1118.4052663726252,309.1680032544861,1139.5432344938517,294.496" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_CastFailed-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_CastFailed" style="stroke-width: 0;fill:none;"/>
+        <path d="M991.713,272C1017.97,370.9039922111458,1044.227,420.83587339217235,1070.484,363.2790947157553C1079.19,340.95560280596055,1087.896,324.09976393487426,1096.601,318" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material" style="stroke-width: 0;fill:none;"/>
+        <path d="M980.4839999999999,252.65404530549029L980.484,404.904C1010.484,408.827,1040.484,412.4713927010721,1070.484,336.6630097270928C1086.278469488276,306.8966571315807,1111.9552882729793,282.1472418421135,1124.8002344938518,271.247" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_anchor_in-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_then-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_anchor_in LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_then" style="stroke-width: 0;fill:none;"/>
+        <path d="M994.5869781757592,350.0000453054904L979.587,396.75C1009.886,354.177,1040.185,311.605,1070.484,293.5C1092.798,301.37299197921055,1117.3348967940804,357.66007586306256,1164.7072344938517,313.5" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_anchor_in-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_CastFailed-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_anchor_in LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_CastFailed" style="stroke-width: 0;fill:none;"/>
+        <path d="M980.4839999999999,258.0380453054904L980.484,410.288C1010.484,446.519,1040.484,482.75,1070.484,477.3171035572971C1087.268,439.28716399668315,1104.051,382.86362995381813,1120.835,352" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_anchor_in-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_anchor_in LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material" style="stroke-width: 0;fill:none;"/>
+        <path d="M1748.641,306.5C1753.641,306.5,1758.641,306.5,1763.641,306.5C1770.672,306.5,1777.703,362.75,1784.734,419L1724.7340213503835,419" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Sound-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Sound LE-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M1748.641,344.5C1753.641,344.6272943577048,1758.641,344.97011653369367,1763.641,345.46987518227854C1770.419,346.29327975215506,1777.198,383.75,1783.977,419L1723.9770213503837,419" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Location-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Location LE-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M1748.641,382.5C1753.641,383.27899206693655,1758.641,385.1558294173972,1763.641,387.4403037758582C1769.578,389.7299330894914,1775.516,404.75,1781.453,419L1721.4530213503836,419" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_11_VolumeMultiplier-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_11_VolumeMultiplier LE-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M1748.641,420.5C1753.641,423.4784416827755,1758.641,429.1186197771582,1763.641,432.4778138522324C1768.641,432.5,1773.641,430.5,1778.641,428.5L1718.6410213503837,428.5" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_11_PitchMultiplier-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_11_PitchMultiplier LE-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M1657.1409999999996,416.00005185306054L1657.141,465C1692.641,465,1728.141,465,1763.641,465C1769.68,465,1775.719,449.5,1781.758,434L1721.7580213503836,434" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_in-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_in LE-N_Play_Sound_For_Surface_K2Node_CallFunction_11_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M1945.466,190.5C1974.857,312.608,2004.249,381.717,2033.641,404.25C2056.467,386.2416803255802,2079.294,243.28577090444895,2102.121,156" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_then-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_then" style="stroke-width: 0;fill:none;"/>
+        <path d="M1962.45,156.5C1986.18,164.0235648751531,2009.91,178.44498751179088,2033.641,322.30472565716263C2042.201,378.8786951335507,2050.761,248.48802594143635,2059.321,206.18" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_CastFailed-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_CastFailed" style="stroke-width: 0;fill:none;"/>
+        <path d="M2013.234,156.5C2020.036,156.33659182878415,2026.838,159.6244869236061,2033.641,167.09207861146268C2067.144,203.8045006057228,2100.648,262,2134.152,236.5" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_AsBP_Hero-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_AsBP_Hero" style="stroke-width: 0;fill:none;"/>
+        <path d="M1943.6409999999992,218.65398671710466L1943.641,428.154C1973.641,437.629,2003.641,447.104,2033.641,334.697605964084C2044.807,259.62413156370405,2055.974,198.90445193394453,2067.141,174" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_anchor_in-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_then-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_then" style="stroke-width: 0;fill:none;"/>
+        <path d="M1939.1689999999994,209.49998671710466L1939.169,419C1970.659,304.425,2002.15,192.77832054654476,2033.641,359.6709503570252C2041.766,397.6328977665351,2049.892,249.49762811102588,2058.018,223.123" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_anchor_in-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_CastFailed-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_CastFailed" style="stroke-width: 0;fill:none;"/>
+        <path d="M1943.6409999999992,213.11498671710456L1943.641,422.615C1973.641,405.596,2003.641,388.576,2033.641,376C2055.778,355.8561237047459,2077.916,304.77737379722936,2100.053,270.5" id="L-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_anchor_in-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_AsBP_Hero-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_AsBP_Hero" style="stroke-width: 0;fill:none;"/>
+        <path d="M2479.641,242.5C2484.641,242.5,2489.641,242.5,2494.641,242.5C2501.747,242.5,2508.854,310.25,2515.961,378L2455.960953484534,378" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_0_NoiseLocation-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_0_NoiseLocation LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M2479.641,280.5C2484.641,280.8316656859802,2489.641,281.7385178124414,2494.641,283.0883389821642C2501.526,285.42841580291474,2508.411,336,2515.296,378L2455.2959534845345,378" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Loudness-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Loudness LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M2479.641,318.5C2484.641,319.6071370555479,2489.641,322.424581708282,2494.641,326.19638418733746C2501.004,331.1839585946914,2507.368,357,2513.732,378L2453.731953484534,378" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Instigator-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Instigator LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M2479.641,356.5C2484.641,364.80805539515575,2489.641,383.1129921351967,2494.641,401.4859660519835C2499.845,410,2505.049,401.5,2510.253,393L2450.252953484535,393" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_0_MaxRange-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_0_MaxRange LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M2479.641,394.5C2484.641,396.84939702257276,2489.641,403.06744457485155,2494.641,411.9089273836771C2501.295,425.599724379573,2507.949,422.5,2514.603,393L2454.6029534845347,393" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Tag-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Tag LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M2402.140999999999,389.99995346665355L2402.141,516.75C2432.974,516.75,2463.807,516.75,2494.641,516.75C2501.712,516.75,2508.783,454.875,2515.855,393L2455.8549534845347,393" id="L-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_in-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_in LE-N_Play_Sound_For_Surface_K2Node_CallFunction_0_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M2768.141,182.5C2778.974,182.25,2789.807,182,2800.641,182C2807.944,182,2815.248,321.375,2822.551,460.75L2744.5509180853364,237.99997416734675" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found-N_Play_Sound_For_Surface_K2Node_Tunnel_1_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found LE-N_Play_Sound_For_Surface_K2Node_Tunnel_1_anchor_out" style="stroke-width: 0;fill:none;"/>
+        <path d="M2768.141,222.5C2778.974,259.36618267211446,2789.807,349.9050239157217,2800.641,463.5930298009333C2807.834,537.0738975751907,2815.027,563.514,2822.22,475.75L2744.2199180853363,237.99997416734675" id="L-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Else-N_Play_Sound_For_Surface_K2Node_Tunnel_1_anchor_out-0" class="edge-thickness-thick edge-pattern-solid flowchart-link LS-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Else LE-N_Play_Sound_For_Surface_K2Node_Tunnel_1_anchor_out" style="stroke-width: 0;fill:none;"/>
+      </g>
+      <g class="edgeLabels">
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="edgeLabel">
+          <g class="label" transform="translate(0, 0)">
+            <foreignObject width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="edgeLabel"></span></div></foreignObject>
+          </g>
+        </g>
+      </g>
+      <g class="nodes">
+        <g class="node default pin_exec_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found-34" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_Tunnel_1_Found" transform="translate(2685.140625, 182)">
+          <polygon points="-18,0 165,0 165,-36 -18,-36 0,-18" class="label-container" transform="translate(-82.5,18)" style=""/>
+          <g class="label" style="" transform="translate(-75, -10.5)">
+            <rect/>
+            <foreignObject width="150" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left">▶ Found</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_exec_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_Tunnel_1_Else-35" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_Tunnel_1_Else" transform="translate(2685.140625, 222)">
+          <polygon points="-18,0 165,0 165,-36 -18,-36 0,-18" class="label-container" transform="translate(-82.5,18)" style=""/>
+          <g class="label" style="" transform="translate(-75, -10.5)">
+            <rect/>
+            <foreignObject width="150" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left">▶ Else</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_vector flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_CallFunction_0_NoiseLocation-28" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_CallFunction_0_NoiseLocation" transform="translate(2394.640625, 242.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-85" y="-17" width="170" height="34"/>
+          <g class="label" style="" transform="translate(-77.5, -9.5)">
+            <rect/>
+            <foreignObject width="155" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:155px;text-align:left">● Noise Location</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_float flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Loudness-29" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_CallFunction_0_Loudness" transform="translate(2394.640625, 280.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-85" y="-17" width="170" height="34"/>
+          <g class="label" style="" transform="translate(-77.5, -9.5)">
+            <rect/>
+            <foreignObject width="155" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:155px;text-align:left"><span style="border:1px solid currentColor;border-radius:3px;padding:0 5px">1</span> Loudness</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_object flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Instigator-30" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_CallFunction_0_Instigator" transform="translate(2394.640625, 318.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-85" y="-17" width="170" height="34"/>
+          <g class="label" style="" transform="translate(-77.5, -9.5)">
+            <rect/>
+            <foreignObject width="155" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:155px;text-align:left">● Instigator</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_float flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_CallFunction_0_MaxRange-31" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_CallFunction_0_MaxRange" transform="translate(2394.640625, 356.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-85" y="-17" width="170" height="34"/>
+          <g class="label" style="" transform="translate(-77.5, -9.5)">
+            <rect/>
+            <foreignObject width="155" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:155px;text-align:left">● Max Range</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_name flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_CallFunction_0_Tag-32" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_CallFunction_0_Tag" transform="translate(2394.640625, 394.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-85" y="-17" width="170" height="34"/>
+          <g class="label" style="" transform="translate(-77.5, -9.5)">
+            <rect/>
+            <foreignObject width="155" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:155px;text-align:left"><span style="border:1px solid currentColor;border-radius:3px;padding:0 5px">Footstep</span> Tag</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_object flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object-22" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_DynamicCast_0_Object" transform="translate(1936.140625, 173.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+          <g class="label" style="" transform="translate(-75, -9.5)">
+            <rect/>
+            <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left">● Object</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_exec flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_then-23" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_DynamicCast_0_then" transform="translate(2149.140625, 173.5)">
+          <polygon points="-18,0 165,0 165,-36 -18,-36 0,-18" class="label-container" transform="translate(-82.5,18)" style=""/>
+          <g class="label" style="" transform="translate(-75, -10.5)">
+            <rect/>
+            <foreignObject width="150" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">Then ▶</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_exec flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_CastFailed-24" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_DynamicCast_0_CastFailed" transform="translate(2149.140625, 213.5)">
+          <polygon points="-18,0 165,0 165,-36 -18,-36 0,-18" class="label-container" transform="translate(-82.5,18)" style=""/>
+          <g class="label" style="" transform="translate(-75, -10.5)">
+            <rect/>
+            <foreignObject width="150" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">Cast Failed ▶</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_object flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_DynamicCast_0_AsBP_Hero-25" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_DynamicCast_0_AsBP_Hero" transform="translate(2149.140625, 253.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+          <g class="label" style="" transform="translate(-75, -9.5)">
+            <rect/>
+            <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">AsBP Hero ●</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_object_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Sound-17" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_CallFunction_11_Sound" transform="translate(1649.640625, 306.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-99" y="-17" width="198" height="34"/>
+          <g class="label" style="" transform="translate(-91.5, -9.5)">
+            <rect/>
+            <foreignObject width="183" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:183px;text-align:left">● Sound</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_vector_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_CallFunction_11_Location-18" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_CallFunction_11_Location" transform="translate(1649.640625, 344.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-99" y="-17" width="198" height="34"/>
+          <g class="label" style="" transform="translate(-91.5, -9.5)">
+            <rect/>
+            <foreignObject width="183" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:183px;text-align:left">● Location</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_float_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_CallFunction_11_VolumeMultiplier-19" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_CallFunction_11_VolumeMultiplier" transform="translate(1649.640625, 382.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-99" y="-17" width="198" height="34"/>
+          <g class="label" style="" transform="translate(-91.5, -9.5)">
+            <rect/>
+            <foreignObject width="183" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:183px;text-align:left"><span style="border:1px solid currentColor;border-radius:3px;padding:0 5px">1</span> Volume Multiplier</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_float_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_CallFunction_11_PitchMultiplier-20" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_CallFunction_11_PitchMultiplier" transform="translate(1649.640625, 420.5)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-99" y="-17" width="198" height="34"/>
+          <g class="label" style="" transform="translate(-91.5, -9.5)">
+            <rect/>
+            <foreignObject width="183" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:183px;text-align:left"><span style="border:1px solid currentColor;border-radius:3px;padding:0 5px">1</span> Pitch Multiplier</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_object flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object-11" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_DynamicCast_1_Object" transform="translate(972.984375, 255)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+          <g class="label" style="" transform="translate(-75, -9.5)">
+            <rect/>
+            <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left">● Object</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_exec flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_then-12" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_DynamicCast_1_then" transform="translate(1222.5468594938518, 255)">
+          <polygon points="-18,0 165,0 165,-36 -18,-36 0,-18" class="label-container" transform="translate(-82.5,18)" style=""/>
+          <g class="label" style="" transform="translate(-75, -10.5)">
+            <rect/>
+            <foreignObject width="150" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">Then ▶</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_exec flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_CastFailed-13" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_DynamicCast_1_CastFailed" transform="translate(1222.5468594938518, 295)">
+          <polygon points="-18,0 165,0 165,-36 -18,-36 0,-18" class="label-container" transform="translate(-82.5,18)" style=""/>
+          <g class="label" style="" transform="translate(-75, -10.5)">
+            <rect/>
+            <foreignObject width="150" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">Cast Failed ▶</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_object flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material-14" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_DynamicCast_1_AsBP_App_Physical_Material" transform="translate(1195.265625, 335)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-109.78125" y="-17" width="219.5625" height="34"/>
+          <g class="label" style="" transform="translate(-102.28125, -9.5)">
+            <rect/>
+            <foreignObject width="204.5625" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">AsBP App Physical Material ●</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_boolean_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_Condition-7" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_IfThenElse_0_Condition" transform="translate(516.984375, 404.25)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+          <g class="label" style="" transform="translate(-75, -9.5)">
+            <rect/>
+            <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:left">● Condition</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_exec_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_then-8" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_IfThenElse_0_then" transform="translate(729.984375, 404.25)">
+          <polygon points="-18,0 165,0 165,-36 -18,-36 0,-18" class="label-container" transform="translate(-82.5,18)" style=""/>
+          <g class="label" style="" transform="translate(-75, -10.5)">
+            <rect/>
+            <foreignObject width="150" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">True ▶</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_exec_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_IfThenElse_0_else-9" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_IfThenElse_0_else" transform="translate(729.984375, 444.25)">
+          <polygon points="-18,0 165,0 165,-36 -18,-36 0,-18" class="label-container" transform="translate(-82.5,18)" style=""/>
+          <g class="label" style="" transform="translate(-75, -10.5)">
+            <rect/>
+            <foreignObject width="150" height="21"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">False ▶</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_object_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Found-2" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Found" transform="translate(142.5, 160)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+          <g class="label" style="" transform="translate(-75, -9.5)">
+            <rect/>
+            <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">PM Found ●</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_object_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Compare-3" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_Tunnel_0_PM_Compare" transform="translate(142.5, 198)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+          <g class="label" style="" transform="translate(-75, -9.5)">
+            <rect/>
+            <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">PM Compare ●</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_vector_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Location-4" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_Tunnel_0_Location" transform="translate(142.5, 236)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+          <g class="label" style="" transform="translate(-75, -9.5)">
+            <rect/>
+            <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">Location ●</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default pin_object_dim flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_Tunnel_0_Instigator-5" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_Tunnel_0_Instigator" transform="translate(142.5, 122)">
+          <rect class="basic label-container" style="" rx="0" ry="0" x="-82.5" y="-17" width="165" height="34"/>
+          <g class="label" style="" transform="translate(-75, -9.5)">
+            <rect/>
+            <foreignObject width="150" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; white-space: nowrap;"><span class="nodeLabel"><span style="display:inline-block;min-width:150px;text-align:right">Instigator ●</span></span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default default flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_PromotableOperator_0-43" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_PromotableOperator_0" transform="translate(329.7421875, 404.25)">
+          <rect class="basic label-container" style="fill:var(--node-body);stroke:var(--border-function-dim);stroke-width:2px;stroke-dasharray:5 5;" rx="0" ry="0" x="-59.7421875" y="-17" width="119.484375" height="34"/>
+          <g class="label" style="color:var(--text-dim);" transform="translate(-52.2421875, -9.5)">
+            <rect/>
+            <foreignObject width="104.484375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--text-dim); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--text-dim);">Equal (Object)</span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default default flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_VariableGet_1-57" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_VariableGet_1" transform="translate(1427.84375, 306.5)">
+          <rect class="basic label-container" style="fill:var(--node-body);stroke:var(--pin-object);stroke-width:2px;rx:16px;ry:16px;" rx="0" ry="0" x="-77.796875" y="-17" width="155.59375" height="34"/>
+          <g class="label" style="color:var(--pin-object);" transform="translate(-70.296875, -9.5)">
+            <rect/>
+            <foreignObject width="140.59375" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--pin-object); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--pin-object);">Get Footstep Sound</span></div></foreignObject>
+          </g>
+        </g>
+        <g class="node default default flowchart-label" id="flowchart-N_Play_Sound_For_Surface_K2Node_VariableGet_3-59" data-node="true" data-id="N_Play_Sound_For_Surface_K2Node_VariableGet_3" transform="translate(2149.140625, 556.75)">
+          <rect class="basic label-container" style="fill:var(--node-body);stroke:var(--pin-float);stroke-width:2px;rx:16px;ry:16px;" rx="0" ry="0" x="-94.359375" y="-17" width="188.71875" height="34"/>
+          <g class="label" style="color:var(--pin-float);" transform="translate(-86.859375, -9.5)">
+            <rect/>
+            <foreignObject width="173.71875" height="19"><div xmlns="http://www.w3.org/1999/xhtml" style="color: var(--pin-float); display: inline-block; white-space: nowrap;"><span class="nodeLabel" style="color:var(--pin-float);">Get Footstep Max Range</span></div></foreignObject>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect style="fill: none; stroke: var(--border-function-dim); stroke-width: 2px; stroke-dasharray: 5, 5; pointer-events: none;" rx="0" ry="0" x="2584.6406861126425" y="136.99998381733894" width="182.99985697269403" height="102.99999035000792" transform="matrix(1,0,0,1,0,0)"/>
+  <rect style="fill: none; stroke: var(--border-call); stroke-width: 2px; pointer-events: none;" rx="0" ry="0" x="2309.6407161235807" y="198.49995493292818" width="169.99986236095447" height="212.9999985337256" transform="matrix(1,0,0,1,0,0)"/>
+  <rect style="fill: none; stroke: var(--border-function); stroke-width: 2px; pointer-events: none;" rx="0" ry="0" x="1853.640535652637" y="128.4999981239439" width="377.9999944746496" height="141.99998859316088" transform="matrix(1,0,0,1,0,0)"/>
+  <rect style="fill: none; stroke: var(--border-call-dim); stroke-width: 2px; stroke-dasharray: 5, 5; pointer-events: none;" rx="0" ry="0" x="1550.6406024605035" y="262.50002344548716" width="198.0000438898801" height="175.00002840757338" transform="matrix(1,0,0,1,0,0)"/>
+  <rect style="fill: none; stroke: var(--border-function); stroke-width: 2px; pointer-events: none;" rx="0" ry="0" x="890.4843531757593" y="209.99999411702174" width="414.56247932016856" height="142.00005118846866" transform="matrix(1,0,0,1,0,0)"/>
+  <rect style="fill: none; stroke: var(--border-function-dim); stroke-width: 2px; stroke-dasharray: 5, 5; pointer-events: none;" rx="0" ry="0" x="434.4843637399375" y="359.25003918409357" width="378.000021765381" height="102.9999772191045" transform="matrix(1,0,0,1,0,0)"/>
+  <rect style="fill: none; stroke: var(--border-function-dim); stroke-width: 2px; stroke-dasharray: 5, 5; pointer-events: none;" rx="0" ry="0" x="60.00000225491823" y="77.99999074041841" width="164.9999956388026" height="174.9999780386686" transform="matrix(1,0,0,1,0,0)"/>
+</svg>

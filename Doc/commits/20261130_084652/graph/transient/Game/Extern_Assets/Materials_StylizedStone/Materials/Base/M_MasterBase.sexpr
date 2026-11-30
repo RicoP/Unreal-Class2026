@@ -1,0 +1,5 @@
+(asset-diff "/Game/Extern_Assets/Materials_StylizedStone/Materials/Base/M_MasterBase"
+  (class "Material")
+  (old (revision "330aabcb") (date "2026-11-25T09:37:02.000Z") (description "change phys mat"))
+  (new working-copy)
+  (properties))

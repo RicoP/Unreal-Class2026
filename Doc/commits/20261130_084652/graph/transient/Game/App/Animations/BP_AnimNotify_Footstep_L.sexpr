@@ -1,0 +1,151 @@
+(blueprint-diff "/Game/App/Animations/BP_AnimNotify_Footstep_L"
+  (old (revision "ce216eeb") (date "2026-11-26T07:44:24.000Z") (description "Footstep attenuation, macro library and MetaSound pitch range; doc tools for MetaSound value changes, Sound Attenuation inner radius, dependency order from editor texts\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"))
+  (new working-copy)
+  (parent "/Script/Engine.AnimNotify")
+  (functions
+    (changed
+      (old "Received_Notify" (override true) (pure false) (const true) (access "Public") (category "") (inputs) (outputs) (locals (local "Phys Mat" (type "Physical Material Object Reference") (default "/Script/PhysicsCore.PhysicalMaterial'/Water/DefaultPhysMat.DefaultPhysMat'")) (local "Up vector" (type "Vector") (default "0.000000,0.000000,0.000000")) (local "Impact Point" (type "Vector") (default "0.000000,0.000000,0.000000"))))
+      (new "Received_Notify" (override true) (pure false) (const true) (access "Public") (category "") (inputs) (outputs) (locals (local "Phys Mat" (type "Physical Material Object Reference") (default "/Script/PhysicsCore.PhysicalMaterial'/Water/DefaultPhysMat.DefaultPhysMat'")) (local "Up vector" (type "Vector") (default "0.000000,0.000000,0.000000")) (local "Impact Point" (type "Vector") (default "0.000000,0.000000,0.000000")) (local "Owner" (type "Actor Object Reference") (default ""))))))
+  (graph "Received_Notify"
+    (node-moved minor
+      (text "Moved Node 'Received_Notify'")
+      (old (node "K2Node_FunctionEntry_0" "Received_Notify" (pos -2272 0)))
+      (new (node "K2Node_FunctionEntry_0" "Received_Notify" (pos -2592 0))))
+    (pin-relinked-node modification
+      (text "Link Moved  'then' ['Set Impact Point' -> 'Set Owner']")
+      (old (node "K2Node_VariableSet_4" "Set Impact Point" (pos -1392 16)))
+      (new (node "K2Node_VariableSet_5" "Set Owner" (pos -1936 16)))
+      (old-pin (pin "K2Node_FunctionEntry_0" "then") (links (pin "K2Node_VariableSet_4" "execute")) (default ""))
+      (new-pin (pin "K2Node_FunctionEntry_0" "then") (links (pin "K2Node_VariableSet_5" "execute")) (default "")))
+    (pin-relinked-node modification
+      (text "Link Moved  'MeshComp' ['GetSocketTransform' -> 'GetOwner']")
+      (old (node "K2Node_CallFunction_1" "GetSocketTransform" (pos -1984 352)))
+      (new (node "K2Node_CallFunction_15" "GetOwner" (pos -2304 96)))
+      (old-pin (pin "K2Node_FunctionEntry_0" "MeshComp") (links (pin "K2Node_CallFunction_1" "self") (pin "K2Node_CallFunction_15" "self")) (default ""))
+      (new-pin (pin "K2Node_FunctionEntry_0" "MeshComp") (links (pin "K2Node_CallFunction_15" "self") (pin "K2Node_Knot_4" "InputPin")) (default "")))
+    (node-property control
+      (text "Local variable Received_Notify::Owner added")
+      (old (node "K2Node_FunctionEntry_0" "Received_Notify" (pos -2272 0)))
+      (new (node "K2Node_FunctionEntry_0" "Received_Notify" (pos -2592 0))))
+    (pin-relinked-node modification
+      (text "Link Moved  'self' ['Received_Notify' -> 'Reroute Node']")
+      (old (node "K2Node_FunctionEntry_0" "Received_Notify" (pos -2272 0)))
+      (new (node "K2Node_Knot_4" "Reroute Node" (pos -2320 400)))
+      (old-pin (pin "K2Node_CallFunction_1" "self") (links (pin "K2Node_FunctionEntry_0" "MeshComp")) (default ""))
+      (new-pin (pin "K2Node_CallFunction_1" "self") (links (pin "K2Node_Knot_4" "OutputPin")) (default "")))
+    (node-moved minor
+      (text "Moved Node 'GetOwner'")
+      (old (node "K2Node_CallFunction_15" "GetOwner" (pos -1984 96)))
+      (new (node "K2Node_CallFunction_15" "GetOwner" (pos -2304 96))))
+    (pin-links-removed subtraction
+      (text "Removed Link to 'ReturnValue'")
+      (old-pin (pin "K2Node_CallFunction_15" "ReturnValue") (links (pin "K2Node_CallFunction_16" "self") (pin "K2Node_CallFunction_22" "self")) (default ""))
+      (new-pin (pin "K2Node_CallFunction_15" "ReturnValue") (links (pin "K2Node_VariableSet_5" "Owner")) (default "")))
+    (pin-relinked-node modification
+      (text "Link Moved  'self' ['GetOwner' -> 'Set Owner']")
+      (old (node "K2Node_CallFunction_15" "GetOwner" (pos -1984 96)))
+      (new (node "K2Node_VariableSet_5" "Set Owner" (pos -1936 16)))
+      (old-pin (pin "K2Node_CallFunction_16" "self") (links (pin "K2Node_CallFunction_15" "ReturnValue")) (default ""))
+      (new-pin (pin "K2Node_CallFunction_16" "self") (links (pin "K2Node_VariableSet_5" "Output_Get")) (default "")))
+    (pin-relinked-node modification
+      (text "Link Moved  'self' ['GetOwner' -> 'Set Owner']")
+      (old (node "K2Node_CallFunction_15" "GetOwner" (pos -1984 96)))
+      (new (node "K2Node_VariableSet_5" "Set Owner" (pos -1936 16)))
+      (old-pin (pin "K2Node_CallFunction_22" "self") (links (pin "K2Node_CallFunction_15" "ReturnValue")) (default ""))
+      (new-pin (pin "K2Node_CallFunction_22" "self") (links (pin "K2Node_VariableSet_5" "Output_Get")) (default "")))
+    (pin-relinked-node modification
+      (text "Link Moved  'execute' ['Received_Notify' -> 'Set Owner']")
+      (old (node "K2Node_FunctionEntry_0" "Received_Notify" (pos -2272 0)))
+      (new (node "K2Node_VariableSet_5" "Set Owner" (pos -1936 16)))
+      (old-pin (pin "K2Node_VariableSet_4" "execute") (links (pin "K2Node_FunctionEntry_0" "then")) (default ""))
+      (new-pin (pin "K2Node_VariableSet_4" "execute") (links (pin "K2Node_VariableSet_5" "then")) (default "")))
+    (node-moved minor
+      (text "Moved Node 'Get Impact Point'")
+      (old (node "K2Node_VariableGet_6" "Get Impact Point" (pos 1904 800)))
+      (new (node "K2Node_VariableGet_6" "Get Impact Point" (pos 1904 748))))
+    (node-moved minor
+      (text "Moved Node 'Get Impact Point'")
+      (old (node "K2Node_VariableGet_8" "Get Impact Point" (pos 1696 1139)))
+      (new (node "K2Node_VariableGet_8" "Get Impact Point" (pos 1696 1084))))
+    (node-moved minor
+      (text "Moved Node 'Get Impact Point'")
+      (old (node "K2Node_VariableGet_10" "Get Impact Point" (pos 1552 1507)))
+      (new (node "K2Node_VariableGet_10" "Get Impact Point" (pos 1552 1452))))
+    (pin-type-category modification
+      (text "Pin Category 'Location' ['object' -> 'struct']")
+      (old-pin (pin "K2Node_MacroInstance_6" "Sound") (links) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_6" "Location") (links (pin "K2Node_VariableGet_6" "Impact Point")) (default "")))
+    (pin-links-added addition
+      (text "Added Link to 'Sound'")
+      (old-pin (pin "K2Node_MacroInstance_6" "Sound") (links) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_6" "Location") (links (pin "K2Node_VariableGet_6" "Impact Point")) (default "")))
+    (pin-type-category modification
+      (text "Pin Category 'Instigator' ['struct' -> 'object']")
+      (old-pin (pin "K2Node_MacroInstance_6" "Location") (links (pin "K2Node_VariableGet_6" "Impact Point")) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_6" "Instigator") (links (pin "K2Node_VariableGet_3" "Owner")) (default "")))
+    (pin-relinked-node modification
+      (text "Link Moved  'Location' ['Get Impact Point' -> 'Get Owner']")
+      (old (node "K2Node_VariableGet_6" "Get Impact Point" (pos 1904 800)))
+      (new (node "K2Node_VariableGet_3" "Get Owner" (pos 1744 779)))
+      (old-pin (pin "K2Node_MacroInstance_6" "Location") (links (pin "K2Node_VariableGet_6" "Impact Point")) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_6" "Instigator") (links (pin "K2Node_VariableGet_3" "Owner")) (default "")))
+    (pin-type-category modification
+      (text "Pin Category 'Location' ['object' -> 'struct']")
+      (old-pin (pin "K2Node_MacroInstance_7" "Sound") (links) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_7" "Location") (links (pin "K2Node_VariableGet_8" "Impact Point")) (default "")))
+    (pin-links-added addition
+      (text "Added Link to 'Sound'")
+      (old-pin (pin "K2Node_MacroInstance_7" "Sound") (links) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_7" "Location") (links (pin "K2Node_VariableGet_8" "Impact Point")) (default "")))
+    (pin-type-category modification
+      (text "Pin Category 'Instigator' ['struct' -> 'object']")
+      (old-pin (pin "K2Node_MacroInstance_7" "Location") (links (pin "K2Node_VariableGet_8" "Impact Point")) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_7" "Instigator") (links (pin "K2Node_VariableGet_4" "Owner")) (default "")))
+    (pin-relinked-node modification
+      (text "Link Moved  'Location' ['Get Impact Point' -> 'Get Owner']")
+      (old (node "K2Node_VariableGet_8" "Get Impact Point" (pos 1696 1139)))
+      (new (node "K2Node_VariableGet_4" "Get Owner" (pos 1552 1115)))
+      (old-pin (pin "K2Node_MacroInstance_7" "Location") (links (pin "K2Node_VariableGet_8" "Impact Point")) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_7" "Instigator") (links (pin "K2Node_VariableGet_4" "Owner")) (default "")))
+    (pin-type-category modification
+      (text "Pin Category 'Location' ['object' -> 'struct']")
+      (old-pin (pin "K2Node_MacroInstance_8" "Sound") (links) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_8" "Location") (links (pin "K2Node_VariableGet_10" "Impact Point")) (default "")))
+    (pin-links-added addition
+      (text "Added Link to 'Sound'")
+      (old-pin (pin "K2Node_MacroInstance_8" "Sound") (links) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_8" "Location") (links (pin "K2Node_VariableGet_10" "Impact Point")) (default "")))
+    (pin-type-category modification
+      (text "Pin Category 'Instigator' ['struct' -> 'object']")
+      (old-pin (pin "K2Node_MacroInstance_8" "Location") (links (pin "K2Node_VariableGet_10" "Impact Point")) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_8" "Instigator") (links (pin "K2Node_VariableGet_11" "Owner")) (default "")))
+    (pin-relinked-node modification
+      (text "Link Moved  'Location' ['Get Impact Point' -> 'Get Owner']")
+      (old (node "K2Node_VariableGet_10" "Get Impact Point" (pos 1552 1507)))
+      (new (node "K2Node_VariableGet_11" "Get Owner" (pos 1408 1483)))
+      (old-pin (pin "K2Node_MacroInstance_8" "Location") (links (pin "K2Node_VariableGet_10" "Impact Point")) (default ""))
+      (new-pin (pin "K2Node_MacroInstance_8" "Instigator") (links (pin "K2Node_VariableGet_11" "Owner")) (default "")))
+    (node-added addition
+      (text "Added Node 'Set Owner'")
+      (node "K2Node_VariableSet_5" "Set Owner" (pos -1936 16))
+      (pin in "execute" "Exec" (links (pin "K2Node_FunctionEntry_0" "then")))
+      (pin out "then" "Exec" (links (pin "K2Node_VariableSet_4" "execute")))
+      (pin in "Owner" "Actor Object Reference" (links (pin "K2Node_CallFunction_15" "ReturnValue")))
+      (pin out "Output_Get" "Actor Object Reference" (links (pin "K2Node_CallFunction_22" "self") (pin "K2Node_CallFunction_16" "self"))))
+    (node-added addition
+      (text "Added Node 'Reroute Node'")
+      (node "K2Node_Knot_4" "Reroute Node" (pos -2320 400))
+      (pin in "InputPin" "Skeletal Mesh Component Object Reference" (links (pin "K2Node_FunctionEntry_0" "MeshComp")))
+      (pin out "OutputPin" "Skeletal Mesh Component Object Reference" (links (pin "K2Node_CallFunction_1" "self"))))
+    (node-added addition
+      (text "Added Node 'Get Owner'")
+      (node "K2Node_VariableGet_3" "Get Owner" (pos 1744 779))
+      (pin out "Owner" "Actor Object Reference" (links (pin "K2Node_MacroInstance_6" "Instigator"))))
+    (node-added addition
+      (text "Added Node 'Get Owner'")
+      (node "K2Node_VariableGet_4" "Get Owner" (pos 1552 1115))
+      (pin out "Owner" "Actor Object Reference" (links (pin "K2Node_MacroInstance_7" "Instigator"))))
+    (node-added addition
+      (text "Added Node 'Get Owner'")
+      (node "K2Node_VariableGet_11" "Get Owner" (pos 1408 1483))
+      (pin out "Owner" "Actor Object Reference" (links (pin "K2Node_MacroInstance_8" "Instigator"))))))
