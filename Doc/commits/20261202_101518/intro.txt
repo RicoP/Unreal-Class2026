@@ -1,0 +1,5 @@
+In this step, the enemy reacts to a sound.
+
+A new function on the enemy finds out which sense fired: sight or hearing. A second function puts the ghost at the place of the sound. The enemy then follows the ghost. The ghost gets a variable that stops its movement.
+
+The enemy now walks to the place where it heard the player.

@@ -1,0 +1,63 @@
+(blueprint-diff "/Game/App/Enemy/BP_Enemy_AIController"
+  (old (revision "992b86f4") (date "2026-11-30T07:46:59.000Z") (description "Doc step 24: enemies hear footsteps; physical material Blueprint, hearing config and noise event, with the changed assets\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"))
+  (new working-copy)
+  (parent "/Script/AIModule.AIController")
+  (defaults
+    (removed "bHidden" (old "True") (new "True") (display "Actor Hidden In Game"))
+    (removed "bRelevantForLevelBounds" (old "True") (new "True") (display "Relevant for Level Bounds"))
+    (removed "bGenerateOverlapEventsDuringLevelStreaming" (old "False") (new "False") (display "Generate Overlap Events During Level Streaming"))
+    (removed "UpdateOverlapsMethodDuringLevelStreaming" (old "UseConfigDefault") (new "UseConfigDefault") (display "Update Overlaps Method During Level Streaming"))
+    (removed "DefaultUpdateOverlapsMethodDuringLevelStreaming" (old "OnlyUpdateMovable") (new "OnlyUpdateMovable") (display "Default Update Overlaps Method During Level Streaming"))
+    (removed "SpriteScale" (old "1.000000") (new "1.000000") (display "Editor Billboard Scale")))
+  (graph "EventGraph"
+    (node-moved minor
+      (text "Moved Node 'On Target Perception Updated (AIPerception)'")
+      (old (node "K2Node_ComponentBoundEvent_0" "On Target Perception Updated (AIPerception)" (pos -160 464)))
+      (new (node "K2Node_ComponentBoundEvent_0" "On Target Perception Updated (AIPerception)" (pos -448 483))))
+    (node-pin-count addition
+      (text "Added and removed Pins from 'On Target Perception Updated (AIPerception)'")
+      (old (node "K2Node_ComponentBoundEvent_0" "On Target Perception Updated (AIPerception)" (pos -160 464)))
+      (new (node "K2Node_ComponentBoundEvent_0" "On Target Perception Updated (AIPerception)" (pos -448 483))))
+    (node-moved minor
+      (text "Moved Node 'Get Controlled Pawn'")
+      (old (node "K2Node_CallFunction_0" "Get Controlled Pawn" (pos 464 624)))
+      (new (node "K2Node_CallFunction_0" "Get Controlled Pawn" (pos -400 336))))
+    (node-moved minor
+      (text "Moved Node 'Cast To BP_Enemy_Base'")
+      (old (node "K2Node_DynamicCast_1" "Cast To BP_Enemy_Base" (pos 736 640)))
+      (new (node "K2Node_DynamicCast_1" "Cast To BP_Enemy_Base" (pos -128 352))))
+    (pin-relinked-node modification
+      (text "Link Moved  'AsBP Enemy Base' ['Set Hero Seen' -> 'Sense Triggered']")
+      (old (node "K2Node_CallFunction_1" "Set Hero Seen" (pos 1120 448)))
+      (new (node "K2Node_CallFunction_8" "Sense Triggered" (pos 320 464)))
+      (old-pin (pin "K2Node_DynamicCast_1" "AsBP Enemy Base") (links (pin "K2Node_CallFunction_1" "self")) (default ""))
+      (new-pin (pin "K2Node_DynamicCast_1" "AsBP Enemy Base") (links (pin "K2Node_CallFunction_8" "self")) (default "")))
+    (node-added addition
+      (text "Added Node 'Sense Triggered'")
+      (node "K2Node_CallFunction_8" "Sense Triggered" (pos 320 464))
+      (pin in "execute" "Exec" (links (pin "K2Node_ComponentBoundEvent_0" "then")))
+      (pin out "then" "Exec")
+      (pin in "self" "BP Enemy Base Object Reference" (links (pin "K2Node_DynamicCast_1" "AsBP Enemy Base")))
+      (pin in "Actor" "Actor Object Reference" (links (pin "K2Node_ComponentBoundEvent_0" "Actor")))
+      (pin in "Stimulus" "AIStimulus Structure" (links (pin "K2Node_ComponentBoundEvent_0" "Stimulus"))))
+    (node-removed subtraction
+      (text "Removed Node 'Cast To BP_Hero'")
+      (node "K2Node_DynamicCast_0" "Cast To BP_Hero" (pos 304 464))
+      (pin in "execute" "Exec" (links (pin "K2Node_ComponentBoundEvent_0" "then")))
+      (pin out "then" "Exec" (links (pin "K2Node_CallFunction_1" "execute")))
+      (pin out "CastFailed" "Exec")
+      (pin in "Object" "Object Reference" (links (pin "K2Node_ComponentBoundEvent_0" "Actor")))
+      (pin out "AsBP Hero" "BP Hero Object Reference" (links (pin "K2Node_CallFunction_1" "Hero"))))
+    (node-removed subtraction
+      (text "Removed Node 'Set Hero Seen'")
+      (node "K2Node_CallFunction_1" "Set Hero Seen" (pos 1120 448))
+      (pin in "execute" "Exec" (links (pin "K2Node_DynamicCast_0" "then")))
+      (pin out "then" "Exec")
+      (pin in "self" "BP Enemy Base Object Reference" (links (pin "K2Node_DynamicCast_1" "AsBP Enemy Base")))
+      (pin in "Hero" "BP Hero Object Reference" (links (pin "K2Node_DynamicCast_0" "AsBP Hero")))
+      (pin in "Seen" "Boolean" (links (pin "K2Node_Knot_1" "OutputPin"))))
+    (node-removed subtraction
+      (text "Removed Node 'Reroute Node'")
+      (node "K2Node_Knot_1" "Reroute Node" (pos 432 592))
+      (pin in "InputPin" "Boolean" (links (pin "K2Node_ComponentBoundEvent_0" "Stimulus_bSuccessfullySensed")))
+      (pin out "OutputPin" "Boolean" (links (pin "K2Node_CallFunction_1" "Seen"))))))

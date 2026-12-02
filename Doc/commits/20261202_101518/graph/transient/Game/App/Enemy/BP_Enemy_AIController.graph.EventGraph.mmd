@@ -1,0 +1,69 @@
+---
+config:
+  look: classic
+  themeCSS: "g.node *, g.cluster * { filter: none !important; }"
+  flowchart:
+    curve: monotoneX
+    nodeSpacing: 8
+    rankSpacing: 30
+    subGraphTitleMargin:
+      top: 4
+      bottom: 4
+---
+flowchart LR
+
+    %% graph EventGraph
+
+    subgraph N_EventGraph_K2Node_ComponentBoundEvent_0["◆ On Target Perception Updated (AIPerception)"]
+        N_EventGraph_K2Node_ComponentBoundEvent_0_anchor_in[" "]
+        N_EventGraph_K2Node_ComponentBoundEvent_0_anchor_out[" "]
+        N_EventGraph_K2Node_ComponentBoundEvent_0_Actor["<span style='display:inline-block;min-width:150px;text-align:right'>Actor ●</span>"]
+        N_EventGraph_K2Node_ComponentBoundEvent_0_Stimulus["<span style='display:inline-block;min-width:150px;text-align:right'>Stimulus ●</span>"]
+    end
+    subgraph N_EventGraph_K2Node_CallFunction_0["Get Controlled Pawn"]
+    end
+    subgraph N_EventGraph_K2Node_DynamicCast_1["Cast To BP_Enemy_Base (pure)"]
+    end
+    subgraph N_EventGraph_K2Node_CallFunction_8["Sense Triggered"]
+        N_EventGraph_K2Node_CallFunction_8_anchor_in[" "]
+        N_EventGraph_K2Node_CallFunction_8_anchor_out[" "]
+        N_EventGraph_K2Node_CallFunction_8_self["<span style='display:inline-block;min-width:150px;text-align:left'>● Target</span>"]
+        N_EventGraph_K2Node_CallFunction_8_Actor["<span style='display:inline-block;min-width:150px;text-align:left'>● Actor</span>"]
+        N_EventGraph_K2Node_CallFunction_8_Stimulus["<span style='display:inline-block;min-width:150px;text-align:left'>● Stimulus</span>"]
+    end
+
+    %% Wires
+    N_EventGraph_K2Node_ComponentBoundEvent_0_Actor --> N_EventGraph_K2Node_CallFunction_8_Actor
+    N_EventGraph_K2Node_ComponentBoundEvent_0_Stimulus --> N_EventGraph_K2Node_CallFunction_8_Stimulus
+    N_EventGraph_K2Node_ComponentBoundEvent_0_anchor_out ==> N_EventGraph_K2Node_CallFunction_8_anchor_in
+    N_EventGraph_K2Node_CallFunction_0 --> N_EventGraph_K2Node_DynamicCast_1
+    N_EventGraph_K2Node_DynamicCast_1 --> N_EventGraph_K2Node_CallFunction_8_self
+
+    %% Keep inputs left of outputs inside each node
+    N_EventGraph_K2Node_ComponentBoundEvent_0_anchor_in ~~~ N_EventGraph_K2Node_ComponentBoundEvent_0_Actor
+    N_EventGraph_K2Node_ComponentBoundEvent_0_anchor_in ~~~ N_EventGraph_K2Node_ComponentBoundEvent_0_Stimulus
+    N_EventGraph_K2Node_ComponentBoundEvent_0_anchor_in ~~~ N_EventGraph_K2Node_ComponentBoundEvent_0_anchor_out
+    N_EventGraph_K2Node_CallFunction_8_self ~~~ N_EventGraph_K2Node_CallFunction_8_anchor_out
+    N_EventGraph_K2Node_CallFunction_8_Actor ~~~ N_EventGraph_K2Node_CallFunction_8_anchor_out
+    N_EventGraph_K2Node_CallFunction_8_Stimulus ~~~ N_EventGraph_K2Node_CallFunction_8_anchor_out
+    N_EventGraph_K2Node_CallFunction_8_anchor_in ~~~ N_EventGraph_K2Node_CallFunction_8_anchor_out
+
+    %% Nodes
+    style N_EventGraph_K2Node_ComponentBoundEvent_0 fill:#151515,stroke:#b3261e,stroke-width:3px,color:#f2f2f2
+    style N_EventGraph_K2Node_CallFunction_0 fill:#151515,stroke:#0c587a,stroke-width:2px,color:#0c587a,stroke-dasharray:5 5,rx:16px,ry:16px
+    style N_EventGraph_K2Node_DynamicCast_1 fill:#151515,stroke:#0c587a,stroke-width:2px,color:#0c587a,stroke-dasharray:5 5,rx:16px,ry:16px
+    style N_EventGraph_K2Node_CallFunction_8 fill:#151515,stroke:#456980,stroke-width:2px,color:#f2f2f2
+
+    %% Pins
+    classDef pin_anchor fill:#151515,stroke:#151515,color:#151515
+    classDef pin_object fill:#151515,stroke:#151515,color:#00aaf5
+    classDef pin_other fill:#151515,stroke:#151515,color:#777777
+    class N_EventGraph_K2Node_ComponentBoundEvent_0_anchor_in,N_EventGraph_K2Node_ComponentBoundEvent_0_anchor_out,N_EventGraph_K2Node_CallFunction_8_anchor_in,N_EventGraph_K2Node_CallFunction_8_anchor_out pin_anchor
+    class N_EventGraph_K2Node_ComponentBoundEvent_0_Actor,N_EventGraph_K2Node_CallFunction_8_self,N_EventGraph_K2Node_CallFunction_8_Actor pin_object
+    class N_EventGraph_K2Node_ComponentBoundEvent_0_Stimulus,N_EventGraph_K2Node_CallFunction_8_Stimulus pin_other
+
+    %% Wire colours (dimmed and dashed between two nodes that aren't part of the change)
+    linkStyle 2 stroke:#ffffff,stroke-width:3px
+    linkStyle 0,4 stroke:#00aaf5,stroke-width:2px
+    linkStyle 3 stroke:#0c587a,stroke-width:2px,stroke-dasharray:6 4
+    linkStyle 1 stroke:#777777,stroke-width:2px

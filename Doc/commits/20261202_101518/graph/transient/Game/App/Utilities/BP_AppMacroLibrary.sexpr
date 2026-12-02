@@ -1,0 +1,5 @@
+(blueprint-diff "/Game/App/Utilities/BP_AppMacroLibrary"
+  (old (revision "992b86f4") (date "2026-11-30T07:46:59.000Z") (description "Doc step 24: enemies hear footsteps; physical material Blueprint, hearing config and noise event, with the changed assets\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"))
+  (new working-copy)
+  (parent "/Script/CoreUObject.Object")
+  (blueprint-type "MacroLibrary"))

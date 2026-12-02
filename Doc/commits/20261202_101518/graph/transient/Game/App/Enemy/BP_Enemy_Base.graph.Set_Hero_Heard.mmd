@@ -1,0 +1,109 @@
+---
+config:
+  look: classic
+  themeCSS: "g.node *, g.cluster * { filter: none !important; }"
+  flowchart:
+    curve: monotoneX
+    nodeSpacing: 8
+    rankSpacing: 30
+    subGraphTitleMargin:
+      top: 4
+      bottom: 4
+---
+flowchart LR
+
+    %% graph Function Set Hero Heard
+
+    subgraph N_Set_Hero_Heard_K2Node_FunctionEntry_0["Set Hero Heard"]
+        N_Set_Hero_Heard_K2Node_FunctionEntry_0_anchor_in[" "]
+        N_Set_Hero_Heard_K2Node_FunctionEntry_0_anchor_out[" "]
+        N_Set_Hero_Heard_K2Node_FunctionEntry_0_Hero["<span style='display:inline-block;min-width:150px;text-align:right'>Hero ●</span>"]
+        N_Set_Hero_Heard_K2Node_FunctionEntry_0_Heard["<span style='display:inline-block;min-width:150px;text-align:right'>Heard ●</span>"]
+    end
+    subgraph N_Set_Hero_Heard_K2Node_VariableGet_0["Get Target"]
+    end
+    subgraph N_Set_Hero_Heard_K2Node_IfThenElse_0["Branch"]
+        N_Set_Hero_Heard_K2Node_IfThenElse_0_anchor_in[" "]
+        N_Set_Hero_Heard_K2Node_IfThenElse_0_Condition["<span style='display:inline-block;min-width:150px;text-align:left'>● Condition</span>"]
+        N_Set_Hero_Heard_K2Node_IfThenElse_0_then>"<span style='display:inline-block;min-width:150px;text-align:right'>True ▶</span>"]
+    end
+    subgraph N_Set_Hero_Heard_K2Node_PromotableOperator_1["Not Equal (Object)"]
+    end
+    subgraph N_Set_Hero_Heard_K2Node_CallFunction_2["Get Actor Transform"]
+    end
+    subgraph N_Set_Hero_Heard_K2Node_IfThenElse_1["Branch"]
+        N_Set_Hero_Heard_K2Node_IfThenElse_1_anchor_in[" "]
+        N_Set_Hero_Heard_K2Node_IfThenElse_1_Condition["<span style='display:inline-block;min-width:150px;text-align:left'>● Condition</span>"]
+        N_Set_Hero_Heard_K2Node_IfThenElse_1_then>"<span style='display:inline-block;min-width:150px;text-align:right'>True ▶</span>"]
+    end
+    subgraph N_Set_Hero_Heard_K2Node_CallFunction_0["Get Or Create Ghost"]
+        N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_in[" "]
+        N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_out[" "]
+        N_Set_Hero_Heard_K2Node_CallFunction_0_NewTransform["<span style='display:inline-block;min-width:150px;text-align:left'>● New Transform</span>"]
+        N_Set_Hero_Heard_K2Node_CallFunction_0_Ghost["<span style='display:inline-block;min-width:150px;text-align:right'>Ghost ●</span>"]
+    end
+    subgraph N_Set_Hero_Heard_K2Node_VariableSet_0["Set Target"]
+        N_Set_Hero_Heard_K2Node_VariableSet_0_anchor_in[" "]
+        N_Set_Hero_Heard_K2Node_VariableSet_0_anchor_out[" "]
+        N_Set_Hero_Heard_K2Node_VariableSet_0_Target["<span style='display:inline-block;min-width:150px;text-align:left'>● Target</span>"]
+    end
+    subgraph N_Set_Hero_Heard_K2Node_CallFunction_3["AI Move To Target"]
+    end
+
+    %% Wires
+    N_Set_Hero_Heard_K2Node_FunctionEntry_0_Heard --> N_Set_Hero_Heard_K2Node_IfThenElse_0_Condition
+    N_Set_Hero_Heard_K2Node_FunctionEntry_0_Hero --> N_Set_Hero_Heard_K2Node_PromotableOperator_1
+    N_Set_Hero_Heard_K2Node_FunctionEntry_0_anchor_out ==> N_Set_Hero_Heard_K2Node_IfThenElse_0_anchor_in
+    N_Set_Hero_Heard_K2Node_VariableGet_0 --> N_Set_Hero_Heard_K2Node_PromotableOperator_1
+    N_Set_Hero_Heard_K2Node_VariableGet_0 --> N_Set_Hero_Heard_K2Node_CallFunction_2
+    N_Set_Hero_Heard_K2Node_IfThenElse_0_then ==> N_Set_Hero_Heard_K2Node_IfThenElse_1_anchor_in
+    N_Set_Hero_Heard_K2Node_PromotableOperator_1 --> N_Set_Hero_Heard_K2Node_IfThenElse_1_Condition
+    N_Set_Hero_Heard_K2Node_CallFunction_2 --> N_Set_Hero_Heard_K2Node_CallFunction_0_NewTransform
+    N_Set_Hero_Heard_K2Node_IfThenElse_1_then ==> N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_in
+    N_Set_Hero_Heard_K2Node_CallFunction_0_Ghost --> N_Set_Hero_Heard_K2Node_VariableSet_0_Target
+    N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_out ==> N_Set_Hero_Heard_K2Node_VariableSet_0_anchor_in
+    N_Set_Hero_Heard_K2Node_VariableSet_0_anchor_out ==> N_Set_Hero_Heard_K2Node_CallFunction_3
+
+    %% Keep inputs left of outputs inside each node
+    N_Set_Hero_Heard_K2Node_FunctionEntry_0_anchor_in ~~~ N_Set_Hero_Heard_K2Node_FunctionEntry_0_Hero
+    N_Set_Hero_Heard_K2Node_FunctionEntry_0_anchor_in ~~~ N_Set_Hero_Heard_K2Node_FunctionEntry_0_Heard
+    N_Set_Hero_Heard_K2Node_FunctionEntry_0_anchor_in ~~~ N_Set_Hero_Heard_K2Node_FunctionEntry_0_anchor_out
+    N_Set_Hero_Heard_K2Node_IfThenElse_0_Condition ~~~ N_Set_Hero_Heard_K2Node_IfThenElse_0_then
+    N_Set_Hero_Heard_K2Node_IfThenElse_0_anchor_in ~~~ N_Set_Hero_Heard_K2Node_IfThenElse_0_then
+    N_Set_Hero_Heard_K2Node_IfThenElse_1_Condition ~~~ N_Set_Hero_Heard_K2Node_IfThenElse_1_then
+    N_Set_Hero_Heard_K2Node_IfThenElse_1_anchor_in ~~~ N_Set_Hero_Heard_K2Node_IfThenElse_1_then
+    N_Set_Hero_Heard_K2Node_CallFunction_0_NewTransform ~~~ N_Set_Hero_Heard_K2Node_CallFunction_0_Ghost
+    N_Set_Hero_Heard_K2Node_CallFunction_0_NewTransform ~~~ N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_out
+    N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_in ~~~ N_Set_Hero_Heard_K2Node_CallFunction_0_Ghost
+    N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_in ~~~ N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_out
+    N_Set_Hero_Heard_K2Node_VariableSet_0_Target ~~~ N_Set_Hero_Heard_K2Node_VariableSet_0_anchor_out
+    N_Set_Hero_Heard_K2Node_VariableSet_0_anchor_in ~~~ N_Set_Hero_Heard_K2Node_VariableSet_0_anchor_out
+
+    %% Nodes
+    style N_Set_Hero_Heard_K2Node_FunctionEntry_0 fill:#151515,stroke:#8a8a8a,stroke-width:2px,color:#f2f2f2
+    style N_Set_Hero_Heard_K2Node_VariableGet_0 fill:#151515,stroke:#00aaf5,stroke-width:2px,color:#00aaf5,rx:16px,ry:16px
+    style N_Set_Hero_Heard_K2Node_IfThenElse_0 fill:#151515,stroke:#8a8a8a,stroke-width:2px,color:#f2f2f2
+    style N_Set_Hero_Heard_K2Node_PromotableOperator_1 fill:#151515,stroke:#8a8a8a,stroke-width:2px,color:#f2f2f2
+    style N_Set_Hero_Heard_K2Node_CallFunction_2 fill:#151515,stroke:#ff7300,stroke-width:2px,color:#ff7300,rx:16px,ry:16px
+    style N_Set_Hero_Heard_K2Node_IfThenElse_1 fill:#151515,stroke:#8a8a8a,stroke-width:2px,color:#f2f2f2
+    style N_Set_Hero_Heard_K2Node_CallFunction_0 fill:#151515,stroke:#456980,stroke-width:2px,color:#f2f2f2
+    style N_Set_Hero_Heard_K2Node_VariableSet_0 fill:#151515,stroke:#2b5d8f,stroke-width:3px,color:#f2f2f2
+    style N_Set_Hero_Heard_K2Node_CallFunction_3 fill:#151515,stroke:#456980,stroke-width:2px,color:#f2f2f2
+
+    %% Pins
+    classDef pin_anchor fill:#151515,stroke:#151515,color:#151515
+    classDef pin_boolean fill:#151515,stroke:#151515,color:#950000
+    classDef pin_exec fill:#151515,stroke:#151515,color:#ffffff
+    classDef pin_object fill:#151515,stroke:#151515,color:#00aaf5
+    classDef pin_transform fill:#151515,stroke:#151515,color:#ff7300
+    class N_Set_Hero_Heard_K2Node_FunctionEntry_0_anchor_in,N_Set_Hero_Heard_K2Node_FunctionEntry_0_anchor_out,N_Set_Hero_Heard_K2Node_IfThenElse_0_anchor_in,N_Set_Hero_Heard_K2Node_IfThenElse_1_anchor_in,N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_in,N_Set_Hero_Heard_K2Node_CallFunction_0_anchor_out,N_Set_Hero_Heard_K2Node_VariableSet_0_anchor_in,N_Set_Hero_Heard_K2Node_VariableSet_0_anchor_out pin_anchor
+    class N_Set_Hero_Heard_K2Node_FunctionEntry_0_Heard,N_Set_Hero_Heard_K2Node_IfThenElse_0_Condition,N_Set_Hero_Heard_K2Node_IfThenElse_1_Condition pin_boolean
+    class N_Set_Hero_Heard_K2Node_IfThenElse_0_then,N_Set_Hero_Heard_K2Node_IfThenElse_1_then pin_exec
+    class N_Set_Hero_Heard_K2Node_FunctionEntry_0_Hero,N_Set_Hero_Heard_K2Node_CallFunction_0_Ghost,N_Set_Hero_Heard_K2Node_VariableSet_0_Target pin_object
+    class N_Set_Hero_Heard_K2Node_CallFunction_0_NewTransform pin_transform
+
+    %% Wire colours (dimmed and dashed between two nodes that aren't part of the change)
+    linkStyle 0,6 stroke:#950000,stroke-width:2px
+    linkStyle 2,5,8,10,11 stroke:#ffffff,stroke-width:3px
+    linkStyle 1,3,4,9 stroke:#00aaf5,stroke-width:2px
+    linkStyle 7 stroke:#ff7300,stroke-width:2px
