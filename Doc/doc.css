@@ -129,3 +129,22 @@ body.step { padding: 24px 16px; }
 .step .intro .intro-title { margin: 0 0 6px; font-size: 16px; font-weight: bold; color: var(--text); }
 .step .intro p { margin: 0 0 8px; max-width: 70ch; line-height: 1.6; color: var(--text); }
 .step .intro p:last-child { margin-bottom: 0; }
+
+/* Class pins (TSubclassOf, "AISense Class Reference"): blueprintUE draws the category "class" grey, so
+   export_doc.mjs (withClassPins) renames it to its "assetclass" type, which is coloured here as the
+   editor does, in every palette (--pin-class). */
+.editor-view .bue-render .pin .connector.asset-class { border-color: var(--pin-class); }
+.editor-view .bue-render .pin .connector.asset-class:after { border-left-color: var(--pin-class); }
+.editor-view .bue-render .pin .connector.asset-class.filled { background-color: var(--pin-class); }
+.editor-view .bue-render .pin .connector-set.asset-class { color: var(--pin-class); }
+.editor-view .bue-render .pin .connector-array.asset-class,
+.editor-view .bue-render .pin .connector-map .key.asset-class,
+.editor-view .bue-render .pin .connector-map .value.asset-class { background-color: var(--pin-class); }
+.editor-view .bue-render .link path[stroke="#FF95FF" i] { stroke: var(--pin-class); }
+.editor-view .bue-render .node.nvariableget.asset-class,
+.editor-view .bue-render .node.nvariableset .round-bg-color.asset-class {
+  background: linear-gradient(90deg, transparent 0, color-mix(in srgb, var(--pin-class) 30%, transparent) 50%, transparent);
+}
+/* A class pin that has a value (the renderer keeps the category "class" for those, so it can draw the value) */
+.editor-view .bue-render .pin .div-inside.wildcard:has(.fake-input-select) .connector.wildcard { border-color: var(--pin-class); }
+.editor-view .bue-render .pin .div-inside.wildcard:has(.fake-input-select) .connector.wildcard.filled { background-color: var(--pin-class); }

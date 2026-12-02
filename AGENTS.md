@@ -276,6 +276,29 @@ to rebuild it themselves.
   list it. The same events, added with nothing attached (a new Blueprint's
   BeginPlay and Tick), are left out of the After text. Events that gained or
   lost children are kept.
+  Idle events that stay as they are (nothing attached before or after, such as the unused
+  BeginPlay and Tick) are left out of both texts too: empty event nodes are never shown.
+- Editor views with a Before and an After text, and exactly one entry node in each (a function's
+  entry, an event, a macro's Inputs tunnel), move every node so the entry node sits at (0, 0)
+  (`withEntryAtOrigin` in `export_doc.mjs`; Unreal leaves out a position of 0, so both position
+  lines are written for every node; the texts have Windows line ends). Graphs without an old text,
+  or with more or fewer entry nodes, keep their positions. `doc.js` also gives the Before pane the
+  After pane's pan and zoom when the view starts: blueprintUE's lock copies one pane's transform to
+  the other on the first move, and the other side jumped.
+- `withoutClassSuffix` (`export_doc.mjs`) takes the `_C` off a Blueprint's generated class in a
+  cast's `TargetType` and in a class pin's `DefaultObject`, because the renderer titles the node by the
+  last part of the path (`Cast To BP_Hero`, `SpawnActor BP_Ghost`, like the editor).
+- `withClassPins` (`export_doc.mjs`) renames pins of category `class` without a value to `assetclass`,
+  because blueprintUE draws `class` as a grey wildcard; `Doc/doc.css` colours that type (and a wildcard
+  pin that holds a class select) as a class (`--pin-class`).
+- A graph's file name part (`GraphFilePart` in the plugin, `graph_file_part` in `sexpr_to_mermaid.py`;
+  keep both the same) keeps letters and digits and spells symbols out (`=` Eq, `!` Not, `<` Lt, `>` Gt,
+  `+` Plus, `*` Times, `%` Mod, `&` And, `|` Or, `^` Xor, `~` Tilde, `?` Q), so the macros `if ==` and
+  `if !=` don't both become `if` (`if_Eq_Eq`, `if_Not_Eq`). A macro's table also lists its `Compact Node
+  Title` (the short form, `==`), read from the graph's native text (`compact_node_title` in
+  `sexpr_to_table.py`).
+- `--regenerate` rewrites `doc.html` from the sources, so a step's hand edits are lost: the
+  `<figure class="recording">` in `20261123_120606` and its heading text must be added again afterwards.
 - blueprintUE's diff view crashes while it writes its summary when a comment box
   was added, removed or changed (it reads a title such a node doesn't have), and
   then the summary list is empty. `withoutIdleDefaultEvents` therefore leaves

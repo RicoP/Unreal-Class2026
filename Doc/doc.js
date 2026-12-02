@@ -75,6 +75,13 @@ const docScriptUrl = document.currentScript?.src ?? new URL("../../doc.js", loca
             marks[0].textContent = "Before";
             marks[1].textContent = "After";
           }
+          // Each pane starts fitted to its own graph, and the lock copies a pane's pan and zoom to the
+          // other on the first move, which made the other side jump. Start both with the After view's
+          // pan and zoom (the graphs share their entry node's place), so nothing moves on the first click.
+          const canvases = target.querySelectorAll(".canvas");
+          if (canvases.length === 2) {
+            canvases[0].style.transform = canvases[1].style.transform;
+          }
         }
       });
     } catch (error) {
