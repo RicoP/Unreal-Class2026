@@ -318,7 +318,7 @@ to rebuild it themselves.
   reads them. Finished steps get the list when they are regenerated.
 - `Plugins/ColorBlindFriendlyBlueprints` (editor plugin, C++) switches the Blueprint editor's pin
   and node title colours between the documentation's palettes (`Plugins/BlueprintDiffExport/Tools/palette.json`, hard-coded
-  in a table at the top of `Source/ColorBlindFriendlyBlueprintsSettings.cpp`; change both together): a dropdown
+  in a table at the top of `Source/ColorBlindFriendlyBlueprints/Private/ColorBlindFriendlyBlueprintsSettings.cpp`; change both together): a dropdown
   (`EColorBlindPalette`) in Editor Preferences > Plugins > Color Blind Friendly Blueprints. It sets the colours of `UGraphEditorSettings`
   (`ApplyPalette`; the colour mapping is `Mappings()`) and redraws; a palette's `pin-*` and
   `border-event`/`border-call` colours are used, the rest is the editor's. After changing the
